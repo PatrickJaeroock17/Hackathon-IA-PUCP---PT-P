@@ -1,0 +1,5 @@
+MODE = 'final'
+EXPERIMENTS = {}
+FINAL_MEMBERS = {'N8_swa18': [0], 'N8': [0]}
+BASE_CFG['EPOCHS']=2
+ALL_EXPS['N8_swa18']['SWA_FROM']=1

@@ -1,0 +1,2 @@
+EXPERIMENTS = {'s': {**N8, 'SWA_FROM': 1}}
+SEEDS=[0]

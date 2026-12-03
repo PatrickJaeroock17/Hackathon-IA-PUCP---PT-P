@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":11.589637816,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.589674177,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.589678602,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.589681525,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.363327379,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.363356319,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.363359614,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.363362231,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":26.3544366,"data":"device: cuda | MODE: final | RUN: fA1\n"}
+,{"stream_name":"stdout","time":28.567924838,"data":"train (2935, 17, 13, 4) (2935, 70, 35, 4) | test (792, 17, 13, 4)\n"}
+,{"stream_name":"stdout","time":28.567957772,"data":"B: train 2239 val 696 denom [24.988  2.052  2.271  1.901]\n"}
+,{"stream_name":"stdout","time":30.83726793,"data":"FINAL N8_swa18 {'LAGS': [-6, -3, -2, -1, 0, 1, 2, 3, 6], 'WIDTH': 48, 'EPOCHS': 30, 'BATCH': 32, 'LR': 0.001, 'WD': 0.01, 'LOSS': 'rmse', 'LOSS_W': None, 'EMA': 0.998, 'BASE': 'delta', 'NOISE': 0.05, 'DROPOUT': 0.1, 'TERRAIN': False, 'SWA_FROM': 18} [0, 1, 2]\n"}
+,{"stream_name":"stdout","time":93.946618253,"data":"    época 10 · loss 0.7209 · 4s\n"}
+,{"stream_name":"stdout","time":139.188444273,"data":"    época 20 · loss 0.5842 · 5s\n"}
+,{"stream_name":"stdout","time":184.558901912,"data":"    época 30 · loss 0.5275 · 4s\n"}
+,{"stream_name":"stdout","time":232.479220414,"data":"    época 10 · loss 0.7199 · 5s\n"}
+,{"stream_name":"stdout","time":277.651544674,"data":"    época 20 · loss 0.5862 · 5s\n"}
+,{"stream_name":"stdout","time":322.892762759,"data":"    época 30 · loss 0.5282 · 5s\n"}
+,{"stream_name":"stdout","time":369.956550359,"data":"    época 10 · loss 0.7216 · 5s\n"}
+,{"stream_name":"stdout","time":415.249480378,"data":"    época 20 · loss 0.5837 · 5s\n"}
+,{"stream_name":"stdout","time":460.562867003,"data":"    época 30 · loss 0.5269 · 5s\n"}
+,{"stream_name":"stdout","time":462.610740913,"data":"FINAL N8_mse_swa18 {'LAGS': [-6, -3, -2, -1, 0, 1, 2, 3, 6], 'WIDTH': 48, 'EPOCHS': 30, 'BATCH': 32, 'LR': 0.001, 'WD': 0.01, 'LOSS': 'mse', 'LOSS_W': None, 'EMA': 0.998, 'BASE': 'delta', 'NOISE': 0.05, 'DROPOUT': 0.1, 'TERRAIN': False, 'SWA_FROM': 18} [0, 1, 2]\n"}
+,{"stream_name":"stdout","time":509.285015979,"data":"    época 10 · loss 0.5270 · 5s\n"}
+,{"stream_name":"stdout","time":554.630829311,"data":"    época 20 · loss 0.3481 · 5s\n"}
+,{"stream_name":"stdout","time":600.003949914,"data":"    época 30 · loss 0.2859 · 5s\n"}
+,{"stream_name":"stdout","time":647.155803135,"data":"    época 10 · loss 0.5215 · 5s\n"}
+,{"stream_name":"stdout","time":692.501923213,"data":"    época 20 · loss 0.3478 · 5s\n"}
+,{"stream_name":"stdout","time":737.788613728,"data":"    época 30 · loss 0.2843 · 5s\n"}
+,{"stream_name":"stdout","time":784.822732911,"data":"    época 10 · loss 0.5262 · 5s\n"}
+,{"stream_name":"stdout","time":830.041869437,"data":"    época 20 · loss 0.3456 · 5s\n"}
+,{"stream_name":"stdout","time":875.307714318,"data":"    época 30 · loss 0.2836 · 5s\n"}
+,{"stream_name":"stdout","time":878.8757045,"data":"FINAL N8_lr2_swa18 {'LAGS': [-6, -3, -2, -1, 0, 1, 2, 3, 6], 'WIDTH': 48, 'EPOCHS': 30, 'BATCH': 32, 'LR': 0.002, 'WD': 0.01, 'LOSS': 'rmse', 'LOSS_W': None, 'EMA': 0.998, 'BASE': 'delta', 'NOISE': 0.05, 'DROPOUT': 0.1, 'TERRAIN': False, 'SWA_FROM': 18} [0, 1, 2]\n"}
+,{"stream_name":"stdout","time":925.551499542,"data":"    época 10 · loss 0.7198 · 5s\n"}
+,{"stream_name":"stdout","time":970.646559367,"data":"    época 20 · loss 0.5844 · 5s\n"}
+,{"stream_name":"stdout","time":1015.999484896,"data":"    época 30 · loss 0.5221 · 5s\n"}
+,{"stream_name":"stdout","time":1062.961263757,"data":"    época 10 · loss 0.7170 · 5s\n"}
+,{"stream_name":"stdout","time":1108.236906673,"data":"    época 20 · loss 0.5798 · 5s\n"}
+,{"stream_name":"stdout","time":1153.588449626,"data":"    época 30 · loss 0.5166 · 5s\n"}
+,{"stream_name":"stdout","time":1200.754930852,"data":"    época 10 · loss 0.7209 · 5s\n"}
+,{"stream_name":"stdout","time":1246.065510731,"data":"    época 20 · loss 0.5852 · 5s\n"}
+,{"stream_name":"stdout","time":1291.256911063,"data":"    época 30 · loss 0.5208 · 5s\n"}
+,{"stream_name":"stdout","time":1296.493795195,"data":"final: 21.1 min\n"}
+,{"stream_name":"stdout","time":1298.050841589,"data":"ids verificados contra sample_submission.csv\n"}
+,{"stream_name":"stdout","time":1301.035817172,"data":"downscaler_fA1.pt · 43.7 MB\n"}
+,{"stream_name":"stderr","time":1307.021902312,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1307.02194543,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1307.256139346,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1307.256187082,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1308.265288004,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1308.348161275,"data":"[NbConvertApp] Writing 26812 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1311.155790717,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1311.865738647,"data":"[NbConvertApp] Writing 421808 bytes to __results__.html\n"}
+]

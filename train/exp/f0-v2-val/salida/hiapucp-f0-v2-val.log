@@ -1,0 +1,106 @@
+[{"stream_name":"stderr","time":6.590733456,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.590781787,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.590791351,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.5907942649999995,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.171441281,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.171485418,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.171490887,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.171494498,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.201104319,"data":"f0-v2-val {'USE_TERRAIN': True, 'USE_UNET': True, 'USE_UV_WEIGHT': False, 'USE_COSINE': True, 'USE_EMA': True, 'OFFSETS': [-2, -1, 0], 'LOSS_R_DESDE': None, 'EPOCHS': 25, 'UV_WEIGHT': 1.5, 'LR': 0.002, 'EMA_DECAY': 0.995, 'UNET_WIDTH': 48, 'DROPOUT': 0.1, 'SEEDS': [0, 1, 2], 'FULL_TRAIN': False, 'STOP_EPOCHS': None}\n"}
+,{"stream_name":"stdout","time":17.302214617,"data":"Train  X (GFS): (2935, 17, 13, 4)  Y (WRF): (2935, 70, 35, 4)  horas: 2024021800 → 2024063023\n"}
+,{"stream_name":"stdout","time":17.302267393,"data":"Test   X (GFS): (792, 17, 13, 4)  horas: 2024070200 → 2024080423\n"}
+,{"stream_name":"stdout","time":17.302274969,"data":"DEM: (70, 35) 115–5782 m\n"}
+,{"stream_name":"stdout","time":17.446371481,"data":"Baseline 1 · climatología: (np.float32(0.0), {'RH': np.float32(17.177), 'T': np.float32(2.01), 'U': np.float32(2.261), 'V': np.float32(1.946)})\n"}
+,{"stream_name":"stdout","time":17.572010035,"data":"(2935, 3, 17, 13, 4) (792, 3, 17, 13, 4)\n"}
+,{"stream_name":"stdout","time":19.269832234,"data":"Tesla T4\n"}
+,{"stream_name":"stdout","time":31.850091055,"data":"seed 0 · época 01 · loss 0.780 · score val 0.1944 · 8s\n"}
+,{"stream_name":"stdout","time":36.173377174,"data":"seed 0 · época 02 · loss 0.617 · score val 0.2374 · 4s\n"}
+,{"stream_name":"stdout","time":40.529042309,"data":"seed 0 · época 03 · loss 0.560 · score val 0.2636 · 4s\n"}
+,{"stream_name":"stdout","time":44.891490052,"data":"seed 0 · época 04 · loss 0.521 · score val 0.2839 · 4s\n"}
+,{"stream_name":"stdout","time":49.293866546,"data":"seed 0 · época 05 · loss 0.504 · score val 0.2936 · 4s\n"}
+,{"stream_name":"stdout","time":53.718614731,"data":"seed 0 · época 06 · loss 0.488 · score val 0.3043 · 4s\n"}
+,{"stream_name":"stdout","time":58.174950412,"data":"seed 0 · época 07 · loss 0.468 · score val 0.3113 · 4s\n"}
+,{"stream_name":"stdout","time":62.666354527,"data":"seed 0 · época 08 · loss 0.459 · score val 0.3165 · 4s\n"}
+,{"stream_name":"stdout","time":67.16534397,"data":"seed 0 · época 09 · loss 0.442 · score val 0.3230 · 4s\n"}
+,{"stream_name":"stdout","time":71.680939701,"data":"seed 0 · época 10 · loss 0.433 · score val 0.3276 · 5s\n"}
+,{"stream_name":"stdout","time":76.233501892,"data":"seed 0 · época 11 · loss 0.416 · score val 0.3315 · 5s\n"}
+,{"stream_name":"stdout","time":80.814639105,"data":"seed 0 · época 12 · loss 0.409 · score val 0.3331 · 5s\n"}
+,{"stream_name":"stdout","time":85.41495547,"data":"seed 0 · época 13 · loss 0.396 · score val 0.3352 · 5s\n"}
+,{"stream_name":"stdout","time":90.052297992,"data":"seed 0 · época 14 · loss 0.386 · score val 0.3359 · 5s\n"}
+,{"stream_name":"stdout","time":94.722775137,"data":"seed 0 · época 15 · loss 0.376 · score val 0.3366 · 5s\n"}
+,{"stream_name":"stdout","time":99.419075299,"data":"seed 0 · época 16 · loss 0.366 · score val 0.3379 · 5s\n"}
+,{"stream_name":"stdout","time":104.150472568,"data":"seed 0 · época 17 · loss 0.356 · score val 0.3377 · 5s\n"}
+,{"stream_name":"stdout","time":108.921748718,"data":"seed 0 · época 18 · loss 0.345 · score val 0.3376 · 5s\n"}
+,{"stream_name":"stdout","time":113.747892532,"data":"seed 0 · época 19 · loss 0.336 · score val 0.3376 · 5s\n"}
+,{"stream_name":"stdout","time":118.604189239,"data":"seed 0 · época 20 · loss 0.326 · score val 0.3369 · 5s\n"}
+,{"stream_name":"stdout","time":123.51000648,"data":"seed 0 · época 21 · loss 0.319 · score val 0.3362 · 5s\n"}
+,{"stream_name":"stdout","time":128.456811484,"data":"seed 0 · época 22 · loss 0.313 · score val 0.3355 · 5s\n"}
+,{"stream_name":"stdout","time":133.413212682,"data":"seed 0 · época 23 · loss 0.308 · score val 0.3347 · 5s\n"}
+,{"stream_name":"stdout","time":138.354376503,"data":"seed 0 · época 24 · loss 0.305 · score val 0.3344 · 5s\n"}
+,{"stream_name":"stdout","time":143.237790112,"data":"seed 0 · época 25 · loss 0.303 · score val 0.3338 · 5s\n"}
+,{"stream_name":"stdout","time":148.47560987,"data":"seed 1 · época 01 · loss 0.796 · score val 0.1999 · 5s\n"}
+,{"stream_name":"stdout","time":153.279600209,"data":"seed 1 · época 02 · loss 0.615 · score val 0.2453 · 5s\n"}
+,{"stream_name":"stdout","time":158.070799047,"data":"seed 1 · época 03 · loss 0.554 · score val 0.2632 · 5s\n"}
+,{"stream_name":"stdout","time":162.820855404,"data":"seed 1 · época 04 · loss 0.530 · score val 0.2765 · 5s\n"}
+,{"stream_name":"stdout","time":167.585255805,"data":"seed 1 · época 05 · loss 0.505 · score val 0.2887 · 5s\n"}
+,{"stream_name":"stdout","time":172.332195822,"data":"seed 1 · época 06 · loss 0.488 · score val 0.2986 · 5s\n"}
+,{"stream_name":"stdout","time":177.078674659,"data":"seed 1 · época 07 · loss 0.473 · score val 0.3063 · 5s\n"}
+,{"stream_name":"stdout","time":181.867041628,"data":"seed 1 · época 08 · loss 0.459 · score val 0.3141 · 5s\n"}
+,{"stream_name":"stdout","time":186.630448996,"data":"seed 1 · época 09 · loss 0.446 · score val 0.3175 · 5s\n"}
+,{"stream_name":"stdout","time":191.414478922,"data":"seed 1 · época 10 · loss 0.436 · score val 0.3213 · 5s\n"}
+,{"stream_name":"stdout","time":196.203986733,"data":"seed 1 · época 11 · loss 0.424 · score val 0.3253 · 5s\n"}
+,{"stream_name":"stdout","time":201.017230479,"data":"seed 1 · época 12 · loss 0.415 · score val 0.3273 · 5s\n"}
+,{"stream_name":"stdout","time":205.827308452,"data":"seed 1 · época 13 · loss 0.402 · score val 0.3297 · 5s\n"}
+,{"stream_name":"stdout","time":210.65246698,"data":"seed 1 · época 14 · loss 0.391 · score val 0.3309 · 5s\n"}
+,{"stream_name":"stdout","time":215.482890774,"data":"seed 1 · época 15 · loss 0.381 · score val 0.3321 · 5s\n"}
+,{"stream_name":"stdout","time":220.307198213,"data":"seed 1 · época 16 · loss 0.370 · score val 0.3326 · 5s\n"}
+,{"stream_name":"stdout","time":225.124002085,"data":"seed 1 · época 17 · loss 0.364 · score val 0.3334 · 5s\n"}
+,{"stream_name":"stdout","time":229.916441985,"data":"seed 1 · época 18 · loss 0.351 · score val 0.3329 · 5s\n"}
+,{"stream_name":"stdout","time":234.71969279,"data":"seed 1 · época 19 · loss 0.342 · score val 0.3326 · 5s\n"}
+,{"stream_name":"stdout","time":239.506741876,"data":"seed 1 · época 20 · loss 0.333 · score val 0.3321 · 5s\n"}
+,{"stream_name":"stdout","time":244.285235835,"data":"seed 1 · época 21 · loss 0.325 · score val 0.3311 · 5s\n"}
+,{"stream_name":"stdout","time":249.073435863,"data":"seed 1 · época 22 · loss 0.319 · score val 0.3303 · 5s\n"}
+,{"stream_name":"stdout","time":253.856864817,"data":"seed 1 · época 23 · loss 0.314 · score val 0.3292 · 5s\n"}
+,{"stream_name":"stdout","time":258.641387004,"data":"seed 1 · época 24 · loss 0.311 · score val 0.3284 · 5s\n"}
+,{"stream_name":"stdout","time":263.424523036,"data":"seed 1 · época 25 · loss 0.309 · score val 0.3273 · 5s\n"}
+,{"stream_name":"stdout","time":268.605823325,"data":"seed 2 · época 01 · loss 0.792 · score val 0.1953 · 5s\n"}
+,{"stream_name":"stdout","time":273.39874377,"data":"seed 2 · época 02 · loss 0.617 · score val 0.2388 · 5s\n"}
+,{"stream_name":"stdout","time":278.184660736,"data":"seed 2 · época 03 · loss 0.572 · score val 0.2557 · 5s\n"}
+,{"stream_name":"stdout","time":282.983063943,"data":"seed 2 · época 04 · loss 0.539 · score val 0.2661 · 5s\n"}
+,{"stream_name":"stdout","time":287.773640317,"data":"seed 2 · época 05 · loss 0.507 · score val 0.2834 · 5s\n"}
+,{"stream_name":"stdout","time":292.563364877,"data":"seed 2 · época 06 · loss 0.495 · score val 0.2928 · 5s\n"}
+,{"stream_name":"stdout","time":297.360600911,"data":"seed 2 · época 07 · loss 0.481 · score val 0.3007 · 5s\n"}
+,{"stream_name":"stdout","time":302.163653018,"data":"seed 2 · época 08 · loss 0.462 · score val 0.3113 · 5s\n"}
+,{"stream_name":"stdout","time":306.966096381,"data":"seed 2 · época 09 · loss 0.451 · score val 0.3166 · 5s\n"}
+,{"stream_name":"stdout","time":311.777404606,"data":"seed 2 · época 10 · loss 0.442 · score val 0.3222 · 5s\n"}
+,{"stream_name":"stdout","time":316.583539763,"data":"seed 2 · época 11 · loss 0.425 · score val 0.3281 · 5s\n"}
+,{"stream_name":"stdout","time":321.37885385,"data":"seed 2 · época 12 · loss 0.416 · score val 0.3310 · 5s\n"}
+,{"stream_name":"stdout","time":326.175582922,"data":"seed 2 · época 13 · loss 0.402 · score val 0.3338 · 5s\n"}
+,{"stream_name":"stdout","time":330.97917703,"data":"seed 2 · época 14 · loss 0.396 · score val 0.3367 · 5s\n"}
+,{"stream_name":"stdout","time":335.783666066,"data":"seed 2 · época 15 · loss 0.380 · score val 0.3401 · 5s\n"}
+,{"stream_name":"stdout","time":340.577108635,"data":"seed 2 · época 16 · loss 0.371 · score val 0.3416 · 5s\n"}
+,{"stream_name":"stdout","time":345.377025817,"data":"seed 2 · época 17 · loss 0.360 · score val 0.3425 · 5s\n"}
+,{"stream_name":"stdout","time":350.192542067,"data":"seed 2 · época 18 · loss 0.352 · score val 0.3435 · 5s\n"}
+,{"stream_name":"stdout","time":354.975595379,"data":"seed 2 · época 19 · loss 0.341 · score val 0.3437 · 5s\n"}
+,{"stream_name":"stdout","time":359.770973999,"data":"seed 2 · época 20 · loss 0.333 · score val 0.3436 · 5s\n"}
+,{"stream_name":"stdout","time":364.57399474,"data":"seed 2 · época 21 · loss 0.325 · score val 0.3435 · 5s\n"}
+,{"stream_name":"stdout","time":369.36868391,"data":"seed 2 · época 22 · loss 0.319 · score val 0.3429 · 5s\n"}
+,{"stream_name":"stdout","time":374.155781053,"data":"seed 2 · época 23 · loss 0.314 · score val 0.3423 · 5s\n"}
+,{"stream_name":"stdout","time":378.959928237,"data":"seed 2 · época 24 · loss 0.311 · score val 0.3417 · 5s\n"}
+,{"stream_name":"stdout","time":383.771104673,"data":"seed 2 · época 25 · loss 0.309 · score val 0.3411 · 5s\n"}
+,{"stream_name":"stdout","time":384.00573221,"data":"          id        tipo  seed  params_M  mejor_epoca  score_val  rmse_RH  rmse_T  rmse_U  rmse_V\n"}
+,{"stream_name":"stdout","time":384.005761003,"data":"0  f0-v2-val     semilla   0.0      1.14         16.0     0.3379    9.772   0.990   1.719   1.608\n"}
+,{"stream_name":"stdout","time":384.005811375,"data":"1  f0-v2-val     semilla   1.0      1.14         17.0     0.3334    9.880   1.009   1.721   1.611\n"}
+,{"stream_name":"stdout","time":384.005818486,"data":"2  f0-v2-val     semilla   2.0      1.14         19.0     0.3437    9.606   0.971   1.714   1.604\n"}
+,{"stream_name":"stdout","time":384.005821894,"data":"3  f0-v2-val  ensamble_3   NaN       NaN          NaN     0.3527    9.446   0.968   1.687   1.578\n"}
+,{"stream_name":"stderr","time":390.065231005,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":390.065279727,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":390.199541972,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":390.199563263,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":391.046055702,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":391.132900624,"data":"[NbConvertApp] Writing 129418 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":393.645197821,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":394.226826176,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":394.226857734,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":394.227156267,"data":"[NbConvertApp] Writing 395306 bytes to __results__.html\n"}
+]

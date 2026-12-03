@@ -1,0 +1,2 @@
+EXPERIMENTS = {'x': ALL_EXPS['N8_d4']}
+SEEDS=[0]

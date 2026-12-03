@@ -1,0 +1,101 @@
+[{"stream_name":"stderr","time":7.187083713,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.187140511,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.18714727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.187151166,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.772058405,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.772086647,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.7720921579999995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.772102901,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.221192328,"data":"device: cuda | MODE: experimentos | RUN: s4b\n"}
+,{"stream_name":"stdout","time":16.847116654,"data":"train (2935, 17, 13, 4) (2935, 70, 35, 4) | test (792, 17, 13, 4)\n"}
+,{"stream_name":"stdout","time":16.847148156,"data":"B: train 2239 val 696 denom [24.988  2.052  2.271  1.901]\n"}
+,{"stream_name":"stdout","time":17.939798546,"data":"[N8_lin · B · semilla 0]\n"}
+,{"stream_name":"stdout","time":49.632739524,"data":"    época 05 · loss 0.8887 · 3s · score 0.2888\n"}
+,{"stream_name":"stdout","time":69.768373311,"data":"    época 10 · loss 0.8050 · 4s · score 0.3439\n"}
+,{"stream_name":"stdout","time":90.418368286,"data":"    época 15 · loss 0.7375 · 4s · score 0.3718\n"}
+,{"stream_name":"stdout","time":110.610310877,"data":"    época 20 · loss 0.6717 · 4s · score 0.3775\n"}
+,{"stream_name":"stdout","time":130.676394703,"data":"    época 25 · loss 0.6221 · 4s · score 0.3731\n"}
+,{"stream_name":"stdout","time":150.896911886,"data":"    época 30 · loss 0.6071 · 4s · score 0.3666\n"}
+,{"stream_name":"stdout","time":150.928880955,"data":"  → última 0.3666 · mejor 0.3775 (ép 20) · RH 0.398 T 0.486 U 0.780 V 0.870 · 133s\n"}
+,{"stream_name":"stdout","time":150.929855806,"data":"[N8_lin · B · semilla 1]\n"}
+,{"stream_name":"stdout","time":172.408256255,"data":"    época 05 · loss 0.8937 · 4s · score 0.2911\n"}
+,{"stream_name":"stdout","time":192.638541219,"data":"    época 10 · loss 0.7986 · 4s · score 0.3444\n"}
+,{"stream_name":"stdout","time":212.85031284,"data":"    época 15 · loss 0.7349 · 4s · score 0.3711\n"}
+,{"stream_name":"stdout","time":233.063622291,"data":"    época 20 · loss 0.6683 · 4s · score 0.3765\n"}
+,{"stream_name":"stdout","time":253.287268424,"data":"    época 25 · loss 0.6209 · 4s · score 0.3717\n"}
+,{"stream_name":"stdout","time":273.558250035,"data":"    época 30 · loss 0.6064 · 4s · score 0.3650\n"}
+,{"stream_name":"stdout","time":273.590968149,"data":"  → última 0.3650 · mejor 0.3766 (ép 19) · RH 0.398 T 0.493 U 0.782 V 0.867 · 123s\n"}
+,{"stream_name":"stdout","time":273.591656803,"data":"[N8_lin · B · semilla 2]\n"}
+,{"stream_name":"stdout","time":294.978247625,"data":"    época 05 · loss 0.8901 · 4s · score 0.2909\n"}
+,{"stream_name":"stdout","time":315.240688697,"data":"    época 10 · loss 0.7969 · 4s · score 0.3462\n"}
+,{"stream_name":"stdout","time":335.508684448,"data":"    época 15 · loss 0.7287 · 4s · score 0.3734\n"}
+,{"stream_name":"stdout","time":355.766813517,"data":"    época 20 · loss 0.6618 · 4s · score 0.3784\n"}
+,{"stream_name":"stdout","time":375.986321731,"data":"    época 25 · loss 0.6137 · 4s · score 0.3734\n"}
+,{"stream_name":"stdout","time":396.206359049,"data":"    época 30 · loss 0.5993 · 4s · score 0.3661\n"}
+,{"stream_name":"stdout","time":396.237213449,"data":"  → última 0.3661 · mejor 0.3785 (ép 19) · RH 0.398 T 0.482 U 0.780 V 0.874 · 123s\n"}
+,{"stream_name":"stdout","time":396.445666222,"data":"  ⇒ ensamble de 3 semillas: 0.3890 (2 semillas: 0.3822)\n"}
+,{"stream_name":"stdout","time":398.682070348,"data":"[N8_ridge · B · semilla 0]\n"}
+,{"stream_name":"stderr","time":403.745319891,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:217\n"}
+,{"stream_name":"stderr","time":403.745373777,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:218\n"}
+,{"stream_name":"stderr","time":403.745412481,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:219\n"}
+,{"stream_name":"stderr","time":403.77145718,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_queue_destroy_internal at /builder/magma/magma-cuda130/magma-2.6.1/interface_cuda/interface.cpp:1205\n"}
+,{"stream_name":"stderr","time":403.787914475,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:217\n"}
+,{"stream_name":"stderr","time":403.78793435,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:218\n"}
+,{"stream_name":"stderr","time":403.787940447,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:219\n"}
+,{"stream_name":"stderr","time":403.787944582,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_queue_destroy_internal at /builder/magma/magma-cuda130/magma-2.6.1/interface_cuda/interface.cpp:1205\n"}
+,{"stream_name":"stderr","time":403.78794867,"data":"\n"}
+,{"stream_name":"stderr","time":403.787952055,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:217\n"}
+,{"stream_name":"stderr","time":403.787955977,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:218\n"}
+,{"stream_name":"stderr","time":403.787959789,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_sgetrf_batched at /builder/magma/magma-cuda130/magma-2.6.1/src/sgetrf_batched.cpp:219\n"}
+,{"stream_name":"stderr","time":403.787963591,"data":"CUDA runtime error: an illegal memory access was encountered (700) in magma_queue_destroy_internal at /builder/magma/magma-cuda130/magma-2.6.1/interface_cuda/interface.cpp:1205\n"}
+,{"stream_name":"stderr","time":407.492853837,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":407.493604893,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":407.493622711,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":407.493631134,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":407.493648509,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":407.493653446,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":407.493657375,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":407.493661256,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":407.493665574,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":407.493669461,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":407.493673572,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":407.493684214,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":407.493687665,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":407.493690357,"data":"AcceleratorError                          Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":407.493693056,"data":"/tmp/ipykernel_23/1806356228.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":407.493695987,"data":"    395             t0 = time.time()\n"}
+,{"stream_name":"stderr","time":407.49369863,"data":"    396             print(f'[{name} · B · semilla {seed}]', flush=True)\n"}
+,{"stream_name":"stderr","time":407.493702137,"data":"--\u003e 397             _, r = train_model(cfg, I_TR, I_VA, seed, DENOM)\n"}
+,{"stream_name":"stderr","time":407.49370504,"data":"    398             preds.append(r['pred'])\n"}
+,{"stream_name":"stderr","time":407.493707691,"data":"    399             PRED_STORE[f'{name}__s{seed}'] = r['pred'].astype(np.float16)\n"}
+,{"stream_name":"stderr","time":407.493710482,"data":"\n"}
+,{"stream_name":"stderr","time":407.49371309,"data":"/tmp/ipykernel_23/1806356228.py in train_model(cfg, idx_tr, idx_va, seed, denom, log_every)\n"}
+,{"stream_name":"stderr","time":407.493715853,"data":"    322         print(f'    bagging: {keep.sum()}/{len(ud)} días, {len(idx_tr)} horas', flush=True)\n"}
+,{"stream_name":"stderr","time":407.493718718,"data":"    323     Wt, _ = get_windows(cfg['LAGS'])\n"}
+,{"stream_name":"stderr","time":407.493721354,"data":"--\u003e 324     model = Downscaler(cfg, make_stats(idx_tr, cfg)).to(dev)\n"}
+,{"stream_name":"stderr","time":407.493724101,"data":"    325     ema = copy.deepcopy(model).requires_grad_(False) if cfg['EMA'] else model\n"}
+,{"stream_name":"stderr","time":407.493726944,"data":"    326     E, bsz = cfg['EPOCHS'], cfg['BATCH']\n"}
+,{"stream_name":"stderr","time":407.493729634,"data":"\n"}
+,{"stream_name":"stderr","time":407.493732155,"data":"/tmp/ipykernel_23/1806356228.py in make_stats(idx, cfg)\n"}
+,{"stream_name":"stderr","time":407.493734845,"data":"    209         XtX = A.transpose(1, 2) @ A\n"}
+,{"stream_name":"stderr","time":407.493738153,"data":"    210         I = torch.eye(XtX.shape[-1], device=dev) * cfg.get('RIDGE_LAM', 0.1) * len(idx)\n"}
+,{"stream_name":"stderr","time":407.493740971,"data":"--\u003e 211         W = torch.linalg.solve(XtX + I, A.transpose(1, 2) @ T)              # (2450, 4L+3, 4)\n"}
+,{"stream_name":"stderr","time":407.493743757,"data":"    212         rw = W.reshape(70, 35, -1, 4).cpu().numpy().astype(np.float32)\n"}
+,{"stream_name":"stderr","time":407.493749941,"data":"    213         base = clim[h] + np.einsum('nijf,ijfv-\u003enijv', Fe, rw)\n"}
+,{"stream_name":"stderr","time":407.493752771,"data":"\n"}
+,{"stream_name":"stderr","time":407.493755255,"data":"AcceleratorError: CUDA error: an illegal memory access was encountered\n"}
+,{"stream_name":"stderr","time":407.493757987,"data":"Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\n"}
+,{"stream_name":"stderr","time":407.4937609,"data":"CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\n"}
+,{"stream_name":"stderr","time":407.493763743,"data":"For debugging consider passing CUDA_LAUNCH_BLOCKING=1\n"}
+,{"stream_name":"stderr","time":407.493766399,"data":"Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"}
+,{"stream_name":"stderr","time":407.493769088,"data":"\n"}
+,{"stream_name":"stderr","time":407.493771587,"data":"\n"}
+,{"stream_name":"stderr","time":409.742518342,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":409.742578674,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":409.888479997,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":409.888506034,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":410.775647694,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":410.854948061,"data":"[NbConvertApp] Writing 40618 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":413.604348539,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":414.279123501,"data":"[NbConvertApp] Writing 459450 bytes to __results__.html\n"}
+]

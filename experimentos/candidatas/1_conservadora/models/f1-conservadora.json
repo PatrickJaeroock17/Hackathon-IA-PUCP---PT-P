@@ -1,0 +1,30 @@
+{
+  "USE_TERRAIN": false,
+  "USE_UNET": false,
+  "USE_UV_WEIGHT": false,
+  "USE_COSINE": false,
+  "USE_EMA": false,
+  "OFFSETS": [
+    -2,
+    -1,
+    0
+  ],
+  "LOSS_R_DESDE": null,
+  "EPOCHS": 25,
+  "UV_WEIGHT": 1.5,
+  "LR": 0.002,
+  "EMA_DECAY": 0.995,
+  "UNET_WIDTH": 48,
+  "DROPOUT": 0.1,
+  "SEEDS": [
+    0,
+    1,
+    2
+  ],
+  "FULL_TRAIN": true,
+  "STOP_EPOCHS": [
+    25,
+    25,
+    25
+  ]
+}
