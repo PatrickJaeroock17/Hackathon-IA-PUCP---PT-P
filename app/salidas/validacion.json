@@ -1,0 +1,48 @@
+{
+  "ventana": "2024061600 - 2024063023 UTC (336 horas)",
+  "modelo": "ensamble reentrenado con 18 feb - 15 jun (no vio 16-30 jun)",
+  "zonas": {
+    "todo el dominio (2450 celdas de 3 km)": {
+      "helada": {
+        "noches": 14,
+        "casos": 34300,
+        "error_medio_C": 0.72,
+        "sesgo_C": 0.29,
+        "noches_con_helada_real": 4812,
+        "detectadas_pct": 97.7,
+        "avisos": 8559,
+        "falsas_alarmas_pct": 45.1,
+        "helada_probable_acierta_pct": 87.8
+      },
+      "fuego": {
+        "casos": 823200,
+        "error_medio_indice": 3.45,
+        "horas_peligrosas_reales": 109580,
+        "detectadas_pct": 75.3,
+        "marcadas": 127293,
+        "falsas_alarmas_pct": 35.2
+      }
+    },
+    "los 19 lugares de la app": {
+      "helada": {
+        "noches": 14,
+        "casos": 266,
+        "error_medio_C": 0.75,
+        "sesgo_C": -0.11,
+        "noches_con_helada_real": 0,
+        "detectadas_pct": null,
+        "avisos": 14,
+        "falsas_alarmas_pct": 100.0,
+        "helada_probable_acierta_pct": null
+      },
+      "fuego": {
+        "casos": 6384,
+        "error_medio_indice": 4.84,
+        "horas_peligrosas_reales": 1326,
+        "detectadas_pct": 63.4,
+        "marcadas": 1199,
+        "falsas_alarmas_pct": 29.9
+      }
+    }
+  }
+}

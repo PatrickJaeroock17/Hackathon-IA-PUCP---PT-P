@@ -1,0 +1,1875 @@
+ubigeo,distrito,provincia,departamento,lat,lon,altitud
+010101,Chachapoyas,Chachapoyas,Amazonas,-6.2294,-77.8728,2338
+010102,Asunción,Chachapoyas,Amazonas,-6.0325,-77.7108,2823
+010103,Balsas,Chachapoyas,Amazonas,-6.8358,-78.0197,859
+010104,Cheto,Chachapoyas,Amazonas,-6.2556,-77.7008,2143
+010105,Chiliquín,Chachapoyas,Amazonas,-6.0783,-77.7375,2677
+010106,Chuquibamba,Chachapoyas,Amazonas,-6.935,-77.8542,2803
+010107,Granada,Chachapoyas,Amazonas,-6.1064,-77.6286,3041
+010108,Huancas,Chachapoyas,Amazonas,-6.1736,-77.8644,2591
+010109,La Jalca,Chachapoyas,Amazonas,-6.4847,-77.815,2869
+010110,Leimebamba,Chachapoyas,Amazonas,-6.7075,-77.8039,2226
+010111,Levanto,Chachapoyas,Amazonas,-6.3078,-77.8992,2681
+010112,Magdalena,Chachapoyas,Amazonas,-6.3731,-77.9017,1892
+010113,Mariscal Castilla,Chachapoyas,Amazonas,-6.5944,-77.8086,2210
+010114,Molinopampa,Chachapoyas,Amazonas,-6.2092,-77.6692,2405
+010115,Montevideo,Chachapoyas,Amazonas,-6.6181,-77.8022,2421
+010116,Olleros,Chachapoyas,Amazonas,-6.0239,-77.6764,3053
+010117,Quinjalca,Chachapoyas,Amazonas,-6.0914,-77.6786,3151
+010118,San Francisco de Daguas,Chachapoyas,Amazonas,-6.2292,-77.74,2254
+010119,San Isidro de Maino,Chachapoyas,Amazonas,-6.3372,-77.8806,2339
+010120,Soloco,Chachapoyas,Amazonas,-6.2606,-77.7442,2387
+010121,Sonche,Chachapoyas,Amazonas,-6.2189,-77.7753,2089
+010201,Bagua,Bagua,Amazonas,-5.6389,-78.5311,408
+010202,Aramango,Bagua,Amazonas,-5.4164,-78.4378,502
+010203,Copallín,Bagua,Amazonas,-5.675,-78.4231,693
+010204,El Parco,Bagua,Amazonas,-5.625,-78.4753,626
+010205,Imaza,Bagua,Amazonas,-5.1636,-78.2889,317
+010206,La Peca,Bagua,Amazonas,-5.6119,-78.4369,892
+010301,Jumbilla,Bongara,Amazonas,-5.9044,-77.7978,2081
+010302,Chisquilla,Bongara,Amazonas,-5.8975,-77.7861,2057
+010303,Churuja,Bongara,Amazonas,-6.0194,-77.9519,1399
+010304,Corosha,Bongara,Amazonas,-5.8433,-77.8225,2297
+010305,Cuispes,Bongara,Amazonas,-5.9283,-77.9461,1912
+010306,Florida,Bongara,Amazonas,-5.8261,-77.9694,2251
+010307,Jazan,Bongara,Amazonas,-5.9414,-77.9772,1342
+010308,Recta,Bongara,Amazonas,-5.9178,-77.7889,2166
+010309,San Carlos,Bongara,Amazonas,-5.9661,-77.9453,1942
+010310,Shipasbamba,Bongara,Amazonas,-5.9106,-77.9806,1668
+010311,Valera,Bongara,Amazonas,-6.0428,-77.9192,1928
+010312,Yambrasbamba,Bongara,Amazonas,-5.7353,-77.925,1887
+010401,Nieva,Condorcanqui,Amazonas,-4.5922,-77.8644,189
+010402,El Cenepa,Condorcanqui,Amazonas,-4.4556,-78.1589,253
+010403,Rio Santiago,Condorcanqui,Amazonas,-4.0158,-77.7608,190
+010501,Lámud,Luya,Amazonas,-6.1392,-77.9522,2328
+010502,Camporredondo,Luya,Amazonas,-6.2133,-78.32,1748
+010503,Cocabamba,Luya,Amazonas,-6.6142,-78.005,2273
+010504,Colcamar,Luya,Amazonas,-6.2994,-77.9731,2355
+010505,Conila,Luya,Amazonas,-6.1592,-78.1419,2767
+010506,Inguilpata,Luya,Amazonas,-6.2394,-77.9539,2380
+010507,Longuita,Luya,Amazonas,-6.4136,-77.9683,2799
+010508,Lonya Chico,Luya,Amazonas,-6.2297,-77.955,2329
+010509,Luya,Luya,Amazonas,-6.1642,-77.9442,2359
+010510,Luya Viejo,Luya,Amazonas,-6.1275,-78.085,2924
+010511,María,Luya,Amazonas,-6.4289,-77.9608,2757
+010512,Ocalli,Luya,Amazonas,-6.2353,-78.2664,1757
+010513,Ocumal,Luya,Amazonas,-6.2825,-78.2108,1898
+010514,Pisuquia,Luya,Amazonas,-6.4533,-78.0919,2049
+010515,Providencia,Luya,Amazonas,-6.2972,-78.2408,1784
+010516,San Cristobal,Luya,Amazonas,-6.1017,-77.9597,2636
+010517,San Francisco del Yeso,Luya,Amazonas,-6.6469,-77.8117,2404
+010518,San Jeronimo,Luya,Amazonas,-6.0597,-77.9744,2498
+010519,San Juan de Lopecancha,Luya,Amazonas,-6.4964,-77.8619,2164
+010520,Santa Catalina,Luya,Amazonas,-6.1136,-78.0608,2574
+010521,Santo Tomás,Luya,Amazonas,-6.5725,-77.8658,2837
+010522,Tingo,Luya,Amazonas,-6.3797,-77.9058,1800
+010523,Trita,Luya,Amazonas,-6.1519,-77.9808,2888
+010601,San Nicolas,Rodriguez de Mendoza,Amazonas,-6.3953,-77.4822,1616
+010602,Chirimoto,Rodriguez de Mendoza,Amazonas,-6.5231,-77.4425,1663
+010603,Cochamal,Rodriguez de Mendoza,Amazonas,-6.4075,-77.5853,1720
+010604,Huambo,Rodriguez de Mendoza,Amazonas,-6.4311,-77.5367,1731
+010605,Limabamba,Rodriguez de Mendoza,Amazonas,-6.4981,-77.4989,1677
+010606,Longar,Rodriguez de Mendoza,Amazonas,-6.3858,-77.5467,1623
+010607,Mariscal Benavides,Rodriguez de Mendoza,Amazonas,-6.3861,-77.5044,1592
+010608,Milpuc,Rodriguez de Mendoza,Amazonas,-6.5,-77.4364,1665
+010609,Omia,Rodriguez de Mendoza,Amazonas,-6.4678,-77.3956,1368
+010610,Santa Rosa,Rodriguez de Mendoza,Amazonas,-6.4536,-77.4553,1770
+010611,Totora,Rodriguez de Mendoza,Amazonas,-6.4931,-77.4717,1674
+010612,Vista Alegre,Rodriguez de Mendoza,Amazonas,-6.1508,-77.3039,1504
+010701,Bagua Grande,Utcubamba,Amazonas,-5.7547,-78.4428,444
+010702,Cajaruro,Utcubamba,Amazonas,-5.7364,-78.4267,469
+010703,Cumba,Utcubamba,Amazonas,-5.9356,-78.6636,477
+010704,El Milagro,Utcubamba,Amazonas,-5.6378,-78.5583,392
+010705,Jamalca,Utcubamba,Amazonas,-5.8942,-78.2378,1184
+010706,Lonya Grande,Utcubamba,Amazonas,-6.0964,-78.4225,1269
+010707,Yamón,Utcubamba,Amazonas,-6.0508,-78.5289,1052
+020101,Huaraz,Huaraz,Áncash,-9.5297,-77.5292,3073
+020102,Cochabamba,Huaraz,Áncash,-9.495,-77.8594,2135
+020103,Colcabamba,Huaraz,Áncash,-9.5947,-77.8086,3154
+020104,Huanchay,Huaraz,Áncash,-9.7236,-77.8186,2592
+020105,Independencia,Huaraz,Áncash,-9.5144,-77.5325,3047
+020106,Jangas,Huaraz,Áncash,-9.4006,-77.5775,2824
+020107,La Libertad,Huaraz,Áncash,-9.6331,-77.7414,3343
+020108,Olleros,Huaraz,Áncash,-9.6667,-77.4656,3443
+020109,Pampas,Huaraz,Áncash,-9.6553,-77.8261,3698
+020110,Pariacoto,Huaraz,Áncash,-9.5594,-77.8906,1264
+020111,Pira,Huaraz,Áncash,-9.5811,-77.7072,3602
+020112,Tarica,Huaraz,Áncash,-9.3936,-77.575,2832
+020201,Aija,Aija,Áncash,-9.7803,-77.6106,3421
+020202,Coris,Aija,Áncash,-9.8206,-77.7194,2903
+020203,Huacllán,Aija,Áncash,-9.7981,-77.6753,3020
+020204,La Merced,Aija,Áncash,-9.7356,-77.6161,3311
+020205,Succha,Aija,Áncash,-9.8231,-77.6497,3167
+020301,Llamellín,Antonio Raymondi,Áncash,-9.1008,-77.0169,3400
+020302,Aczo,Antonio Raymondi,Áncash,-9.1519,-76.9889,2680
+020303,Chaccho,Antonio Raymondi,Áncash,-9.0597,-77.0583,3371
+020304,Chingas,Antonio Raymondi,Áncash,-9.1186,-76.9919,2866
+020305,Mirgas,Antonio Raymondi,Áncash,-9.0786,-77.0925,3147
+020306,San Juan de Rontoy,Antonio Raymondi,Áncash,-9.1753,-77.0028,3503
+020401,Chacas,Asuncion,Áncash,-9.1622,-77.3658,3387
+020402,Acochaca,Asuncion,Áncash,-9.1147,-77.3683,2864
+020501,Chiquián,Bolognesi,Áncash,-10.1519,-77.1564,3410
+020502,Abelardo Pardo Lezameta,Bolognesi,Áncash,-10.2992,-77.1464,2108
+020503,Antonio Raymondi,Bolognesi,Áncash,-10.1572,-77.4706,2139
+020504,Aquia,Bolognesi,Áncash,-10.0744,-77.145,3356
+020505,Cajacay,Bolognesi,Áncash,-10.1553,-77.4397,2616
+020506,Canis,Bolognesi,Áncash,-10.3389,-77.1689,2465
+020507,Colquioc,Bolognesi,Áncash,-10.3122,-77.6153,772
+020508,Huallanca,Bolognesi,Áncash,-9.8994,-76.9417,3563
+020509,Huasta,Bolognesi,Áncash,-10.1233,-77.1467,3382
+020510,Huayllacayán,Bolognesi,Áncash,-10.245,-77.4347,3287
+020511,La Primavera,Bolognesi,Áncash,-10.3356,-77.1253,2658
+020512,Mangas,Bolognesi,Áncash,-10.3694,-77.1033,3492
+020513,Pacllón,Bolognesi,Áncash,-10.2344,-77.0717,3296
+020514,San Miguel de Corpanqui,Bolognesi,Áncash,-10.285,-77.1989,3405
+020515,Ticllos,Bolognesi,Áncash,-10.2531,-77.1908,3665
+020601,Carhuaz,Carhuaz,Áncash,-9.2814,-77.6467,2663
+020602,Acopampa,Carhuaz,Áncash,-9.2947,-77.6253,2692
+020603,Amashca,Carhuaz,Áncash,-9.2392,-77.6467,2905
+020604,Anta,Carhuaz,Áncash,-9.3578,-77.5989,2800
+020605,Ataquero,Carhuaz,Áncash,-9.2622,-77.6917,2749
+020606,Marcará,Carhuaz,Áncash,-9.3228,-77.6036,2767
+020607,Pariahuanca,Carhuaz,Áncash,-9.3653,-77.5808,2830
+020608,San Miguel de Aco,Carhuaz,Áncash,-9.3683,-77.5644,2956
+020609,Shilla,Carhuaz,Áncash,-9.2317,-77.625,3036
+020610,Tinco,Carhuaz,Áncash,-9.2708,-77.6775,2606
+020611,Yungar,Carhuaz,Áncash,-9.3775,-77.5922,2836
+020701,San Luis,Carlos Fermin Fitzcarrald,Áncash,-9.0942,-77.3289,3145
+020702,San Nicolás,Carlos Fermin Fitzcarrald,Áncash,-8.9758,-77.1892,2890
+020703,Yauya,Carlos Fermin Fitzcarrald,Áncash,-8.9911,-77.2914,3257
+020801,Casma,Casma,Áncash,-9.4758,-78.3064,59
+020802,Buena Vista Alta,Casma,Áncash,-9.4325,-78.2069,225
+020803,Comandante Noel,Casma,Áncash,-9.4625,-78.3847,14
+020804,Yaután,Casma,Áncash,-9.5114,-77.9964,831
+020901,Corongo,Corongo,Áncash,-8.5708,-77.8989,3172
+020902,Aco,Corongo,Áncash,-8.5231,-77.8778,3118
+020903,Bambas,Corongo,Áncash,-8.6025,-77.9969,2943
+020904,Cusca,Corongo,Áncash,-8.5133,-77.8647,3196
+020905,La Pampa,Corongo,Áncash,-8.6611,-77.9008,1803
+020906,Yánac,Corongo,Áncash,-8.6186,-77.8647,2877
+020907,Yupán,Corongo,Áncash,-8.6144,-77.9686,2781
+021001,Huari,Huari,Áncash,-9.3472,-77.1708,3114
+021002,Anra,Huari,Áncash,-9.2347,-76.9264,3197
+021003,Cajay,Huari,Áncash,-9.3258,-77.1575,3175
+021004,Chavín de Huántar,Huari,Áncash,-9.5886,-77.1783,3115
+021005,Huacachi,Huari,Áncash,-9.3156,-76.9386,3498
+021006,Huacchis,Huari,Áncash,-9.2006,-76.7869,3491
+021007,Huachis,Huari,Áncash,-9.41,-77.1,3275
+021008,Huántar,Huari,Áncash,-9.4519,-77.1767,3363
+021009,Masín,Huari,Áncash,-9.3658,-77.0964,2547
+021010,Paucas,Huari,Áncash,-9.1525,-76.8994,3433
+021011,Ponto,Huari,Áncash,-9.3261,-77.0044,3142
+021012,Rahuapampa,Huari,Áncash,-9.3592,-77.0786,2521
+021013,Rapayán,Huari,Áncash,-9.2025,-76.7594,3233
+021014,San Marcos,Huari,Áncash,-9.5242,-77.1569,2988
+021015,San Pedro de Chana,Huari,Áncash,-9.4031,-77.0111,3439
+021016,Uco,Huari,Áncash,-9.1883,-76.9283,3347
+021101,Huarmey,Huarmey,Áncash,-10.0689,-78.1517,30
+021102,Cochapeti,Huarmey,Áncash,-9.9872,-77.6461,3529
+021103,Culebras,Huarmey,Áncash,-9.9503,-78.2222,41
+021104,Huayán,Huarmey,Áncash,-9.8753,-77.7083,2702
+021105,Malvas,Huarmey,Áncash,-9.9297,-77.6578,3132
+021201,Caraz,Huaylas,Áncash,-9.0486,-77.8047,2273
+021202,Huallanca,Huaylas,Áncash,-8.8189,-77.8631,1391
+021203,Huata,Huaylas,Áncash,-9.0164,-77.8614,2712
+021204,Huaylas,Huaylas,Áncash,-8.8725,-77.8928,2735
+021205,Mato,Huaylas,Áncash,-8.9614,-77.8425,2209
+021206,Pamparomás,Huaylas,Áncash,-9.0733,-77.9817,2772
+021207,Pueblo Libre,Huaylas,Áncash,-9.11,-77.8019,2485
+021208,Santa Cruz,Huaylas,Áncash,-8.9519,-77.815,2890
+021209,Santo Toribio,Huaylas,Áncash,-8.8644,-77.9147,2926
+021210,Yuracmarca,Huaylas,Áncash,-8.7375,-77.9039,1484
+021301,Piscobamba,Mariscal Luzuriaga,Áncash,-8.865,-77.3578,3326
+021302,Casca,Mariscal Luzuriaga,Áncash,-8.8556,-77.3986,3176
+021303,Eleazar Guzman Barron,Mariscal Luzuriaga,Áncash,-8.9022,-77.2439,2845
+021304,Fidel Olivas Escudero,Mariscal Luzuriaga,Áncash,-8.8061,-77.2797,2849
+021305,Llama,Mariscal Luzuriaga,Áncash,-8.915,-77.3014,2839
+021306,Llumpa,Mariscal Luzuriaga,Áncash,-8.9608,-77.3675,2900
+021307,Lucma,Mariscal Luzuriaga,Áncash,-8.9194,-77.4108,3096
+021308,Musga,Mariscal Luzuriaga,Áncash,-8.9061,-77.3392,3001
+021401,Ocros,Ocros,Áncash,-10.4033,-77.3967,3238
+021402,Acas,Ocros,Áncash,-10.4575,-77.3278,3712
+021403,Cajamarquilla,Ocros,Áncash,-10.3542,-77.1992,3545
+021404,Carhuapampa,Ocros,Áncash,-10.4975,-77.2428,2250
+021405,Cochas,Ocros,Áncash,-10.5367,-77.4228,1290
+021406,Congas,Ocros,Áncash,-10.3375,-77.4428,3112
+021407,Llipa,Ocros,Áncash,-10.3925,-77.1908,2767
+021408,San Cristobal de Rajan,Ocros,Áncash,-10.3869,-77.2194,3634
+021409,San Pedro,Ocros,Áncash,-10.3719,-77.4872,2243
+021410,Santiago de Chilcas,Ocros,Áncash,-10.4386,-77.3658,3692
+021501,Cabana,Pallasca,Áncash,-8.3931,-78.0089,3156
+021502,Bolognesi,Pallasca,Áncash,-8.3506,-78.0506,2931
+021503,Conchucos,Pallasca,Áncash,-8.2686,-77.8528,3206
+021504,Huacaschuque,Pallasca,Áncash,-8.3064,-78.0047,3140
+021505,Huandoval,Pallasca,Áncash,-8.3311,-77.9753,3063
+021506,Lacabamba,Pallasca,Áncash,-8.2603,-77.8983,3427
+021507,Llapo,Pallasca,Áncash,-8.5144,-78.0422,3416
+021508,Pallasca,Pallasca,Áncash,-8.2531,-77.9994,3086
+021509,Pampas,Pallasca,Áncash,-8.1953,-77.8958,3216
+021510,Santa Rosa,Pallasca,Áncash,-8.5278,-78.0675,2413
+021511,Tauca,Pallasca,Áncash,-8.4703,-78.0378,3368
+021601,Pomabamba,Pomabamba,Áncash,-8.8211,-77.4603,2964
+021602,Huayllán,Pomabamba,Áncash,-8.8581,-77.4356,2993
+021603,Parobamba,Pomabamba,Áncash,-8.6958,-77.4297,3182
+021604,Quinuabamba,Pomabamba,Áncash,-8.6972,-77.3983,3129
+021701,Recuay,Recuay,Áncash,-9.7217,-77.4564,3428
+021702,Cátac,Recuay,Áncash,-9.8017,-77.4306,3579
+021703,Cotaparaco,Recuay,Áncash,-9.9933,-77.5881,3032
+021704,Huayllapampa,Recuay,Áncash,-10.0556,-77.5367,2908
+021705,Llacllín,Recuay,Áncash,-10.0692,-77.6217,3020
+021706,Marca,Recuay,Áncash,-10.0892,-77.4744,2615
+021707,Pampas Chico,Recuay,Áncash,-10.1147,-77.3981,3552
+021708,Pararín,Recuay,Áncash,-10.05,-77.6544,3402
+021709,Tapacocha,Recuay,Áncash,-10.0103,-77.5692,3596
+021710,Ticapampa,Recuay,Áncash,-9.7606,-77.4428,3485
+021801,Chimbote,Santa,Áncash,-9.0417,-78.6078,52
+021802,Caceres del Peru,Santa,Áncash,-9.0131,-78.1381,1210
+021803,Coishco,Santa,Áncash,-9.0231,-78.6161,31
+021804,Macate,Santa,Áncash,-8.7603,-78.0614,2731
+021805,Moro,Santa,Áncash,-9.1389,-78.1833,504
+021806,Nepeña,Santa,Áncash,-9.1728,-78.3608,159
+021807,Samanco,Santa,Áncash,-9.2622,-78.4958,17
+021808,Santa,Santa,Áncash,-8.9878,-78.6131,35
+021809,Nuevo Chimbote,Santa,Áncash,-9.1286,-78.5308,40
+021901,Sihuas,Sihuas,Áncash,-8.5544,-77.6308,2767
+021902,Acobamba,Sihuas,Áncash,-8.3261,-77.5819,3147
+021903,Alfonso Ugarte,Sihuas,Áncash,-8.4561,-77.4267,3197
+021904,Cashapampa,Sihuas,Áncash,-8.5611,-77.6531,3430
+021905,Chingalpo,Sihuas,Áncash,-8.3386,-77.5975,3157
+021906,Huayllabamba,Sihuas,Áncash,-8.5347,-77.5669,3329
+021907,Quiches,Sihuas,Áncash,-8.395,-77.4911,3035
+021908,Ragash,Sihuas,Áncash,-8.5317,-77.6658,3437
+021909,San Juan,Sihuas,Áncash,-8.6464,-77.5819,2739
+021910,Sicsibamba,Sihuas,Áncash,-8.6233,-77.5356,3148
+022001,Yungay,Yungay,Áncash,-9.14,-77.7447,2517
+022002,Cascapara,Yungay,Áncash,-9.2264,-77.7172,2742
+022003,Mancos,Yungay,Áncash,-9.19,-77.7122,2542
+022004,Matacoto,Yungay,Áncash,-9.1769,-77.7472,2486
+022005,Quillo,Yungay,Áncash,-9.3286,-78.0417,1267
+022006,Ranrahirca,Yungay,Áncash,-9.1731,-77.7225,2496
+022007,Shupluy,Yungay,Áncash,-9.2169,-77.6939,2517
+022008,Yanama,Yungay,Áncash,-9.0206,-77.4708,3389
+030101,Abancay,Abancay,Apurímac,-13.6289,-72.8861,2500
+030102,Chacoche,Abancay,Apurímac,-13.9411,-72.9911,3482
+030103,Circa,Abancay,Apurímac,-13.8783,-72.8758,3206
+030104,Curahuasi,Abancay,Apurímac,-13.5414,-72.6961,2694
+030105,Huanipaca,Abancay,Apurímac,-13.4922,-72.9333,3155
+030106,Lambrama,Abancay,Apurímac,-13.8708,-72.7697,3126
+030107,Pichirhua,Abancay,Apurímac,-13.8608,-73.0733,2766
+030108,San Pedro de Cachora,Abancay,Apurímac,-13.5142,-72.8142,2916
+030109,Tamburco,Abancay,Apurímac,-13.6222,-72.8733,2620
+030201,Andahuaylas,Andahuaylas,Apurímac,-13.6561,-73.3897,2836
+030202,Andarapa,Andahuaylas,Apurímac,-13.5281,-73.3658,3002
+030203,Chiara,Andahuaylas,Apurímac,-13.8672,-73.6689,3289
+030204,Huancarama,Andahuaylas,Apurímac,-13.6447,-73.0856,2976
+030205,Huancaray,Andahuaylas,Apurímac,-13.7572,-73.5275,2909
+030206,Huayana,Andahuaylas,Apurímac,-14.0508,-73.6094,3196
+030207,Kishuara,Andahuaylas,Apurímac,-13.6911,-73.1186,3717
+030208,Pacobamba,Andahuaylas,Apurímac,-13.6153,-73.0839,2712
+030209,Pacucha,Andahuaylas,Apurímac,-13.6094,-73.3442,3162
+030210,Pampachiri,Andahuaylas,Apurímac,-14.1869,-73.5447,3388
+030211,Pomacocha,Andahuaylas,Apurímac,-14.0839,-73.5908,3673
+030212,San Antonio de Cachi,Andahuaylas,Apurímac,-13.7731,-73.6033,3258
+030213,San Jerónimo,Andahuaylas,Apurímac,-13.6517,-73.3658,2973
+030214,San Miguel de Chaccrampa,Andahuaylas,Apurímac,-13.9611,-73.6078,3681
+030215,Santa María de Chicmo,Andahuaylas,Apurímac,-13.6575,-73.4939,3287
+030216,Talavera,Andahuaylas,Apurímac,-13.6542,-73.4289,2842
+030217,Tumay Huaraca,Andahuaylas,Apurímac,-14.0528,-73.5658,3409
+030218,Turpo,Andahuaylas,Apurímac,-13.7856,-73.4742,3327
+030219,Kaquiabamba,Andahuaylas,Apurímac,-13.5325,-73.2883,3087
+030220,Jose Maria Arguedas,Andahuaylas,Apurímac,-13.7342,-73.3506,3590
+030301,Antabamba,Antabamba,Apurímac,-14.3653,-72.8772,3664
+030302,El Oro,Antabamba,Apurímac,-14.2089,-73.0583,3304
+030303,Huaquirca,Antabamba,Apurímac,-14.3394,-72.895,3500
+030304,Juan Espinoza Medrano,Antabamba,Apurímac,-14.4283,-72.915,3316
+030305,Oropesa,Antabamba,Apurímac,-14.2606,-72.5636,3327
+030306,Pachaconas,Antabamba,Apurímac,-14.2233,-73.0164,3465
+030307,Sabaino,Antabamba,Apurímac,-14.3133,-72.9453,3441
+030401,Chalhuanca,Aymaraes,Apurímac,-14.2944,-73.2447,2929
+030402,Capaya,Aymaraes,Apurímac,-14.1178,-73.3211,3311
+030403,Caraybamba,Aymaraes,Apurímac,-14.3781,-73.1608,3324
+030404,Chapimarca,Aymaraes,Apurímac,-13.975,-73.065,3423
+030405,Colcabamba,Aymaraes,Apurímac,-14.0064,-73.2542,3174
+030406,Cotaruse,Aymaraes,Apurímac,-14.4158,-73.205,3268
+030407,Huayllo,Aymaraes,Apurímac,-14.1331,-73.2678,3172
+030408,Justo Apu Sahuaraura,Aymaraes,Apurímac,-14.1481,-73.1739,3133
+030409,Lucre,Aymaraes,Apurímac,-13.9497,-73.2261,2822
+030410,Pocohuanca,Aymaraes,Apurímac,-14.2183,-73.0869,3374
+030411,San Juan de Chacña,Aymaraes,Apurímac,-13.9242,-73.1822,2874
+030412,Sañayca,Aymaraes,Apurímac,-14.2044,-73.3469,3373
+030413,Soraya,Aymaraes,Apurímac,-14.1647,-73.315,2884
+030414,Tapairihua,Aymaraes,Apurímac,-14.1414,-73.1403,2839
+030415,Tintay,Aymaraes,Apurímac,-13.9594,-73.1853,2824
+030416,Toraya,Aymaraes,Apurímac,-14.0531,-73.2939,3167
+030417,Yanaca,Aymaraes,Apurímac,-14.2253,-73.16,3339
+030501,Tambobamba,Cotabambas,Apurímac,-13.9461,-72.1747,3267
+030502,Cotabambas,Cotabambas,Apurímac,-13.7456,-72.355,3557
+030503,Coyllurqui,Cotabambas,Apurímac,-13.8369,-72.4322,3184
+030504,Haquira,Cotabambas,Apurímac,-14.2142,-72.1889,3698
+030505,Mara,Cotabambas,Apurímac,-14.0867,-72.1019,3792
+030506,Challhuahuacho,Cotabambas,Apurímac,-14.1186,-72.2467,3724
+030601,Chincheros,Chincheros,Apurímac,-13.5183,-73.7228,2799
+030602,Anco-huallo,Chincheros,Apurímac,-13.5297,-73.6742,3239
+030603,Cocharcas,Chincheros,Apurímac,-13.6106,-73.7414,3051
+030604,Huaccana,Chincheros,Apurímac,-13.3881,-73.6892,3093
+030605,Ocobamba,Chincheros,Apurímac,-13.4825,-73.5603,3039
+030606,Ongoy,Chincheros,Apurímac,-13.4028,-73.6683,2799
+030607,Uranmarca,Chincheros,Apurímac,-13.6722,-73.6694,3115
+030608,Ranracancha,Chincheros,Apurímac,-13.5325,-73.6056,3426
+030609,Rocchacc,Chincheros,Apurímac,-13.4406,-73.6,3042
+030610,El Porvenir,Chincheros,Apurímac,-13.3967,-73.5933,3045
+030611,Los Chankas,Chincheros,Apurímac,-13.435,-73.8219,2058
+030701,Chuquibambilla,Grau,Apurímac,-14.105,-72.7078,3360
+030702,Curpahuasi,Grau,Apurímac,-14.0633,-72.6708,3490
+030703,Gamarra,Grau,Apurímac,-13.8717,-72.5083,3489
+030704,Huayllati,Grau,Apurímac,-13.9281,-72.4844,3469
+030705,Mamara,Grau,Apurímac,-14.2286,-72.5908,3619
+030706,Micaela Bastidas,Grau,Apurímac,-14.1153,-72.6142,3528
+030707,Pataypampa,Grau,Apurímac,-14.1775,-72.6725,3800
+030708,Progreso,Grau,Apurímac,-14.0722,-72.4767,3817
+030709,San Antonio,Grau,Apurímac,-14.1694,-72.6233,3483
+030710,Santa Rosa,Grau,Apurímac,-14.1397,-72.6567,3539
+030711,Turpay,Grau,Apurímac,-14.2278,-72.6225,3448
+030712,Vilcabamba,Grau,Apurímac,-14.0778,-72.6247,2801
+030713,Virundo,Grau,Apurímac,-14.2503,-72.6811,3876
+030714,Curasco,Grau,Apurímac,-14.0619,-72.5678,3566
+040101,Arequipa,Arequipa,Arequipa,-16.3933,-71.5289,2429
+040102,Alto Selva Alegre,Arequipa,Arequipa,-16.38,-71.5211,2510
+040103,Cayma,Arequipa,Arequipa,-16.3625,-71.5442,2531
+040104,Cerro Colorado,Arequipa,Arequipa,-16.3764,-71.5608,2441
+040105,Characato,Arequipa,Arequipa,-16.4686,-71.4844,2506
+040106,Chiguata,Arequipa,Arequipa,-16.4036,-71.3917,3006
+040107,Jacobo Hunter,Arequipa,Arequipa,-16.4414,-71.5586,2309
+040108,La Joya,Arequipa,Arequipa,-16.4231,-71.8183,1640
+040109,Mariano Melgar,Arequipa,Arequipa,-16.4072,-71.5056,2459
+040110,Miraflores,Arequipa,Arequipa,-16.3947,-71.5225,2450
+040111,Mollebaya,Arequipa,Arequipa,-16.4872,-71.4669,2515
+040112,Paucarpata,Arequipa,Arequipa,-16.4328,-71.5047,2453
+040113,Pocsi,Arequipa,Arequipa,-16.5178,-71.3897,3045
+040114,Polobaya,Arequipa,Arequipa,-16.5658,-71.3683,3116
+040115,Quequeña,Arequipa,Arequipa,-16.5572,-71.4514,2561
+040116,Sabandia,Arequipa,Arequipa,-16.4569,-71.4947,2441
+040117,Sachaca,Arequipa,Arequipa,-16.4244,-71.5664,2300
+040118,San Juan de Siguas,Arequipa,Arequipa,-16.3461,-72.1283,1281
+040119,San Juan de Tarucani,Arequipa,Arequipa,-16.1836,-71.0619,4217
+040120,Santa Isabel de Siguas,Arequipa,Arequipa,-16.3208,-72.0989,1390
+040121,Santa Rita de Siguas,Arequipa,Arequipa,-16.4936,-72.0947,1283
+040122,Socabaya,Arequipa,Arequipa,-16.4675,-71.5286,2352
+040123,Tiabaya,Arequipa,Arequipa,-16.4494,-71.5917,2218
+040124,Uchumayo,Arequipa,Arequipa,-16.4253,-71.6725,1976
+040125,Vítor,Arequipa,Arequipa,-16.4658,-71.9358,1189
+040126,Yanahuara,Arequipa,Arequipa,-16.3819,-71.5364,2402
+040127,Yarabamba,Arequipa,Arequipa,-16.5467,-71.4756,2467
+040128,Yura,Arequipa,Arequipa,-16.2469,-71.7064,2495
+040129,Jose Luis Bustamante y Rivero,Arequipa,Arequipa,-16.4267,-71.5239,2389
+040201,Camaná,Camana,Arequipa,-16.6247,-72.7114,20
+040202,Jose Maria Quimper,Camana,Arequipa,-16.6019,-72.7272,35
+040203,Mariano Nicolas Valcarcel,Camana,Arequipa,-16.0314,-73.1744,362
+040204,Mariscal Caceres,Camana,Arequipa,-16.6197,-72.7361,18
+040205,Nicolas de Pierola,Camana,Arequipa,-16.5731,-72.7158,71
+040206,Ocoña,Camana,Arequipa,-16.4317,-73.105,16
+040207,Quilca,Camana,Arequipa,-16.7169,-72.4256,82
+040208,Samuel Pastor,Camana,Arequipa,-16.6136,-72.6992,21
+040301,Caravelí,Caraveli,Arequipa,-15.7725,-73.3658,1811
+040302,Acarí,Caraveli,Arequipa,-15.4356,-74.6164,171
+040303,Atico,Caraveli,Arequipa,-16.2083,-73.6236,101
+040304,Atiquipa,Caraveli,Arequipa,-15.7961,-74.3636,330
+040305,Bella Unión,Caraveli,Arequipa,-15.4506,-74.6583,218
+040306,Cahuacho,Caraveli,Arequipa,-15.5028,-73.4797,3423
+040307,Chala,Caraveli,Arequipa,-15.8656,-74.2475,21
+040308,Chaparra,Caraveli,Arequipa,-15.8053,-73.9669,611
+040309,Huanuhuanu,Caraveli,Arequipa,-15.6589,-74.0914,972
+040310,Jaqui,Caraveli,Arequipa,-15.4792,-74.4436,271
+040311,Lomas,Caraveli,Arequipa,-15.5697,-74.8514,26
+040312,Quicacha,Caraveli,Arequipa,-15.625,-73.7983,1836
+040313,Yauca,Caraveli,Arequipa,-15.6619,-74.5272,31
+040401,Aplao,Castilla,Arequipa,-16.0761,-72.4922,625
+040402,Andagua,Castilla,Arequipa,-15.4989,-72.3561,3594
+040403,Ayo,Castilla,Arequipa,-15.6828,-72.2719,2003
+040404,Chachas,Castilla,Arequipa,-15.5014,-72.2706,3117
+040405,Chilcaymarca,Castilla,Arequipa,-15.2861,-72.3767,3867
+040406,Choco,Castilla,Arequipa,-15.5767,-72.1289,2418
+040407,Huancarqui,Castilla,Arequipa,-16.0961,-72.4722,620
+040408,Machaguay,Castilla,Arequipa,-15.6503,-72.5061,3131
+040409,Orcopampa,Castilla,Arequipa,-15.2625,-72.3419,3818
+040410,Pampacolca,Castilla,Arequipa,-15.7133,-72.5739,2922
+040411,Tipán,Castilla,Arequipa,-15.7231,-72.5019,1939
+040412,Uñón,Castilla,Arequipa,-15.7286,-72.4322,2727
+040413,Uraca,Castilla,Arequipa,-16.2239,-72.4697,452
+040414,Viraco,Castilla,Arequipa,-15.6583,-72.525,3210
+040501,Chivay,Caylloma,Arequipa,-15.6403,-71.6036,3683
+040502,Achoma,Caylloma,Arequipa,-15.66,-71.7036,3524
+040503,Cabanaconde,Caylloma,Arequipa,-15.62,-71.9819,3295
+040504,Callalli,Caylloma,Arequipa,-15.5064,-71.4447,3887
+040505,Caylloma,Caylloma,Arequipa,-15.1889,-71.7733,4361
+040506,Coporaque,Caylloma,Arequipa,-15.6272,-71.6461,3600
+040507,Huambo,Caylloma,Arequipa,-15.7294,-72.1097,3309
+040508,Huanca,Caylloma,Arequipa,-16.0336,-71.8781,3073
+040509,Ichupampa,Caylloma,Arequipa,-15.65,-71.6867,3422
+040510,Lari,Caylloma,Arequipa,-15.6183,-71.7725,3373
+040511,Lluta,Caylloma,Arequipa,-16.0156,-72.0139,3031
+040512,Maca,Caylloma,Arequipa,-15.6414,-71.7683,3287
+040513,Madrigal,Caylloma,Arequipa,-15.6083,-71.8075,3300
+040514,San Antonio de Chuca,Caylloma,Arequipa,-15.8389,-71.0906,4470
+040515,Sibayo,Caylloma,Arequipa,-15.4861,-71.4569,3836
+040516,Tapay,Caylloma,Arequipa,-15.5775,-71.9397,3011
+040517,Tisco,Caylloma,Arequipa,-15.3469,-71.4464,4195
+040518,Tuti,Caylloma,Arequipa,-15.5331,-71.5531,3831
+040519,Yanque,Caylloma,Arequipa,-15.6483,-71.6608,3468
+040520,Majes,Caylloma,Arequipa,-16.3533,-72.2472,1392
+040601,Chuquibamba,Condesuyos,Arequipa,-15.8394,-72.6517,2916
+040602,Andaray,Condesuyos,Arequipa,-15.7972,-72.8608,3047
+040603,Cayarani,Condesuyos,Arequipa,-14.6719,-72.0219,3951
+040604,Chichas,Condesuyos,Arequipa,-15.5478,-72.9186,2174
+040605,Iray,Condesuyos,Arequipa,-15.8536,-72.63,2469
+040606,Rio Grande,Condesuyos,Arequipa,-15.94,-73.1311,484
+040607,Salamanca,Condesuyos,Arequipa,-15.5044,-72.8344,3226
+040608,Yanaquihua,Condesuyos,Arequipa,-15.7756,-72.8764,3006
+040701,Mollendo,Islay,Arequipa,-17.0292,-72.0164,73
+040702,Cocachacra,Islay,Arequipa,-17.0911,-71.7739,114
+040703,Dean Valdivia,Islay,Arequipa,-17.145,-71.8267,16
+040704,Islay,Islay,Arequipa,-17.0008,-72.0975,110
+040705,Mejía,Islay,Arequipa,-17.1011,-71.9075,9
+040706,Punta de Bombón,Islay,Arequipa,-17.1561,-71.7847,138
+040801,Cotahuasi,La Union,Arequipa,-15.2128,-72.8894,2696
+040802,Alca,La Union,Arequipa,-15.1342,-72.765,2759
+040803,Charcana,La Union,Arequipa,-15.2406,-73.0706,3432
+040804,Huaynacotas,La Union,Arequipa,-15.1747,-72.8497,2612
+040805,Pampamarca,La Union,Arequipa,-15.1825,-72.9053,2649
+040806,Puyca,La Union,Arequipa,-15.0592,-72.6917,3675
+040807,Quechualla,La Union,Arequipa,-15.2739,-73.0222,1964
+040808,Sayla,La Union,Arequipa,-15.32,-73.2219,3544
+040809,Tauria,La Union,Arequipa,-15.3542,-73.2325,2850
+040810,Tomepampa,La Union,Arequipa,-15.1731,-72.8303,2644
+040811,Toro,La Union,Arequipa,-15.2644,-72.9283,2987
+050101,Ayacucho,Huamanga,Ayacucho,-13.1603,-74.2253,2797
+050102,Acocro,Huamanga,Ayacucho,-13.2186,-74.0419,3251
+050103,Acos Vinchos,Huamanga,Ayacucho,-13.1131,-74.1,2874
+050104,Carmen Alto,Huamanga,Ayacucho,-13.1794,-74.2206,2921
+050105,Chiara,Huamanga,Ayacucho,-13.2728,-74.2058,3540
+050106,Ocros,Huamanga,Ayacucho,-13.3906,-73.9156,3153
+050107,Pacaycasa,Huamanga,Ayacucho,-13.0575,-74.2158,2571
+050108,Quinua,Huamanga,Ayacucho,-13.0492,-74.1392,3301
+050109,San Jose de Ticllas,Huamanga,Ayacucho,-13.1322,-74.3331,3282
+050110,San Juan Bautista,Huamanga,Ayacucho,-13.1667,-74.2236,2786
+050111,Santiago de Pischa,Huamanga,Ayacucho,-13.0856,-74.3933,3210
+050112,Socos,Huamanga,Ayacucho,-13.215,-74.2894,3368
+050113,Tambillo,Huamanga,Ayacucho,-13.1947,-74.1106,3111
+050114,Vinchos,Huamanga,Ayacucho,-13.2417,-74.3542,3155
+050115,Jesus Nazareno,Huamanga,Ayacucho,-13.1542,-74.2125,2817
+050116,Andres Avelino Caceres Dorregaray,Huamanga,Ayacucho,-13.1628,-74.2139,2775
+050201,Cangallo,Cangallo,Ayacucho,-13.6292,-74.1439,2574
+050202,Chuschi,Cangallo,Ayacucho,-13.585,-74.3517,3157
+050203,Los Morochucos,Cangallo,Ayacucho,-13.5575,-74.195,3346
+050204,Maria Parado de Bellido,Cangallo,Ayacucho,-13.6047,-74.2364,3245
+050205,Paras,Cangallo,Ayacucho,-13.5525,-74.6278,3354
+050206,Totos,Cangallo,Ayacucho,-13.5675,-74.5228,3333
+050301,Sancos,Huanca Sancos,Ayacucho,-13.9197,-74.3342,3433
+050302,Carapo,Huanca Sancos,Ayacucho,-13.8375,-74.3156,3246
+050303,Sacsamarca,Huanca Sancos,Ayacucho,-13.9428,-74.3128,3463
+050304,Santiago de Lucanamarca,Huanca Sancos,Ayacucho,-13.8439,-74.3722,3512
+050401,Huanta,Huanta,Ayacucho,-12.9394,-74.2481,2685
+050402,Ayahuanco,Huanta,Ayacucho,-12.5939,-74.3308,2699
+050403,Huamanguilla,Huanta,Ayacucho,-13.0111,-74.1731,3300
+050404,Iguain,Huanta,Ayacucho,-12.9925,-74.2089,3063
+050405,Luricocha,Huanta,Ayacucho,-12.8997,-74.2736,2598
+050406,Santillana,Huanta,Ayacucho,-12.7664,-74.2531,3265
+050407,Sivia,Huanta,Ayacucho,-12.5119,-73.8589,561
+050408,Llochegua,Huanta,Ayacucho,-12.41,-73.9064,540
+050409,Canayre,Huanta,Ayacucho,-12.2822,-74.0231,528
+050410,Uchuraccay,Huanta,Ayacucho,-12.7614,-74.1456,3898
+050411,Pucacolpa,Huanta,Ayacucho,-12.4206,-74.4892,3493
+050412,Chaca,Huanta,Ayacucho,-12.7842,-74.2058,3400
+050501,San Miguel,La Mar,Ayacucho,-13.0128,-73.9811,2696
+050502,Anco,La Mar,Ayacucho,-13.0603,-73.7069,3213
+050503,Ayna,La Mar,Ayacucho,-12.6242,-73.7894,627
+050504,Chilcas,La Mar,Ayacucho,-13.1711,-73.9064,3192
+050505,Chungui,La Mar,Ayacucho,-13.2222,-73.6217,3506
+050506,Luis Carranza,La Mar,Ayacucho,-13.2289,-73.8944,2962
+050507,Santa Rosa,La Mar,Ayacucho,-12.6878,-73.7358,729
+050508,Tambo,La Mar,Ayacucho,-12.9481,-74.0208,3237
+050509,Samugari,La Mar,Ayacucho,-12.7683,-73.6556,754
+050510,Anchihuay,La Mar,Ayacucho,-12.8636,-73.5825,769
+050511,Oronccoy,La Mar,Ayacucho,-13.3808,-73.4361,3719
+050601,Puquio,Lucanas,Ayacucho,-14.6942,-74.1244,3234
+050602,Aucara,Lucanas,Ayacucho,-14.2811,-73.9753,3236
+050603,Cabana,Lucanas,Ayacucho,-14.2883,-73.9672,3298
+050604,Carmen Salcedo,Lucanas,Ayacucho,-14.3878,-73.9619,3478
+050605,Chaviña,Lucanas,Ayacucho,-14.9794,-73.8375,3338
+050606,Chipao,Lucanas,Ayacucho,-14.3658,-73.8761,3440
+050607,Huac-Huas,Lucanas,Ayacucho,-14.1317,-74.9422,3189
+050608,Laramate,Lucanas,Ayacucho,-14.2861,-74.8425,3078
+050609,Leoncio Prado,Lucanas,Ayacucho,-14.7289,-74.6703,2696
+050610,Llauta,Lucanas,Ayacucho,-14.2436,-74.9203,2666
+050611,Lucanas,Lucanas,Ayacucho,-14.6225,-74.2331,3385
+050612,Ocaña,Lucanas,Ayacucho,-14.3989,-74.8228,2650
+050613,Otoca,Lucanas,Ayacucho,-14.49,-74.6867,1883
+050614,Saisa,Lucanas,Ayacucho,-14.9403,-74.4172,3070
+050615,San Cristóbal,Lucanas,Ayacucho,-14.7431,-74.2222,3587
+050616,San Juan,Lucanas,Ayacucho,-14.6517,-74.1992,3290
+050617,San Pedro,Lucanas,Ayacucho,-14.7669,-74.0978,3115
+050618,San Pedro de Palco,Lucanas,Ayacucho,-14.4119,-74.6514,2538
+050619,Sancos,Lucanas,Ayacucho,-15.0628,-73.9522,2826
+050620,Santa Ana de Huaycahuacho,Lucanas,Ayacucho,-14.2264,-73.9567,2984
+050621,Santa Lucía,Lucanas,Ayacucho,-14.9783,-74.5239,2252
+050701,Coracora,Parinacochas,Ayacucho,-15.0169,-73.7814,3166
+050702,Chumpi,Parinacochas,Ayacucho,-15.0944,-73.7481,3226
+050703,Coronel Castañeda,Parinacochas,Ayacucho,-14.8072,-73.2822,3622
+050704,Pacapausa,Parinacochas,Ayacucho,-14.9503,-73.3678,2821
+050705,Pullo,Parinacochas,Ayacucho,-15.21,-73.8267,3037
+050706,Puyusca,Parinacochas,Ayacucho,-15.2469,-73.5694,3307
+050707,San Francisco de Ravacayco,Parinacochas,Ayacucho,-14.9969,-73.3511,2833
+050708,Upahuacho,Parinacochas,Ayacucho,-14.9072,-73.3975,3341
+050801,Pausa,Paucar del Sara Sara,Ayacucho,-15.2786,-73.3442,2536
+050802,Colta,Paucar del Sara Sara,Ayacucho,-15.1628,-73.2939,3267
+050803,Corculla,Paucar del Sara Sara,Ayacucho,-15.2628,-73.2003,3503
+050804,Lampa,Paucar del Sara Sara,Ayacucho,-15.185,-73.3492,2809
+050805,Marcabamba,Paucar del Sara Sara,Ayacucho,-15.1497,-73.3417,2615
+050806,Oyolo,Paucar del Sara Sara,Ayacucho,-15.18,-73.1853,3410
+050807,Pararca,Paucar del Sara Sara,Ayacucho,-15.2175,-73.4647,3047
+050808,San Javier de Alpabamba,Paucar del Sara Sara,Ayacucho,-15.0567,-73.3222,2628
+050809,San José de Ushua,Paucar del Sara Sara,Ayacucho,-15.225,-73.2267,3034
+050810,Sara Sara,Paucar del Sara Sara,Ayacucho,-15.2453,-73.4531,3305
+050901,Querobamba,Sucre,Ayacucho,-14.0117,-73.8386,3516
+050902,Belén,Sucre,Ayacucho,-13.8089,-73.7575,3223
+050903,Chalcos,Sucre,Ayacucho,-13.8481,-73.7542,3677
+050904,Chilcayoc,Sucre,Ayacucho,-13.8831,-73.7272,3404
+050905,Huacaña,Sucre,Ayacucho,-14.1722,-73.8864,3186
+050906,Morcolla,Sucre,Ayacucho,-14.1086,-73.8719,3504
+050907,Paico,Sucre,Ayacucho,-14.0383,-73.6422,3111
+050908,San Pedro de Larcay,Sucre,Ayacucho,-14.1686,-73.5728,3395
+050909,San Salvador de Quije,Sucre,Ayacucho,-13.9683,-73.7347,3222
+050910,Santiago de Paucaray,Sucre,Ayacucho,-14.0444,-73.6375,3251
+050911,Soras,Sucre,Ayacucho,-14.1144,-73.6044,3432
+051001,Huancapi,Victor Fajardo,Ayacucho,-13.7522,-74.0667,3105
+051002,Alcamenca,Victor Fajardo,Ayacucho,-13.6572,-74.1472,3173
+051003,Apongo,Victor Fajardo,Ayacucho,-14.0133,-73.9322,3078
+051004,Asquipata,Victor Fajardo,Ayacucho,-14.0547,-73.9094,3332
+051005,Canaria,Victor Fajardo,Ayacucho,-13.9231,-73.9047,3043
+051006,Cayara,Victor Fajardo,Ayacucho,-13.7953,-73.9886,3207
+051007,Colca,Victor Fajardo,Ayacucho,-13.7125,-74.0339,3003
+051008,Huamanquiquia,Victor Fajardo,Ayacucho,-13.7292,-74.2722,3390
+051009,Huancaraylla,Victor Fajardo,Ayacucho,-13.7189,-74.1025,3246
+051010,Huaya,Victor Fajardo,Ayacucho,-13.85,-73.9508,3423
+051011,Sarhua,Victor Fajardo,Ayacucho,-13.6728,-74.3203,3184
+051012,Vilcanchos,Victor Fajardo,Ayacucho,-13.6114,-74.5325,3011
+051101,Vilcas Huamán,Vilcas Huaman,Ayacucho,-13.6525,-73.9539,3494
+051102,Accomarca,Vilcas Huaman,Ayacucho,-13.8006,-73.9042,3387
+051103,Carhuanca,Vilcas Huaman,Ayacucho,-13.7425,-73.7872,2980
+051104,Concepción,Vilcas Huaman,Ayacucho,-13.5325,-73.8753,3061
+051105,Huambalpa,Vilcas Huaman,Ayacucho,-13.7503,-73.9317,3294
+051106,Independencia,Vilcas Huaman,Ayacucho,-13.8528,-73.8772,3606
+051107,Saurama,Vilcas Huaman,Ayacucho,-13.6956,-73.7594,3574
+051108,Vischongo,Vilcas Huaman,Ayacucho,-13.5892,-73.9953,3150
+060101,Cajamarca,Cajamarca,Cajamarca,-7.1547,-78.5108,2731
+060102,Asunción,Cajamarca,Cajamarca,-7.3247,-78.5186,2254
+060103,Chetilla,Cajamarca,Cajamarca,-7.1469,-78.6733,2802
+060104,Cospán,Cajamarca,Cajamarca,-7.4272,-78.5422,2471
+060105,Encañada,Cajamarca,Cajamarca,-7.0869,-78.3444,3087
+060106,Jesús,Cajamarca,Cajamarca,-7.2486,-78.3792,2568
+060107,Llacanora,Cajamarca,Cajamarca,-7.1936,-78.4267,2621
+060108,Los Baños del Inca,Cajamarca,Cajamarca,-7.1636,-78.4644,2685
+060109,Magdalena,Cajamarca,Cajamarca,-7.2508,-78.6597,1298
+060110,Matara,Cajamarca,Cajamarca,-7.2547,-78.2597,2834
+060111,Namora,Cajamarca,Cajamarca,-7.2028,-78.3247,2765
+060112,San Juan,Cajamarca,Cajamarca,-7.2917,-78.4975,2336
+060201,Cajabamba,Cajabamba,Cajamarca,-7.6231,-78.0461,2687
+060202,Cachachi,Cajabamba,Cajamarca,-7.4489,-78.2689,3224
+060203,Condebamba,Cajabamba,Cajamarca,-7.5736,-78.0697,2829
+060204,Sitacocha,Cajabamba,Cajamarca,-7.5194,-77.9694,3209
+060301,Celendín,Celendin,Cajamarca,-6.8669,-78.1431,2629
+060302,Chumuch,Celendin,Cajamarca,-6.6028,-78.2003,2202
+060303,Cortegana,Celendin,Cajamarca,-6.5131,-78.3289,2352
+060304,Huasmín,Celendin,Cajamarca,-6.8375,-78.2447,2543
+060305,Jorge Chavez,Celendin,Cajamarca,-6.9411,-78.0917,2646
+060306,Jose Galvez,Celendin,Cajamarca,-6.9256,-78.1328,2618
+060307,Miguel Iglesias,Celendin,Cajamarca,-6.6503,-78.2325,2813
+060308,Oxamarca,Celendin,Cajamarca,-7.0422,-78.0683,2836
+060309,Sorochuco,Celendin,Cajamarca,-6.9119,-78.2553,2663
+060310,Sucre,Celendin,Cajamarca,-6.9428,-78.1353,2632
+060311,Utco,Celendin,Cajamarca,-6.8964,-78.0633,2225
+060312,La Libertad de Pallan,Celendin,Cajamarca,-6.7239,-78.2825,2952
+060401,Chota,Chota,Cajamarca,-6.5597,-78.6469,2430
+060402,Anguia,Chota,Cajamarca,-6.3419,-78.6053,2620
+060403,Chadín,Chota,Cajamarca,-6.4714,-78.4194,2429
+060404,Chiguirip,Chota,Cajamarca,-6.4283,-78.7214,2652
+060405,Chimbán,Chota,Cajamarca,-6.2517,-78.4789,1668
+060406,Choropampa,Chota,Cajamarca,-6.3711,-78.4119,2215
+060407,Cochabamba,Chota,Cajamarca,-6.4739,-78.8858,1688
+060408,Conchán,Chota,Cajamarca,-6.4447,-78.6558,2321
+060409,Huambos,Chota,Cajamarca,-6.4528,-78.9611,2292
+060410,Lajas,Chota,Cajamarca,-6.5606,-78.7347,2151
+060411,Llama,Chota,Cajamarca,-6.5144,-79.1203,2112
+060412,Miracosta,Chota,Cajamarca,-6.4044,-79.2836,2983
+060413,Paccha,Chota,Cajamarca,-6.4975,-78.4236,2130
+060414,Pión,Chota,Cajamarca,-6.1778,-78.4825,1834
+060415,Querocoto,Chota,Cajamarca,-6.3597,-79.0344,2445
+060416,San Juan de Licupis,Chota,Cajamarca,-6.4242,-79.2422,3031
+060417,Tacabamba,Chota,Cajamarca,-6.3928,-78.6114,2077
+060418,Tocmoche,Chota,Cajamarca,-6.4128,-79.3608,1313
+060419,Chalamarca,Chota,Cajamarca,-6.5031,-78.4797,2667
+060501,Contumazá,Contumaza,Cajamarca,-7.3667,-78.8053,2695
+060502,Chilete,Contumaza,Cajamarca,-7.2214,-78.8397,883
+060503,Cupisnique,Contumaza,Cajamarca,-7.3489,-79.0297,1904
+060504,Guzmango,Contumaza,Cajamarca,-7.3839,-78.8961,2568
+060505,San Benito,Contumaza,Cajamarca,-7.425,-78.9275,1386
+060506,Santa Cruz de Toledo,Contumaza,Cajamarca,-7.3444,-78.8367,2426
+060507,Tantarica,Contumaza,Cajamarca,-7.3006,-78.9331,2780
+060508,Yonan,Contumaza,Cajamarca,-7.2531,-79.1311,453
+060601,Cutervo,Cutervo,Cajamarca,-6.3772,-78.8181,2665
+060602,Callayuc,Cutervo,Cajamarca,-6.1811,-78.9106,1558
+060603,Choros,Cutervo,Cajamarca,-5.9,-78.6939,474
+060604,Cujillo,Cutervo,Cajamarca,-6.1069,-78.5739,1598
+060605,La Ramada,Cutervo,Cajamarca,-6.2533,-78.5756,2131
+060606,Pimpingos,Cutervo,Cajamarca,-6.0619,-78.7586,1757
+060607,Querocotillo,Cutervo,Cajamarca,-6.2736,-79.0378,2003
+060608,San Andrés de Cutervo,Cutervo,Cajamarca,-6.2389,-78.7128,2090
+060609,San Juan de Cutervo,Cutervo,Cajamarca,-6.1631,-78.5981,1645
+060610,San Luis de Lucma,Cutervo,Cajamarca,-6.2939,-78.6036,1916
+060611,Santa Cruz,Cutervo,Cajamarca,-6.095,-78.8528,1708
+060612,Santo Domingo de La Capilla,Cutervo,Cajamarca,-6.2447,-78.8553,1761
+060613,Santo Tomás,Cutervo,Cajamarca,-6.1514,-78.6819,2167
+060614,Socota,Cutervo,Cajamarca,-6.3153,-78.6994,1847
+060615,Toribio Casanova,Cutervo,Cajamarca,-6.0042,-78.6983,1464
+060701,Bambamarca,Hualgayoc,Cajamarca,-6.6797,-78.5189,2556
+060702,Chugur,Hualgayoc,Cajamarca,-6.6708,-78.7383,2765
+060703,Hualgayoc,Hualgayoc,Cajamarca,-6.7647,-78.6081,3530
+060801,Jaén,Jaen,Cajamarca,-5.7089,-78.8092,728
+060802,Bellavista,Jaen,Cajamarca,-5.6678,-78.6772,438
+060803,Chontali,Jaen,Cajamarca,-5.6461,-79.0883,1636
+060804,Colasay,Jaen,Cajamarca,-5.9786,-79.0686,1800
+060805,Huabal,Jaen,Cajamarca,-5.6125,-78.8997,1380
+060806,Las Pirias,Jaen,Cajamarca,-5.6272,-78.8528,1620
+060807,Pomahuaca,Jaen,Cajamarca,-5.9314,-79.2294,1097
+060808,Pucará,Jaen,Cajamarca,-6.0414,-79.1283,909
+060809,Sallique,Jaen,Cajamarca,-5.6581,-79.3153,1701
+060810,San Felipe,Jaen,Cajamarca,-5.7703,-79.3139,1861
+060811,San José del Alto,Jaen,Cajamarca,-5.465,-79.0178,1399
+060812,Santa Rosa,Jaen,Cajamarca,-5.4342,-78.5667,1238
+060901,San Ignacio,San Ignacio,Cajamarca,-5.1461,-79.0047,1295
+060902,Chirinos,San Ignacio,Cajamarca,-5.3058,-78.8983,1850
+060903,Huarango,San Ignacio,Cajamarca,-5.2722,-78.7758,776
+060904,La Coipa,San Ignacio,Cajamarca,-5.3928,-78.9064,1507
+060905,Namballe,San Ignacio,Cajamarca,-5.0042,-79.0872,713
+060906,San José de Lourdes,San Ignacio,Cajamarca,-5.1031,-78.9142,1134
+060907,Tabaconas,San Ignacio,Cajamarca,-5.3161,-79.2833,1897
+061001,Pedro Galvez,San Marcos,Cajamarca,-7.3358,-78.17,2280
+061002,Chancay,San Marcos,Cajamarca,-7.3881,-78.1233,2699
+061003,Eduardo Villanueva,San Marcos,Cajamarca,-7.4644,-78.13,2026
+061004,Gregorio Pita,San Marcos,Cajamarca,-7.2736,-78.16,2722
+061005,Ichocán,San Marcos,Cajamarca,-7.3689,-78.1297,2616
+061006,Jose Manuel Quiroz,San Marcos,Cajamarca,-7.3494,-78.0478,2781
+061007,Jose Sabogal,San Marcos,Cajamarca,-7.2511,-78.0367,3331
+061101,San Miguel,San Miguel,Cajamarca,-7.0,-78.85,2612
+061102,Bolívar,San Miguel,Cajamarca,-6.9769,-79.1781,940
+061103,Calquis,San Miguel,Cajamarca,-6.9803,-78.85,2877
+061104,Catilluc,San Miguel,Cajamarca,-6.8017,-78.7792,2870
+061105,El Prado,San Miguel,Cajamarca,-7.0336,-79.0108,2857
+061106,La Florida,San Miguel,Cajamarca,-6.8686,-79.1258,993
+061107,Llapa,San Miguel,Cajamarca,-6.9808,-78.8075,2952
+061108,Nanchoc,San Miguel,Cajamarca,-6.9594,-79.2425,402
+061109,Niepos,San Miguel,Cajamarca,-6.9267,-79.13,2457
+061110,San Gregorio,San Miguel,Cajamarca,-7.0569,-79.0953,1857
+061111,San Silvestre de Cochán,San Miguel,Cajamarca,-6.9775,-78.7739,2940
+061112,Tongod,San Miguel,Cajamarca,-6.7575,-78.825,2628
+061113,Union Agua Blanca,San Miguel,Cajamarca,-7.0467,-79.0606,2918
+061201,San Pablo,San Pablo,Cajamarca,-7.1186,-78.8233,2391
+061202,San Bernardino,San Pablo,Cajamarca,-7.1681,-78.8292,1375
+061203,San Luis,San Pablo,Cajamarca,-7.1569,-78.8681,1394
+061204,Tumbadén,San Pablo,Cajamarca,-7.0253,-78.7397,3041
+061301,Santa Cruz,Santa Cruz,Cajamarca,-6.6258,-78.9442,2036
+061302,Andabamba,Santa Cruz,Cajamarca,-6.6628,-78.8169,2550
+061303,Catache,Santa Cruz,Cajamarca,-6.6736,-79.0328,1363
+061304,Chancaybaños,Santa Cruz,Cajamarca,-6.5761,-78.8675,1641
+061305,La Esperanza,Santa Cruz,Cajamarca,-6.5925,-78.8958,1727
+061306,Ninabamba,Santa Cruz,Cajamarca,-6.6497,-78.7875,2196
+061307,Pulán,Santa Cruz,Cajamarca,-6.7389,-78.9203,2084
+061308,Saucepampa,Santa Cruz,Cajamarca,-6.6914,-78.9161,1931
+061309,Sexi,Santa Cruz,Cajamarca,-6.5642,-79.0514,2478
+061310,Uticyacu,Santa Cruz,Cajamarca,-6.6067,-78.7939,2346
+061311,Yauyucán,Santa Cruz,Cajamarca,-6.6772,-78.8186,2502
+070101,Callao,Callao,Callao,-12.0631,-77.1469,27
+070102,Bellavista,Callao,Callao,-12.0625,-77.1292,13
+070103,Carmen de La Legua Reynoso,Callao,Callao,-12.0394,-77.0903,82
+070104,La Perla,Callao,Callao,-12.0658,-77.1081,37
+070105,La Punta,Callao,Callao,-12.0728,-77.1633,29
+070106,Ventanilla,Callao,Callao,-11.8772,-77.1278,43
+070107,Mi Perú,Callao,Callao,-11.855,-77.125,118
+080101,Cusco,Cusco,Cusco,-13.5192,-71.9767,3439
+080102,Ccorca,Cusco,Cusco,-13.5847,-72.0592,3675
+080103,Poroy,Cusco,Cusco,-13.4944,-72.0447,3508
+080104,San Jerónimo,Cusco,Cusco,-13.5444,-71.8836,3289
+080105,San Sebastián,Cusco,Cusco,-13.5303,-71.9369,3301
+080106,Santiago,Cusco,Cusco,-13.5258,-71.9831,3464
+080107,Saylla,Cusco,Cusco,-13.57,-71.8278,3179
+080108,Wanchaq,Cusco,Cusco,-13.5214,-71.9667,3424
+080201,Acomayo,Acomayo,Cusco,-13.9194,-71.6836,3235
+080202,Acopia,Acomayo,Cusco,-14.0575,-71.4933,3724
+080203,Acos,Acomayo,Cusco,-13.9511,-71.7381,3106
+080204,Mosoc Llacta,Acomayo,Cusco,-14.1203,-71.4731,3820
+080205,Pomacanchi,Acomayo,Cusco,-14.0336,-71.5742,3709
+080206,Rondocán,Acomayo,Cusco,-13.7794,-71.7819,3394
+080207,Sangarará,Acomayo,Cusco,-13.9472,-71.6033,3788
+080301,Anta,Anta,Cusco,-13.4578,-72.1475,3363
+080302,Ancahuasi,Anta,Cusco,-13.4572,-72.3008,3479
+080303,Cachimayo,Anta,Cusco,-13.4778,-72.0689,3454
+080304,Chinchaypujio,Anta,Cusco,-13.6297,-72.2331,3106
+080305,Huarocondo,Anta,Cusco,-13.4158,-72.2075,3353
+080306,Limatambo,Anta,Cusco,-13.4797,-72.4428,2633
+080307,Mollepata,Anta,Cusco,-13.5092,-72.5278,2864
+080308,Pucyura,Anta,Cusco,-13.4789,-72.1111,3384
+080309,Zurite,Anta,Cusco,-13.4558,-72.2558,3424
+080401,Calca,Calca,Cusco,-13.3211,-71.9556,2955
+080402,Coya,Calca,Cusco,-13.3864,-71.8983,2970
+080403,Lamay,Calca,Cusco,-13.3644,-71.9208,2960
+080404,Lares,Calca,Cusco,-13.1042,-72.0447,3193
+080405,Pisac,Calca,Cusco,-13.4206,-71.8506,2986
+080406,San Salvador,Calca,Cusco,-13.4919,-71.7786,3012
+080407,Taray,Calca,Cusco,-13.4278,-71.8669,2991
+080408,Yanatile,Calca,Cusco,-12.6817,-72.2772,1148
+080501,Yanaoca,Canas,Cusco,-14.2167,-71.4322,3925
+080502,Checca,Canas,Cusco,-14.4733,-71.3947,3834
+080503,Kunturkanki,Canas,Cusco,-14.5347,-71.3069,3961
+080504,Langui,Canas,Cusco,-14.4322,-71.2728,3967
+080505,Layo,Canas,Cusco,-14.4942,-71.1556,3997
+080506,Pampamarca,Canas,Cusco,-14.1475,-71.4603,3820
+080507,Quehue,Canas,Cusco,-14.3803,-71.4556,3794
+080508,Tupac Amaru,Canas,Cusco,-14.1639,-71.4761,3809
+080601,Sicuani,Canchis,Cusco,-14.2381,-71.2308,3593
+080602,Checacupe,Canchis,Cusco,-14.0253,-71.4539,3459
+080603,Combapata,Canchis,Cusco,-14.1019,-71.43,3500
+080604,Marangani,Canchis,Cusco,-14.3567,-71.1686,3720
+080605,Pitumarca,Canchis,Cusco,-13.9803,-71.4175,3587
+080606,San Pablo,Canchis,Cusco,-14.2022,-71.315,3501
+080607,San Pedro,Canchis,Cusco,-14.1861,-71.3431,3515
+080608,Tinta,Canchis,Cusco,-14.1453,-71.4072,3496
+080701,Santo Tomás,Chumbivilcas,Cusco,-14.4533,-72.0822,3676
+080702,Capacmarca,Chumbivilcas,Cusco,-14.0072,-72.0025,3563
+080703,Chamaca,Chumbivilcas,Cusco,-14.3025,-71.8522,3779
+080704,Colquemarca,Chumbivilcas,Cusco,-14.2853,-72.04,3606
+080705,Livitaca,Chumbivilcas,Cusco,-14.3128,-71.6897,3774
+080706,Llusco,Chumbivilcas,Cusco,-14.3375,-72.1136,3522
+080707,Quiñota,Chumbivilcas,Cusco,-14.3111,-72.1386,3607
+080708,Velille,Chumbivilcas,Cusco,-14.5086,-71.8811,3766
+080801,Espinar,Espinar,Cusco,-14.7931,-71.4133,3976
+080802,Condoroma,Espinar,Cusco,-15.3006,-71.1383,4679
+080803,Coporaque,Espinar,Cusco,-14.8003,-71.5317,3970
+080804,Ocoruro,Espinar,Cusco,-15.0519,-71.1292,4104
+080805,Pallpata,Espinar,Cusco,-14.8903,-71.21,4027
+080806,Pichigua,Espinar,Cusco,-14.6781,-71.4064,3902
+080807,Suyckutambo,Espinar,Cusco,-15.0086,-71.6433,4124
+080808,Alto Pichigua,Espinar,Cusco,-14.7769,-71.2508,3999
+080901,Santa Ana,La Convencion,Cusco,-12.8628,-72.6933,1086
+080902,Echarate,La Convencion,Cusco,-12.7681,-72.5761,1059
+080903,Huayopata,La Convencion,Cusco,-13.0047,-72.5544,1597
+080904,Maranura,La Convencion,Cusco,-12.9628,-72.6647,1141
+080905,Ocobamba,La Convencion,Cusco,-12.8717,-72.4472,1479
+080906,Quellouno,La Convencion,Cusco,-12.6367,-72.5572,784
+080907,Quimbiri,La Convencion,Cusco,-12.62,-73.7892,590
+080908,Santa Teresa,La Convencion,Cusco,-13.1306,-72.5939,1572
+080909,Vilcabamba,La Convencion,Cusco,-13.0631,-72.9344,2656
+080910,Pichari,La Convencion,Cusco,-12.5194,-73.8292,596
+080911,Inkawasi,La Convencion,Cusco,-13.29,-73.2656,1771
+080912,Villa Virgen,La Convencion,Cusco,-13.0028,-73.5128,742
+080913,Villa Kintiarina,La Convencion,Cusco,-12.9189,-73.5283,704
+080914,Megantoni,La Convencion,Cusco,-11.7203,-72.9464,355
+081001,Paruro,Paruro,Cusco,-13.7617,-71.8478,3086
+081002,Accha,Paruro,Cusco,-13.9711,-71.8314,3601
+081003,Ccapi,Paruro,Cusco,-13.8531,-72.0825,3227
+081004,Colcha,Paruro,Cusco,-13.8519,-71.8033,2827
+081005,Huanoquite,Paruro,Cusco,-13.6819,-72.0181,3391
+081006,Omacha,Paruro,Cusco,-14.0694,-71.7381,3887
+081007,Paccaritambo,Paruro,Cusco,-13.7564,-71.9567,3602
+081008,Pillpinto,Paruro,Cusco,-13.9536,-71.7606,2869
+081009,Yaurisque,Paruro,Cusco,-13.6653,-71.9206,3324
+081101,Paucartambo,Paucartambo,Cusco,-13.3178,-71.5967,2917
+081102,Caicay,Paucartambo,Cusco,-13.5972,-71.6967,3128
+081103,Challabamba,Paucartambo,Cusco,-13.215,-71.6486,2845
+081104,Colquepata,Paucartambo,Cusco,-13.3603,-71.6736,3690
+081105,Huancarani,Paucartambo,Cusco,-13.5033,-71.6544,3871
+081106,Kosñipata,Paucartambo,Cusco,-12.9094,-71.4033,544
+081201,Urcos,Quispicanchi,Cusco,-13.6878,-71.6253,3179
+081202,Andahuaylillas,Quispicanchi,Cusco,-13.6733,-71.6778,3139
+081203,Camanti,Quispicanchi,Cusco,-13.2314,-70.7544,647
+081204,Ccarhuayo,Quispicanchi,Cusco,-13.5953,-71.3997,3481
+081205,Ccatca,Quispicanchi,Cusco,-13.6053,-71.5636,3714
+081206,Cusipata,Quispicanchi,Cusco,-13.9069,-71.5025,3332
+081207,Huaro,Quispicanchi,Cusco,-13.6903,-71.6403,3168
+081208,Lucre,Quispicanchi,Cusco,-13.6339,-71.7367,3117
+081209,Marcapata,Quispicanchi,Cusco,-13.5917,-70.975,3111
+081210,Ocongate,Quispicanchi,Cusco,-13.6267,-71.3883,3549
+081211,Oropesa,Quispicanchi,Cusco,-13.5944,-71.7631,3139
+081212,Quiquijana,Quispicanchi,Cusco,-13.8225,-71.5425,3211
+081301,Urubamba,Urubamba,Cusco,-13.3056,-72.1161,2885
+081302,Chinchero,Urubamba,Cusco,-13.3919,-72.0489,3759
+081303,Huayllabamba,Urubamba,Cusco,-13.3381,-72.065,2890
+081304,Machupicchu,Urubamba,Cusco,-13.1542,-72.5256,2092
+081305,Maras,Urubamba,Cusco,-13.3325,-72.1564,3381
+081306,Ollantaytambo,Urubamba,Cusco,-13.2589,-72.2633,2871
+081307,Yucay,Urubamba,Cusco,-13.3217,-72.0839,2878
+090101,Huancavelica,Huancavelica,Huancavelica,-12.7869,-74.9714,3746
+090102,Acobambilla,Huancavelica,Huancavelica,-12.6644,-75.3242,3839
+090103,Acoria,Huancavelica,Huancavelica,-12.6425,-74.8617,3207
+090104,Conayca,Huancavelica,Huancavelica,-12.52,-75.0067,3709
+090105,Cuenca,Huancavelica,Huancavelica,-12.4331,-75.0389,3186
+090106,Huachocolpa,Huancavelica,Huancavelica,-13.0319,-74.9469,4020
+090107,Huayllahuara,Huancavelica,Huancavelica,-12.4092,-75.1783,3901
+090108,Izcuchaca,Huancavelica,Huancavelica,-12.5,-74.9978,2930
+090109,Laria,Huancavelica,Huancavelica,-12.5611,-75.0369,3893
+090110,Manta,Huancavelica,Huancavelica,-12.6206,-75.2111,3735
+090111,Mariscal Cáceres,Huancavelica,Huancavelica,-12.5344,-74.9325,2852
+090112,Moya,Huancavelica,Huancavelica,-12.4233,-75.1539,3148
+090113,Nuevo Occoro,Huancavelica,Huancavelica,-12.595,-75.0197,3939
+090114,Palca,Huancavelica,Huancavelica,-12.6569,-74.9803,3714
+090115,Pilchaca,Huancavelica,Huancavelica,-12.4014,-75.0839,3604
+090116,Vilca,Huancavelica,Huancavelica,-12.4772,-75.1833,3280
+090117,Yauli,Huancavelica,Huancavelica,-12.7692,-74.8508,3424
+090118,Ascensión,Huancavelica,Huancavelica,-12.7853,-74.9769,3711
+090119,Huando,Huancavelica,Huancavelica,-12.5642,-74.9478,3610
+090201,Acobamba,Acobamba,Huancavelica,-12.8431,-74.5692,3449
+090202,Andabamba,Acobamba,Huancavelica,-12.6936,-74.6233,3499
+090203,Anta,Acobamba,Huancavelica,-12.8122,-74.6383,3618
+090204,Caja,Acobamba,Huancavelica,-12.9172,-74.4658,3383
+090205,Marcas,Acobamba,Huancavelica,-12.8903,-74.3981,3411
+090206,Paucara,Acobamba,Huancavelica,-12.7297,-74.6664,3833
+090207,Pomacocha,Acobamba,Huancavelica,-12.8739,-74.5317,3156
+090208,Rosario,Acobamba,Huancavelica,-12.7208,-74.5825,3687
+090301,Lircay,Angaraes,Huancavelica,-12.9828,-74.7183,3345
+090302,Anchonga,Angaraes,Huancavelica,-12.9131,-74.6914,3310
+090303,Callanmarca,Angaraes,Huancavelica,-12.8667,-74.6233,3553
+090304,Ccochaccasa,Angaraes,Huancavelica,-12.9253,-74.7703,4190
+090305,Chincho,Angaraes,Huancavelica,-12.9728,-74.3672,3141
+090306,Congalla,Angaraes,Huancavelica,-12.9558,-74.4922,3537
+090307,Huanca-Huanca,Angaraes,Huancavelica,-12.9186,-74.61,3590
+090308,Huayllay Grande,Angaraes,Huancavelica,-12.9428,-74.7017,3622
+090309,Julcamarca,Angaraes,Huancavelica,-13.0147,-74.4444,3431
+090310,San Antonio de Antaparco,Angaraes,Huancavelica,-13.0761,-74.4117,2767
+090311,Santo Tomás de Pata,Angaraes,Huancavelica,-13.1131,-74.4189,3150
+090312,Secclla,Angaraes,Huancavelica,-13.0511,-74.4836,3363
+090401,Castrovirreyna,Castrovirreyna,Huancavelica,-13.2833,-75.3183,3989
+090402,Arma,Castrovirreyna,Huancavelica,-13.1264,-75.5419,3361
+090403,Aurahua,Castrovirreyna,Huancavelica,-13.0347,-75.5703,3483
+090404,Capillas,Castrovirreyna,Huancavelica,-13.2931,-75.5425,3224
+090405,Chupamarca,Castrovirreyna,Huancavelica,-13.0372,-75.6083,3433
+090406,Cocas,Castrovirreyna,Huancavelica,-13.2758,-75.3728,3253
+090407,Huachos,Castrovirreyna,Huancavelica,-13.2197,-75.5339,2784
+090408,Huamatambo,Castrovirreyna,Huancavelica,-13.0944,-75.6772,3058
+090409,Mollepampa,Castrovirreyna,Huancavelica,-13.3114,-75.41,2500
+090410,San Juan,Castrovirreyna,Huancavelica,-13.2039,-75.6344,1936
+090411,Santa Ana,Castrovirreyna,Huancavelica,-13.0719,-75.1403,4518
+090412,Tantara,Castrovirreyna,Huancavelica,-13.0742,-75.6447,2899
+090413,Ticrapo,Castrovirreyna,Huancavelica,-13.3825,-75.4325,2140
+090501,Churcampa,Churcampa,Huancavelica,-12.7392,-74.3872,3295
+090502,Anco,Churcampa,Huancavelica,-12.6825,-74.5872,2463
+090503,Chinchihuasi,Churcampa,Huancavelica,-12.5169,-74.5458,2803
+090504,El Carmen,Churcampa,Huancavelica,-12.7269,-74.4808,3152
+090505,La Merced,Churcampa,Huancavelica,-12.7881,-74.3586,2683
+090506,Locroja,Churcampa,Huancavelica,-12.7403,-74.4419,3417
+090507,Paucarbamba,Churcampa,Huancavelica,-12.5539,-74.5319,3382
+090508,San Miguel de Mayocc,Churcampa,Huancavelica,-12.8058,-74.39,2228
+090509,San Pedro de Coris,Churcampa,Huancavelica,-12.5781,-74.4117,3580
+090510,Pachamarca,Churcampa,Huancavelica,-12.5156,-74.5267,2792
+090511,Cosme,Churcampa,Huancavelica,-12.5733,-74.6583,3486
+090601,Huaytará,Huaytara,Huancavelica,-13.6047,-75.3531,2732
+090602,Ayavi,Huaytara,Huancavelica,-13.7031,-75.3511,3815
+090603,Córdova,Huaytara,Huancavelica,-14.0408,-75.185,3242
+090604,Huayacundo Arma,Huaytara,Huancavelica,-13.5342,-75.3144,3116
+090605,Laramarca,Huaytara,Huancavelica,-13.9486,-75.0356,3407
+090606,Ocoyo,Huaytara,Huancavelica,-14.0081,-75.0225,1933
+090607,Pilpichaca,Huaytara,Huancavelica,-13.3303,-74.9772,4090
+090608,Querco,Huaytara,Huancavelica,-13.9794,-74.9769,2903
+090609,Quito-Arma,Huaytara,Huancavelica,-13.5286,-75.3275,2944
+090610,San Antonio de Cusicancha,Huaytara,Huancavelica,-13.5025,-75.2933,3291
+090611,San Francisco de Sangayaico,Huaytara,Huancavelica,-13.7953,-75.2492,3420
+090612,San Isidro,Huaytara,Huancavelica,-13.9564,-75.2381,3656
+090613,Santiago de Chocorvos,Huaytara,Huancavelica,-13.8253,-75.2575,2638
+090614,Santiago de Quirahuara,Huaytara,Huancavelica,-14.0561,-74.9764,2801
+090615,Santo Domingo de Capillas,Huaytara,Huancavelica,-13.7372,-75.2436,3482
+090616,Tambo,Huaytara,Huancavelica,-13.6894,-75.275,3201
+090701,Pampas,Tayacaja,Huancavelica,-12.3992,-74.8683,3282
+090702,Acostambo,Tayacaja,Huancavelica,-12.3656,-75.055,3628
+090703,Acraquia,Tayacaja,Huancavelica,-12.4064,-74.9011,3281
+090704,Ahuaycha,Tayacaja,Huancavelica,-12.4078,-74.8911,3279
+090705,Colcabamba,Tayacaja,Huancavelica,-12.4092,-74.6794,2953
+090706,Daniel Hernandez,Tayacaja,Huancavelica,-12.3894,-74.8592,3288
+090707,Huachocolpa,Tayacaja,Huancavelica,-12.0483,-74.5947,2913
+090709,Huaribamba,Tayacaja,Huancavelica,-12.2797,-74.9383,3019
+090710,Ñahuimpuquio,Tayacaja,Huancavelica,-12.3292,-75.0694,3651
+090711,Pazos,Tayacaja,Huancavelica,-12.2594,-75.0706,3820
+090713,Quishuar,Tayacaja,Huancavelica,-12.2436,-74.7772,3137
+090714,Salcabamba,Tayacaja,Huancavelica,-12.2017,-74.7806,3063
+090715,Salcahuasi,Tayacaja,Huancavelica,-12.1042,-74.7517,3196
+090716,San Marcos de Rocchac,Tayacaja,Huancavelica,-12.0939,-74.8639,3206
+090717,Surcubamba,Tayacaja,Huancavelica,-12.1164,-74.6306,2626
+090718,Tintay Puncu,Tayacaja,Huancavelica,-12.1519,-74.5444,2410
+090719,Quichuas,Tayacaja,Huancavelica,-12.4725,-74.7675,2706
+090720,Andaymarca,Tayacaja,Huancavelica,-12.3153,-74.6353,2896
+090721,Roble,Tayacaja,Huancavelica,-12.2167,-74.4897,2640
+090722,Pichos,Tayacaja,Huancavelica,-12.2364,-74.9386,3297
+090723,Santiago de Tucuma,Tayacaja,Huancavelica,-12.3142,-74.89,3538
+100101,Huánuco,Huanuco,Huánuco,-9.93,-76.2397,1921
+100102,Amarilis,Huanuco,Huánuco,-9.94,-76.2406,1950
+100103,Chinchao,Huanuco,Huánuco,-9.8017,-76.0708,2122
+100104,Churubamba,Huanuco,Huánuco,-9.8261,-76.1339,1954
+100105,Margos,Huanuco,Huánuco,-10.0053,-76.5233,3555
+100106,Quisqui,Huanuco,Huánuco,-9.9047,-76.3925,2427
+100107,San Francisco de Cayran,Huanuco,Huánuco,-9.9808,-76.2842,2247
+100108,San Pedro de Chaulan,Huanuco,Huánuco,-10.0564,-76.4856,3587
+100109,Santa María del Valle,Huanuco,Huánuco,-9.8625,-76.17,1939
+100110,Yarumayo,Huanuco,Huánuco,-10.0044,-76.4686,3055
+100111,Pillco Marca,Huanuco,Huánuco,-9.9608,-76.2492,1996
+100112,Yacus,Huanuco,Huánuco,-9.9861,-76.5058,3243
+100113,San Pablo de Pillao,Huanuco,Huánuco,-9.7864,-75.9994,2954
+100201,Ambo,Ambo,Huánuco,-10.1292,-76.2044,2106
+100202,Cayna,Ambo,Huánuco,-10.2725,-76.3883,3332
+100203,Colpas,Ambo,Huánuco,-10.2683,-76.4153,2740
+100204,Conchamarca,Ambo,Huánuco,-10.0358,-76.2169,2185
+100205,Huacar,Ambo,Huánuco,-10.1594,-76.2367,2157
+100206,San Francisco,Ambo,Huánuco,-10.3428,-76.2919,3521
+100207,San Rafael,Ambo,Huánuco,-10.3378,-76.1822,2720
+100208,Tomay Kichwa,Ambo,Huánuco,-10.0775,-76.2125,2049
+100301,La Unión,Dos de Mayo,Huánuco,-9.8378,-76.8036,3275
+100307,Chuquis,Dos de Mayo,Huánuco,-9.6764,-76.7053,3375
+100311,Marías,Dos de Mayo,Huánuco,-9.6075,-76.7067,3508
+100313,Pachas,Dos de Mayo,Huánuco,-9.7067,-76.7711,3474
+100316,Quivilla,Dos de Mayo,Huánuco,-9.6,-76.7258,2972
+100317,Ripan,Dos de Mayo,Huánuco,-9.8286,-76.8031,3233
+100321,Shunqui,Dos de Mayo,Huánuco,-9.7311,-76.7833,3542
+100322,Sillapata,Dos de Mayo,Huánuco,-9.7572,-76.7747,3459
+100323,Yanas,Dos de Mayo,Huánuco,-9.7144,-76.7503,3477
+100401,Huacaybamba,Huacaybamba,Huánuco,-9.0381,-76.9525,3176
+100402,Canchabamba,Huacaybamba,Huánuco,-8.8847,-77.1231,3208
+100403,Cochabamba,Huacaybamba,Huánuco,-9.0953,-76.8364,3293
+100404,Pinra,Huacaybamba,Huánuco,-8.9247,-77.015,2874
+100501,Llata,Huamalies,Huánuco,-9.5497,-76.8186,3489
+100502,Arancay,Huamalies,Huánuco,-9.1714,-76.7514,3066
+100503,Chavín de Pariarca,Huamalies,Huánuco,-9.4231,-76.7714,3382
+100504,Jacas Grande,Huamalies,Huánuco,-9.54,-76.7367,3625
+100505,Jircan,Huamalies,Huánuco,-9.2469,-76.7192,3211
+100506,Miraflores,Huamalies,Huánuco,-9.4939,-76.8186,3688
+100507,Monzón,Huamalies,Huánuco,-9.28,-76.3967,982
+100508,Punchao,Huamalies,Huánuco,-9.4622,-76.8197,3560
+100509,Puños,Huamalies,Huánuco,-9.5006,-76.8839,3749
+100510,Singa,Huamalies,Huánuco,-9.3886,-76.8125,3649
+100511,Tantamayo,Huamalies,Huánuco,-9.3925,-76.72,3517
+100601,Rupa-rupa,Leoncio Prado,Huánuco,-9.2981,-76.0006,667
+100602,Daniel Alomias Robles,Leoncio Prado,Huánuco,-9.1878,-75.9547,669
+100603,Hermilio Valdizán,Leoncio Prado,Huánuco,-9.2056,-75.8358,1354
+100604,Jose Crespo y Castillo,Leoncio Prado,Huánuco,-8.9322,-76.1161,587
+100605,Luyando,Leoncio Prado,Huánuco,-9.2481,-75.9942,642
+100606,Mariano Damaso Beraun,Leoncio Prado,Huánuco,-9.4428,-75.9711,736
+100607,Pucayacu,Leoncio Prado,Huánuco,-8.7497,-76.1211,573
+100608,Castillo Grande,Leoncio Prado,Huánuco,-9.2797,-76.0089,675
+100609,Pueblo Nuevo,Leoncio Prado,Huánuco,-9.0786,-76.0606,626
+100610,Santo Domingo de Anda,Leoncio Prado,Huánuco,-9.0236,-76.0667,617
+100701,Huacrachuco,Marañon,Huánuco,-8.6047,-77.1492,2914
+100702,Cholon,Marañon,Huánuco,-8.6558,-76.8753,2447
+100703,San Buenaventura,Marañon,Huánuco,-8.7678,-77.1861,3211
+100704,La Morada,Marañon,Huánuco,-8.7944,-76.2497,559
+100705,Santa Rosa de Alto Yanajanca,Marañon,Huánuco,-8.6528,-76.3147,530
+100801,Panao,Pachitea,Huánuco,-9.8975,-75.9942,2536
+100802,Chaglla,Pachitea,Huánuco,-9.8447,-75.9028,3040
+100803,Molino,Pachitea,Huánuco,-9.9108,-76.0167,2396
+100804,Umari,Pachitea,Huánuco,-9.8642,-76.0444,2524
+100901,Puerto Inca,Puerto Inca,Huánuco,-9.3789,-74.9658,215
+100902,Codo del Pozuzo,Puerto Inca,Huánuco,-9.67,-75.4625,398
+100903,Honoria,Puerto Inca,Huánuco,-8.7694,-74.7092,177
+100904,Tournavista,Puerto Inca,Huánuco,-8.9344,-74.7014,214
+100905,Yuyapichis,Puerto Inca,Huánuco,-9.6283,-74.9747,227
+101001,Jesús,Lauricocha,Huánuco,-10.0783,-76.6314,3499
+101002,Baños,Lauricocha,Huánuco,-10.0764,-76.7356,3442
+101003,Jivia,Lauricocha,Huánuco,-10.0233,-76.6803,3394
+101004,Queropalca,Lauricocha,Huánuco,-10.1814,-76.8031,3835
+101005,Rondos,Lauricocha,Huánuco,-9.9844,-76.6883,3617
+101006,San Francisco de Asis,Lauricocha,Huánuco,-9.9764,-76.6769,3457
+101007,San Miguel de Cauri,Lauricocha,Huánuco,-10.1425,-76.6256,3625
+101101,Chavinillo,Yarowilca,Huánuco,-9.8589,-76.6089,3475
+101102,Cahuac,Yarowilca,Huánuco,-9.8528,-76.6306,3413
+101103,Chacabamba,Yarowilca,Huánuco,-9.9003,-76.6111,3204
+101104,Aparicio Pomares,Yarowilca,Huánuco,-9.7478,-76.6481,3452
+101105,Jacas Chico,Yarowilca,Huánuco,-9.8864,-76.5031,3816
+101106,Obas,Yarowilca,Huánuco,-9.7953,-76.6658,3543
+101107,Pampamarca,Yarowilca,Huánuco,-9.7053,-76.7025,3436
+101108,Choras,Yarowilca,Huánuco,-9.9103,-76.6058,3554
+110101,Ica,Ica,Ica,-14.0636,-75.7292,432
+110102,La Tinguiña,Ica,Ica,-14.0333,-75.7106,463
+110103,Los Aquijes,Ica,Ica,-14.0964,-75.6906,446
+110104,Ocucaje,Ica,Ica,-14.3467,-75.6722,332
+110105,Pachacutec,Ica,Ica,-14.1519,-75.6919,424
+110106,Parcona,Ica,Ica,-14.0539,-75.6856,472
+110107,Pueblo Nuevo,Ica,Ica,-14.1272,-75.7058,417
+110108,Salas,Ica,Ica,-13.9858,-75.7722,452
+110109,San José de Los Molinos,Ica,Ica,-13.9331,-75.6708,542
+110110,San Juan Bautista,Ica,Ica,-14.0114,-75.7353,459
+110111,Santiago,Ica,Ica,-14.1858,-75.7144,395
+110112,Subtanjalla,Ica,Ica,-14.0186,-75.7581,445
+110113,Tate,Ica,Ica,-14.1558,-75.7081,417
+110114,Yauca del Rosario,Ica,Ica,-14.0989,-75.4769,861
+110201,Chincha Alta,Chincha,Ica,-13.4183,-76.1325,140
+110202,Alto Larán,Chincha,Ica,-13.4425,-76.0833,156
+110203,Chavín,Chincha,Ica,-13.0764,-75.9131,3183
+110204,Chincha Baja,Chincha,Ica,-13.4594,-76.1656,44
+110205,El Carmen,Chincha,Ica,-13.4994,-76.0578,160
+110206,Grocio Prado,Chincha,Ica,-13.3981,-76.1561,134
+110207,Pueblo Nuevo,Chincha,Ica,-13.4042,-76.1275,146
+110208,San Juan de Yánac,Chincha,Ica,-13.2111,-75.7872,2555
+110209,San Pedro de Huacarpana,Chincha,Ica,-13.0492,-75.6478,3812
+110210,Sunampe,Chincha,Ica,-13.4275,-76.1636,94
+110211,Tambo de Mora,Chincha,Ica,-13.4606,-76.1767,37
+110301,Nazca,Nazca,Ica,-14.8269,-74.9372,618
+110302,Changuillo,Nazca,Ica,-14.6647,-75.2225,260
+110303,El Ingenio,Nazca,Ica,-14.6453,-75.0583,463
+110304,Marcona,Nazca,Ica,-15.3619,-75.1658,36
+110305,Vista Alegre,Nazca,Ica,-14.8458,-74.9439,618
+110401,Palpa,Palpa,Ica,-14.5339,-75.185,371
+110402,Llipata,Palpa,Ica,-14.5633,-75.2075,317
+110403,Río Grande,Palpa,Ica,-14.52,-75.2011,369
+110404,Santa Cruz,Palpa,Ica,-14.4833,-75.2456,546
+110405,Tibillo,Palpa,Ica,-14.0939,-75.1717,2192
+110501,Pisco,Pisco,Ica,-13.71,-76.2017,39
+110502,Huancano,Pisco,Ica,-13.6008,-75.6186,1039
+110503,Humay,Pisco,Ica,-13.7228,-75.8867,426
+110504,Independencia,Pisco,Ica,-13.6939,-76.0247,235
+110505,Paracas,Pisco,Ica,-13.8389,-76.2519,14
+110506,San Andrés,Pisco,Ica,-13.7314,-76.2233,16
+110507,San Clemente,Pisco,Ica,-13.6803,-76.1569,116
+110508,Tupac Amaru Inca,Pisco,Ica,-13.7133,-76.1483,113
+120101,Huancayo,Huancayo,Junín,-12.0708,-75.2089,3294
+120104,Carhuacallanga,Huancayo,Junín,-12.355,-75.2006,3774
+120105,Chacapampa,Huancayo,Junín,-12.345,-75.2475,3413
+120106,Chicche,Huancayo,Junín,-12.2961,-75.2986,3606
+120107,Chilca,Huancayo,Junín,-12.0867,-75.2083,3273
+120108,Chongos Alto,Huancayo,Junín,-12.3117,-75.2892,3573
+120111,Chupuro,Huancayo,Junín,-12.1556,-75.2456,3197
+120112,Colca,Huancayo,Junín,-12.3175,-75.2222,3499
+120113,Cullhuas,Huancayo,Junín,-12.2206,-75.1669,3549
+120114,El Tambo,Huancayo,Junín,-12.0503,-75.2214,3305
+120116,Huacrapuquio,Huancayo,Junín,-12.1711,-75.2208,3238
+120117,Hualhuas,Huancayo,Junín,-11.9714,-75.2508,3267
+120119,Huancán,Huancayo,Junín,-12.1067,-75.2167,3252
+120120,Huasicancha,Huancayo,Junín,-12.3322,-75.2819,3755
+120121,Huayucachi,Huancayo,Junín,-12.1386,-75.2236,3251
+120122,Ingenio,Huancayo,Junín,-11.8906,-75.2664,3486
+120124,Pariahuanca,Huancayo,Junín,-11.9803,-74.8967,2591
+120125,Pilcomayo,Huancayo,Junín,-12.0494,-75.2506,3244
+120126,Pucará,Huancayo,Junín,-12.1725,-75.1456,3374
+120127,Quichuay,Huancayo,Junín,-11.8897,-75.2861,3430
+120128,Quilcas,Huancayo,Junín,-11.9381,-75.2597,3323
+120129,San Agustín,Huancayo,Junín,-11.9897,-75.2442,3297
+120130,San Jerónimo de Tunán,Huancayo,Junín,-11.9492,-75.2822,3301
+120132,Saño,Huancayo,Junín,-11.9589,-75.2586,3297
+120133,Sapallanga,Huancayo,Junín,-12.1414,-75.1581,3330
+120134,Sicaya,Huancayo,Junín,-12.0147,-75.28,3305
+120135,Santo Domingo de Acobamba,Huancayo,Junín,-11.7689,-74.7953,2221
+120136,Viques,Huancayo,Junín,-12.1597,-75.2319,3200
+120201,Concepción,Concepcion,Junín,-11.9189,-75.3125,3303
+120202,Aco,Concepcion,Junín,-11.9581,-75.3683,3474
+120203,Andamarca,Concepcion,Junín,-11.7283,-74.8017,2508
+120204,Chambará,Concepcion,Junín,-12.0272,-75.3753,3521
+120205,Cochas,Concepcion,Junín,-11.66,-75.1022,3231
+120206,Comas,Concepcion,Junín,-11.7178,-75.0817,3303
+120207,Heroinas Toledo,Concepcion,Junín,-11.8356,-75.2908,3764
+120208,Manzanares,Concepcion,Junín,-12.0161,-75.3458,3381
+120209,Mariscal Castilla,Concepcion,Junín,-11.6192,-75.09,2513
+120210,Matahuasi,Concepcion,Junín,-11.8939,-75.3442,3302
+120211,Mito,Concepcion,Junín,-11.9372,-75.3392,3296
+120212,Nueve de Julio,Concepcion,Junín,-11.8978,-75.3181,3339
+120213,Orcotuna,Concepcion,Junín,-11.9672,-75.3075,3271
+120214,San José de Quero,Concepcion,Junín,-12.0856,-75.5364,3913
+120215,Santa Rosa de Ocopa,Concepcion,Junín,-11.8772,-75.295,3396
+120301,Chanchamayo,Chanchamayo,Junín,-11.0567,-75.3275,804
+120302,Perené,Chanchamayo,Junín,-10.9475,-75.2247,666
+120303,Pichanaqui,Chanchamayo,Junín,-10.9264,-74.8728,531
+120304,San Luis de Shuaro,Chanchamayo,Junín,-10.8883,-75.2872,739
+120305,San Ramón,Chanchamayo,Junín,-11.1206,-75.3531,865
+120306,Vitoc,Chanchamayo,Junín,-11.2103,-75.3347,962
+120401,Jauja,Jauja,Junín,-11.7756,-75.5006,3425
+120402,Acolla,Jauja,Junín,-11.7311,-75.5467,3493
+120403,Apata,Jauja,Junín,-11.8553,-75.3544,3359
+120404,Ataura,Jauja,Junín,-11.8028,-75.4389,3364
+120405,Canchayllo,Jauja,Junín,-11.8022,-75.7181,3632
+120406,Curicaca,Jauja,Junín,-11.7853,-75.675,3546
+120407,El Mantaro,Jauja,Junín,-11.8222,-75.3919,3336
+120408,Huamalí,Jauja,Junín,-11.8072,-75.4242,3366
+120409,Huaripampa,Jauja,Junín,-11.8078,-75.4711,3378
+120410,Huertas,Jauja,Junín,-11.76,-75.4697,3404
+120411,Janjaillo,Jauja,Junín,-11.7644,-75.6103,3830
+120412,Julcán,Jauja,Junín,-11.7592,-75.4353,3473
+120413,Leonor Ordoñez,Jauja,Junín,-11.8594,-75.4175,3319
+120414,Llocllapampa,Jauja,Junín,-11.8175,-75.6239,3526
+120415,Marco,Jauja,Junín,-11.7406,-75.5611,3480
+120416,Masma,Jauja,Junín,-11.7853,-75.4261,3505
+120417,Masma Chicche,Jauja,Junín,-11.7861,-75.3817,3671
+120418,Molinos,Jauja,Junín,-11.7378,-75.4461,3459
+120419,Monobamba,Jauja,Junín,-11.3606,-75.3267,1495
+120420,Muqui,Jauja,Junín,-11.8333,-75.435,3358
+120421,Muquiyauyo,Jauja,Junín,-11.8139,-75.4539,3373
+120422,Paca,Jauja,Junín,-11.7092,-75.5183,3402
+120423,Paccha,Jauja,Junín,-11.8536,-75.5064,3679
+120424,Pancán,Jauja,Junín,-11.7489,-75.4861,3398
+120425,Parco,Jauja,Junín,-11.8011,-75.5428,3437
+120426,Pomacancha,Jauja,Junín,-11.7392,-75.6233,3824
+120427,Ricrán,Jauja,Junín,-11.5394,-75.5272,3645
+120428,San Lorenzo,Jauja,Junín,-11.8464,-75.3817,3337
+120429,San Pedro de Chunán,Jauja,Junín,-11.7256,-75.4864,3417
+120430,Sausa,Jauja,Junín,-11.7936,-75.4847,3387
+120431,Sincos,Jauja,Junín,-11.8914,-75.3869,3280
+120432,Tunan Marca,Jauja,Junín,-11.7297,-75.5706,3492
+120433,Yauli,Jauja,Junín,-11.715,-75.4719,3439
+120434,Yauyos,Jauja,Junín,-11.7808,-75.4997,3420
+120501,Junín,Junin,Junín,-11.1614,-75.9983,4127
+120502,Carhuamayo,Junin,Junín,-10.9228,-76.0578,4154
+120503,Ondores,Junin,Junín,-11.0836,-76.1467,4108
+120504,Ulcumayo,Junin,Junín,-10.9675,-75.8781,3636
+120601,Satipo,Satipo,Junín,-11.2539,-74.6361,676
+120602,Coviriali,Satipo,Junín,-11.2914,-74.6275,708
+120603,Llaylla,Satipo,Junín,-11.3811,-74.5903,1122
+120604,Mazamari,Satipo,Junín,-11.325,-74.5303,694
+120605,Pampa Hermosa,Satipo,Junín,-11.4042,-74.7517,1231
+120606,Pangoa,Satipo,Junín,-11.4283,-74.4889,816
+120607,Río Negro,Satipo,Junín,-11.2089,-74.6594,665
+120608,Rio Tambo,Satipo,Junín,-11.1475,-74.3064,358
+120609,Vizcatan del Ene,Satipo,Junín,-12.1861,-74.0272,539
+120701,Tarma,Tarma,Junín,-11.42,-75.6881,3094
+120702,Acobamba,Tarma,Junín,-11.3533,-75.6592,2961
+120703,Huaricolca,Tarma,Junín,-11.5119,-75.6528,3783
+120704,Huasahuasi,Tarma,Junín,-11.265,-75.6503,2768
+120705,La Union,Tarma,Junín,-11.3772,-75.7519,3556
+120706,Palca,Tarma,Junín,-11.3461,-75.5686,2759
+120707,Palcamayo,Tarma,Junín,-11.2958,-75.7728,3351
+120708,San Pedro de Cajas,Tarma,Junín,-11.2492,-75.8628,4027
+120709,Tapo,Tarma,Junín,-11.3903,-75.5639,3146
+120801,La Oroya,Yauli,Junín,-11.5219,-75.9078,3757
+120802,Chacapalpa,Yauli,Junín,-11.7328,-75.7556,3775
+120803,Huay-Huay,Yauli,Junín,-11.7225,-75.905,3995
+120804,Marcapomacocha,Yauli,Junín,-11.4067,-76.3361,4451
+120805,Morococha,Yauli,Junín,-11.5872,-76.0633,4268
+120806,Paccha,Yauli,Junín,-11.4731,-75.9606,3786
+120807,Santa Bárbara de Carhuacayán,Yauli,Junín,-11.2039,-76.2856,4145
+120808,Santa Rosa de Sacco,Yauli,Junín,-11.5492,-75.9403,3831
+120809,Suitucancha,Yauli,Junín,-11.7875,-75.9364,4286
+120810,Yauli,Yauli,Junín,-11.6658,-76.0858,4137
+120901,Chupaca,Chupaca,Junín,-12.0578,-75.2894,3286
+120902,Ahuac,Chupaca,Junín,-12.0858,-75.3211,3341
+120903,Chongos Bajo,Chupaca,Junín,-12.1339,-75.2681,3288
+120904,Huáchac,Chupaca,Junín,-12.0206,-75.3411,3378
+120905,Huamancaca Chico,Chupaca,Junín,-12.0808,-75.2422,3203
+120906,San Juan de Yscos,Chupaca,Junín,-12.0983,-75.2928,3280
+120907,San Juan de Jarpa,Chupaca,Junín,-12.1264,-75.4356,3692
+120908,Tres de Diciembre,Chupaca,Junín,-12.1097,-75.2458,3193
+120909,Yanacancha,Chupaca,Junín,-12.2011,-75.3867,3854
+130101,Trujillo,Trujillo,La Libertad,-8.1,-79.0306,74
+130102,El Porvenir,Trujillo,La Libertad,-8.0881,-78.9978,92
+130103,Florencia de Mora,Trujillo,La Libertad,-8.0828,-79.0233,92
+130104,Huanchaco,Trujillo,La Libertad,-8.08,-79.1217,19
+130105,La Esperanza,Trujillo,La Libertad,-8.0561,-79.0517,137
+130106,Laredo,Trujillo,La Libertad,-8.0897,-78.9603,107
+130107,Moche,Trujillo,La Libertad,-8.1714,-79.0092,25
+130108,Poroto,Trujillo,La Libertad,-8.0114,-78.7678,659
+130109,Salaverry,Trujillo,La Libertad,-8.2244,-78.9761,10
+130110,Simbal,Trujillo,La Libertad,-7.9767,-78.8133,604
+130111,Victor Larco Herrera,Trujillo,La Libertad,-8.1364,-79.0433,24
+130201,Ascope,Ascope,La Libertad,-7.7136,-79.1072,242
+130202,Chicama,Ascope,La Libertad,-7.8425,-79.1442,150
+130203,Chocope,Ascope,La Libertad,-7.7914,-79.2231,118
+130204,Magdalena de Cao,Ascope,La Libertad,-7.8764,-79.2958,42
+130205,Paiján,Ascope,La Libertad,-7.7347,-79.3033,97
+130206,Razuri,Ascope,La Libertad,-7.7022,-79.4378,14
+130207,Santiago de Cao,Ascope,La Libertad,-7.9578,-79.2436,32
+130208,Casa Grande,Ascope,La Libertad,-7.7453,-79.1881,162
+130301,Bolívar,Bolivar,La Libertad,-7.1539,-77.7022,3157
+130302,Bambamarca,Bolivar,La Libertad,-7.4397,-77.6931,3488
+130303,Condormarca,Bolivar,La Libertad,-7.5467,-77.5997,2793
+130304,Longotea,Bolivar,La Libertad,-7.0439,-77.8722,2617
+130305,Uchumarca,Bolivar,La Libertad,-7.0472,-77.8056,3043
+130306,Ucuncha,Bolivar,La Libertad,-7.1653,-77.8592,2634
+130401,Chepén,Chepen,La Libertad,-7.2275,-79.4294,160
+130402,Pacanga,Chepen,La Libertad,-7.1714,-79.4856,112
+130403,Pueblo Nuevo,Chepen,La Libertad,-7.1825,-79.52,84
+130501,Julcán,Julcan,La Libertad,-8.0428,-78.4864,3420
+130502,Calamarca,Julcan,La Libertad,-8.17,-78.4122,3377
+130503,Carabamba,Julcan,La Libertad,-8.1125,-78.6075,3345
+130504,Huaso,Julcan,La Libertad,-8.2247,-78.4142,3075
+130601,Otuzco,Otuzco,La Libertad,-7.9022,-78.5656,2701
+130602,Agallpampa,Otuzco,La Libertad,-7.9819,-78.5467,3143
+130604,Charat,Otuzco,La Libertad,-7.8239,-78.4481,2280
+130605,Huaranchal,Otuzco,La Libertad,-7.6897,-78.4425,2208
+130606,La Cuesta,Otuzco,La Libertad,-7.9189,-78.7047,1900
+130608,Mache,Otuzco,La Libertad,-8.0292,-78.535,3320
+130610,Paranday,Otuzco,La Libertad,-7.885,-78.7094,3137
+130611,Salpo,Otuzco,La Libertad,-8.0031,-78.6042,3461
+130613,Sinsicap,Otuzco,La Libertad,-7.8517,-78.7542,2335
+130614,Usquil,Otuzco,La Libertad,-7.8153,-78.4167,3049
+130701,San Pedro de Lloc,Pacasmayo,La Libertad,-7.4183,-79.5147,49
+130702,Guadalupe,Pacasmayo,La Libertad,-7.2436,-79.4703,124
+130703,Jequetepeque,Pacasmayo,La Libertad,-7.3375,-79.5631,13
+130704,Pacasmayo,Pacasmayo,La Libertad,-7.4011,-79.5722,21
+130705,San José,Pacasmayo,La Libertad,-7.35,-79.4553,117
+130801,Tayabamba,Pataz,La Libertad,-8.275,-77.2961,3222
+130802,Buldibuyo,Pataz,La Libertad,-8.1269,-77.3953,3189
+130803,Chillia,Pataz,La Libertad,-8.1244,-77.515,3166
+130804,Huancaspata,Pataz,La Libertad,-8.4575,-77.2983,3313
+130805,Huaylillas,Pataz,La Libertad,-8.1872,-77.3439,2381
+130806,Huayo,Pataz,La Libertad,-8.0044,-77.5922,2188
+130807,Ongón,Pataz,La Libertad,-8.2078,-76.9828,1353
+130808,Parcoy,Pataz,La Libertad,-8.0333,-77.4797,3121
+130809,Pataz,Pataz,La Libertad,-7.785,-77.5939,2611
+130810,Pias,Pataz,La Libertad,-7.8719,-77.5467,2641
+130811,Santiago de Challas,Pataz,La Libertad,-8.4381,-77.3206,3316
+130812,Taurija,Pataz,La Libertad,-8.3078,-77.4236,3123
+130813,Urpay,Pataz,La Libertad,-8.3478,-77.3894,2707
+130901,Huamachuco,Sanchez Carrion,La Libertad,-7.8111,-78.0467,3183
+130902,Chugay,Sanchez Carrion,La Libertad,-7.7819,-77.8683,3394
+130903,Cochorco,Sanchez Carrion,La Libertad,-7.8064,-77.7175,2620
+130904,Curgos,Sanchez Carrion,La Libertad,-7.86,-77.9439,3244
+130905,Marcabal,Sanchez Carrion,La Libertad,-7.7058,-78.0336,2943
+130906,Sanagoran,Sanchez Carrion,La Libertad,-7.7861,-78.1419,2688
+130907,Sarín,Sanchez Carrion,La Libertad,-7.9114,-77.9061,2840
+130908,Sartimbamba,Sanchez Carrion,La Libertad,-7.6992,-77.7436,2697
+131001,Santiago de Chuco,Santiago de Chuco,La Libertad,-8.1453,-78.1736,3126
+131002,Angasmarca,Santiago de Chuco,La Libertad,-8.1328,-78.0558,2889
+131003,Cachicadan,Santiago de Chuco,La Libertad,-8.0944,-78.1489,2897
+131004,Mollebamba,Santiago de Chuco,La Libertad,-8.1708,-77.9739,3099
+131005,Mollepata,Santiago de Chuco,La Libertad,-8.1933,-77.9572,2694
+131006,Quiruvilca,Santiago de Chuco,La Libertad,-8.0019,-78.31,3992
+131007,Santa Cruz de Chuca,Santiago de Chuco,La Libertad,-8.1203,-78.1422,2937
+131008,Sitabamba,Santiago de Chuco,La Libertad,-8.0222,-77.73,3080
+131101,Cascas,Gran Chimu,La Libertad,-7.4794,-78.8197,1278
+131102,Lucma,Gran Chimu,La Libertad,-7.6406,-78.5522,2192
+131103,Marmot,Gran Chimu,La Libertad,-7.6983,-78.6261,1512
+131104,Sayapullo,Gran Chimu,La Libertad,-7.5958,-78.465,2384
+131201,Virú,Viru,La Libertad,-8.4144,-78.7528,88
+131202,Chao,Viru,La Libertad,-8.5406,-78.6789,103
+131203,Guadalupito,Viru,La Libertad,-8.9517,-78.6247,30
+140101,Chiclayo,Chiclayo,Lambayeque,-6.7669,-79.8506,28
+140102,Chongoyape,Chiclayo,Lambayeque,-6.6431,-79.3853,219
+140103,Etén,Chiclayo,Lambayeque,-6.9069,-79.8625,15
+140104,Etén Puerto,Chiclayo,Lambayeque,-6.9256,-79.8661,14
+140105,Jose Leonardo Ortiz,Chiclayo,Lambayeque,-6.7631,-79.8344,41
+140106,La Victoria,Chiclayo,Lambayeque,-6.7944,-79.8444,36
+140107,Lagunas,Chiclayo,Lambayeque,-6.9911,-79.6228,34
+140108,Monsefú,Chiclayo,Lambayeque,-6.8781,-79.8725,40
+140109,Nueva Arica,Chiclayo,Lambayeque,-6.8742,-79.3436,178
+140110,Oyotún,Chiclayo,Lambayeque,-6.8544,-79.3064,209
+140111,Picsi,Chiclayo,Lambayeque,-6.7183,-79.7706,43
+140112,Pimentel,Chiclayo,Lambayeque,-6.8353,-79.9358,22
+140113,Reque,Chiclayo,Lambayeque,-6.865,-79.8192,34
+140114,Santa Rosa,Chiclayo,Lambayeque,-6.8817,-79.9208,23
+140115,Saña,Chiclayo,Lambayeque,-6.9181,-79.5833,70
+140116,Cayaltí,Chiclayo,Lambayeque,-6.8917,-79.5622,86
+140117,Patapo,Chiclayo,Lambayeque,-6.7356,-79.6347,113
+140118,Pomalca,Chiclayo,Lambayeque,-6.77,-79.7753,61
+140119,Pucalá,Chiclayo,Lambayeque,-6.7819,-79.6122,108
+140120,Tumán,Chiclayo,Lambayeque,-6.7511,-79.7011,71
+140201,Ferreñafe,Ferreñafe,Lambayeque,-6.6389,-79.7883,38
+140202,Cañaris,Ferreñafe,Lambayeque,-6.0461,-79.2653,2421
+140203,Incahuasi,Ferreñafe,Lambayeque,-6.2353,-79.3169,3030
+140204,Manuel Antonio Mesones Muro,Ferreñafe,Lambayeque,-6.645,-79.7389,66
+140205,Pitipo,Ferreñafe,Lambayeque,-6.5658,-79.7808,70
+140206,Pueblo Nuevo,Ferreñafe,Lambayeque,-6.6403,-79.7961,45
+140301,Lambayeque,Lambayeque,Lambayeque,-6.7069,-79.8953,24
+140302,Chochope,Lambayeque,Lambayeque,-6.1578,-79.6478,198
+140303,Illimo,Lambayeque,Lambayeque,-6.4739,-79.8547,60
+140304,Jayanca,Lambayeque,Lambayeque,-6.3928,-79.8228,67
+140305,Mochumi,Lambayeque,Lambayeque,-6.5478,-79.865,40
+140306,Mórrope,Lambayeque,Lambayeque,-6.5403,-80.0156,5
+140307,Motupe,Lambayeque,Lambayeque,-6.1508,-79.7142,140
+140308,Olmos,Lambayeque,Lambayeque,-5.9878,-79.7475,192
+140309,Pacora,Lambayeque,Lambayeque,-6.4286,-79.8389,69
+140310,Salas,Lambayeque,Lambayeque,-6.2747,-79.6072,174
+140311,San José,Lambayeque,Lambayeque,-6.7694,-79.9681,33
+140312,Túcume,Lambayeque,Lambayeque,-6.51,-79.8592,61
+150101,Lima,Lima,Lima,-12.0453,-77.0308,162
+150102,Ancón,Lima,Lima,-11.7739,-77.1764,14
+150103,Ate,Lima,Lima,-12.0264,-76.9214,378
+150104,Barranco,Lima,Lima,-12.1492,-77.0217,97
+150105,Breña,Lima,Lima,-12.0589,-77.0461,153
+150106,Carabayllo,Lima,Lima,-11.8903,-77.0269,238
+150107,Chaclacayo,Lima,Lima,-11.9753,-76.7689,685
+150108,Chorrillos,Lima,Lima,-12.1769,-77.0164,68
+150109,Cieneguilla,Lima,Lima,-12.1203,-76.8142,287
+150110,Comas,Lima,Lima,-11.9572,-77.0494,107
+150111,El Agustino,Lima,Lima,-12.0483,-77.0006,200
+150112,Independencia,Lima,Lima,-11.9972,-77.0547,111
+150113,Jesús María,Lima,Lima,-12.0756,-77.0433,142
+150114,La Molina,Lima,Lima,-12.0781,-76.9167,262
+150115,La Victoria,Lima,Lima,-12.065,-77.0308,142
+150116,Lince,Lima,Lima,-12.0844,-77.0303,150
+150117,Los Olivos,Lima,Lima,-11.9914,-77.0708,67
+150118,Lurigancho,Lima,Lima,-11.9358,-76.6972,879
+150119,Lurín,Lima,Lima,-12.2747,-76.8703,12
+150120,Magdalena del Mar,Lima,Lima,-12.0917,-77.0672,90
+150121,Pueblo Libre,Lima,Lima,-12.0781,-77.0625,114
+150122,Miraflores,Lima,Lima,-12.1217,-77.0292,125
+150123,Pachacámac,Lima,Lima,-12.1872,-76.8667,68
+150124,Pucusana,Lima,Lima,-12.4817,-76.7975,26
+150125,Puente Piedra,Lima,Lima,-11.8667,-77.0769,187
+150126,Punta Hermosa,Lima,Lima,-12.3336,-76.8242,52
+150127,Punta Negra,Lima,Lima,-12.3653,-76.7956,42
+150128,Rímac,Lima,Lima,-12.0422,-77.0269,153
+150129,San Bartolo,Lima,Lima,-12.3892,-76.7808,25
+150130,San Borja,Lima,Lima,-12.1072,-76.9989,170
+150131,San Isidro,Lima,Lima,-12.0978,-77.0272,195
+150132,San Juan de Lurigancho,Lima,Lima,-12.0297,-77.01,222
+150133,San Juan de Miraflores,Lima,Lima,-12.1636,-76.9636,133
+150134,San Luis,Lima,Lima,-12.0756,-76.9936,214
+150135,San Martin de Porres,Lima,Lima,-12.03,-77.0575,138
+150136,San Miguel,Lima,Lima,-12.0922,-77.0794,84
+150137,Santa Anita,Lima,Lima,-12.0439,-76.9714,285
+150138,Santa María del Mar,Lima,Lima,-12.4019,-76.7733,52
+150139,Santa Rosa,Lima,Lima,-11.7872,-77.1569,72
+150140,Santiago de Surco,Lima,Lima,-12.145,-77.005,107
+150141,Surquillo,Lima,Lima,-12.1186,-77.0217,125
+150142,Villa El Salvador,Lima,Lima,-12.2133,-76.9372,204
+150143,Villa María del Triunfo,Lima,Lima,-12.1625,-76.9436,210
+150201,Barranca,Barranca,Lima,-10.7533,-77.765,74
+150202,Paramonga,Barranca,Lima,-10.6747,-77.8181,37
+150203,Pativilca,Barranca,Lima,-10.6961,-77.7803,95
+150204,Supe,Barranca,Lima,-10.7961,-77.7161,69
+150205,Supe Puerto,Barranca,Lima,-10.8017,-77.7447,41
+150301,Cajatambo,Cajatambo,Lima,-10.4731,-76.9931,3396
+150302,Copa,Cajatambo,Lima,-10.3864,-77.0789,3433
+150303,Gorgor,Cajatambo,Lima,-10.6211,-77.0414,3049
+150304,Huancapón,Cajatambo,Lima,-10.5494,-77.1125,3187
+150305,Manas,Cajatambo,Lima,-10.5956,-77.1672,2457
+150401,Canta,Canta,Lima,-11.4672,-76.6244,2867
+150402,Arahuay,Canta,Lima,-11.6214,-76.6703,2533
+150403,Huamantanga,Canta,Lima,-11.4992,-76.7494,3414
+150404,Huaros,Canta,Lima,-11.4067,-76.5758,3614
+150405,Lachaqui,Canta,Lima,-11.5531,-76.6256,3686
+150406,San Buenaventura,Canta,Lima,-11.4892,-76.6622,2743
+150407,Santa Rosa de Quives,Canta,Lima,-11.6953,-76.8461,936
+150501,San Vicente de Cañete,Cañete,Lima,-13.0778,-76.3878,77
+150502,Asia,Cañete,Lima,-12.7792,-76.5567,69
+150503,Calango,Cañete,Lima,-12.5264,-76.5436,323
+150504,Cerro Azul,Cañete,Lima,-13.025,-76.4789,17
+150505,Chilca,Cañete,Lima,-12.5181,-76.7381,31
+150506,Coayllo,Cañete,Lima,-12.7272,-76.4603,285
+150507,Imperial,Cañete,Lima,-13.0606,-76.3528,112
+150508,Lunahuana,Cañete,Lima,-12.9706,-76.1511,498
+150509,Mala,Cañete,Lima,-12.6575,-76.6325,58
+150510,Nuevo Imperial,Cañete,Lima,-13.0756,-76.3167,169
+150511,Pacarán,Cañete,Lima,-12.8661,-76.0542,721
+150512,Quilmana,Cañete,Lima,-12.9494,-76.3828,185
+150513,San Antonio,Cañete,Lima,-12.6422,-76.6494,67
+150514,San Luis,Cañete,Lima,-13.0511,-76.4311,36
+150515,Santa Cruz de Flores,Cañete,Lima,-12.6197,-76.6397,111
+150516,Zúñiga,Cañete,Lima,-12.8603,-76.0225,827
+150601,Huaral,Huaral,Lima,-11.4953,-77.2069,195
+150602,Atavillos Alto,Huaral,Lima,-11.2342,-76.6558,3293
+150603,Atavillos Bajo,Huaral,Lima,-11.3519,-76.8256,1885
+150604,Aucallama,Huaral,Lima,-11.5594,-77.18,154
+150605,Chancay,Huaral,Lima,-11.5631,-77.2706,58
+150606,Ihuari,Huaral,Lima,-11.1886,-76.9519,2850
+150607,Lampián,Huaral,Lima,-11.2378,-76.8392,2467
+150608,Pacaraos,Huaral,Lima,-11.1861,-76.6478,3348
+150609,San Miguel de Acos,Huaral,Lima,-11.2739,-76.8219,1591
+150610,Santa Cruz de Andamarca,Huaral,Lima,-11.1947,-76.6344,3550
+150611,Sumbilca,Huaral,Lima,-11.4067,-76.8197,3396
+150612,Veintisiete de Noviembre,Huaral,Lima,-11.1922,-76.7797,2640
+150701,Matucana,Huarochiri,Lima,-11.845,-76.3861,2395
+150702,Antioquía,Huarochiri,Lima,-12.0808,-76.5108,1573
+150703,Callahuanca,Huarochiri,Lima,-11.8264,-76.6189,1807
+150704,Carampoma,Huarochiri,Lima,-11.6564,-76.5164,3459
+150705,Chicla,Huarochiri,Lima,-11.7064,-76.2681,3703
+150706,Cuenca,Huarochiri,Lima,-12.1322,-76.4353,2784
+150707,Huachupampa,Huarochiri,Lima,-11.7211,-76.5886,2938
+150708,Huanza,Huarochiri,Lima,-11.6561,-76.5036,3431
+150709,Huarochirí,Huarochiri,Lima,-12.1361,-76.2319,3170
+150710,Lahuaytambo,Huarochiri,Lima,-12.0964,-76.3889,3362
+150711,Langa,Huarochiri,Lima,-12.1256,-76.4211,2889
+150712,Laraos,Huarochiri,Lima,-11.6644,-76.5394,3683
+150713,Mariatana,Huarochiri,Lima,-12.2372,-76.3261,3561
+150714,Ricardo Palma,Huarochiri,Lima,-11.9236,-76.665,975
+150715,San Andrés de Tupicocha,Huarochiri,Lima,-12.0022,-76.4747,3321
+150716,San Antonio,Huarochiri,Lima,-11.7436,-76.65,3456
+150717,San Bartolomé,Huarochiri,Lima,-11.9119,-76.5292,1644
+150718,San Damián,Huarochiri,Lima,-12.0178,-76.3919,3252
+150719,San Juan de Iris,Huarochiri,Lima,-11.6831,-76.525,3436
+150720,San Juan de Tantaranche,Huarochiri,Lima,-12.1136,-76.1825,3436
+150721,San Lorenzo de Quinti,Huarochiri,Lima,-12.1453,-76.2125,2682
+150722,San Mateo,Huarochiri,Lima,-11.7592,-76.3006,3164
+150723,San Mateo de Otao,Huarochiri,Lima,-11.8703,-76.5439,2084
+150724,San Pedro de Casta,Huarochiri,Lima,-11.7589,-76.5964,3196
+150725,San Pedro de Huancayre,Huarochiri,Lima,-12.1314,-76.2156,3140
+150726,Sangallaya,Huarochiri,Lima,-12.1608,-76.2289,2779
+150727,Santa Cruz de Cocachacra,Huarochiri,Lima,-11.9117,-76.5394,1440
+150728,Santa Eulalia,Huarochiri,Lima,-11.9017,-76.6639,1048
+150729,Santiago de Anchucaya,Huarochiri,Lima,-12.0956,-76.2306,3400
+150730,Santiago de Tuna,Huarochiri,Lima,-11.9839,-76.5253,2913
+150731,Santo Domingo de Los Olleros,Huarochiri,Lima,-12.2189,-76.5142,2861
+150732,Surco,Huarochiri,Lima,-11.8825,-76.4361,2049
+150801,Huacho,Huaura,Lima,-11.1081,-77.6103,46
+150802,Ámbar,Huaura,Lima,-10.7561,-77.2719,2084
+150803,Caleta de Carquín,Huaura,Lima,-11.0917,-77.6283,28
+150804,Checras,Huaura,Lima,-10.9181,-76.8256,3305
+150805,Hualmay,Huaura,Lima,-11.0967,-77.6131,47
+150806,Huaura,Huaura,Lima,-11.0697,-77.5992,96
+150807,Leoncio Prado,Huaura,Lima,-11.0611,-76.9303,3299
+150808,Paccho,Huaura,Lima,-10.9575,-76.9333,3275
+150809,Santa Leonor,Huaura,Lima,-10.9486,-76.745,3583
+150810,Santa Maria,Huaura,Lima,-11.0967,-77.595,83
+150811,Sayán,Huaura,Lima,-11.1353,-77.1936,689
+150812,Vegueta,Huaura,Lima,-11.0233,-77.6439,40
+150901,Oyón,Oyon,Lima,-10.6681,-76.7733,3648
+150902,Andajes,Oyon,Lima,-10.7928,-76.9092,3505
+150903,Caujul,Oyon,Lima,-10.8058,-76.9792,3185
+150904,Cochamarca,Oyon,Lima,-10.8633,-77.1289,3492
+150905,Naván,Oyon,Lima,-10.8378,-77.0144,3131
+150906,Pachangara,Oyon,Lima,-10.8111,-76.875,2283
+151001,Yauyos,Yauyos,Lima,-12.4597,-75.9183,2895
+151002,Alis,Yauyos,Lima,-12.2811,-75.7864,3285
+151003,Ayauca,Yauyos,Lima,-12.5911,-76.0369,3151
+151004,Ayaviri,Yauyos,Lima,-12.3825,-76.1369,3263
+151005,Azángaro,Yauyos,Lima,-13.0,-75.8372,3435
+151006,Cacra,Yauyos,Lima,-12.8125,-75.7831,2788
+151007,Carania,Yauyos,Lima,-12.3456,-75.8694,3846
+151008,Catahuasi,Yauyos,Lima,-12.7994,-75.8914,1203
+151009,Chocos,Yauyos,Lima,-12.9144,-75.8628,2733
+151010,Cochas,Yauyos,Lima,-12.2942,-76.1575,2851
+151011,Colonia,Yauyos,Lima,-12.6339,-75.8903,3399
+151012,Hongos,Yauyos,Lima,-12.8108,-75.7653,3215
+151013,Huampara,Yauyos,Lima,-12.3603,-76.1672,2501
+151014,Huancaya,Yauyos,Lima,-12.2033,-75.7992,3591
+151015,Huangascar,Yauyos,Lima,-12.8994,-75.8319,2529
+151016,Huantan,Yauyos,Lima,-12.4564,-75.8117,3315
+151017,Huañec,Yauyos,Lima,-12.2939,-76.1386,3222
+151018,Laraos,Yauyos,Lima,-12.3467,-75.7858,3492
+151019,Lincha,Yauyos,Lima,-12.7997,-75.6667,3516
+151020,Madean,Yauyos,Lima,-12.9444,-75.7772,3292
+151021,Miraflores,Yauyos,Lima,-12.2744,-75.8503,3677
+151022,Omas,Yauyos,Lima,-12.5147,-76.2894,1572
+151023,Putinza,Yauyos,Lima,-12.6681,-75.9494,1985
+151024,Quinches,Yauyos,Lima,-12.3078,-76.1433,2981
+151025,Quinocay,Yauyos,Lima,-12.3622,-76.2264,2672
+151026,San Joaquín,Yauyos,Lima,-12.2839,-76.1469,2960
+151027,San Pedro de Pilas,Yauyos,Lima,-12.4544,-76.2269,2678
+151028,Tanta,Yauyos,Lima,-12.1222,-76.0133,4293
+151029,Tauripampa,Yauyos,Lima,-12.6172,-76.1619,3526
+151030,Tomás,Yauyos,Lima,-12.2378,-75.745,3580
+151031,Tupe,Yauyos,Lima,-12.7411,-75.8094,2841
+151032,Viñac,Yauyos,Lima,-12.9311,-75.78,3315
+151033,Vitis,Yauyos,Lima,-12.2239,-75.8081,3625
+160101,Iquitos,Maynas,Loreto,-3.7481,-73.2442,107
+160102,Alto Nanay,Maynas,Loreto,-3.8883,-73.6975,115
+160103,Fernando Lores,Maynas,Loreto,-4.0017,-73.1569,129
+160104,Indiana,Maynas,Loreto,-3.5003,-73.0411,98
+160105,Las Amazonas,Maynas,Loreto,-3.4231,-72.7644,100
+160106,Mazán,Maynas,Loreto,-3.4886,-73.0817,106
+160107,Napo,Maynas,Loreto,-2.4892,-73.6761,142
+160108,Punchana,Maynas,Loreto,-3.7286,-73.2419,124
+160110,Torres Causana,Maynas,Loreto,-0.9706,-75.1742,196
+160112,Belén,Maynas,Loreto,-3.7692,-73.26,116
+160113,San Juan Bautista,Maynas,Loreto,-3.7703,-73.2803,120
+160201,Yurimaguas,Alto Amazonas,Loreto,-5.8842,-76.1281,150
+160202,Balsapuerto,Alto Amazonas,Loreto,-5.8333,-76.5597,220
+160205,Jeberos,Alto Amazonas,Loreto,-5.2908,-76.2833,146
+160206,Lagunas,Alto Amazonas,Loreto,-5.2239,-75.675,119
+160210,Santa Cruz,Alto Amazonas,Loreto,-5.5133,-75.8589,131
+160211,Teniente Cesar Lopez Rojas,Alto Amazonas,Loreto,-6.0256,-75.8742,149
+160301,Nauta,Loreto,Loreto,-4.5014,-73.5694,127
+160302,Parinari,Loreto,Loreto,-4.6317,-74.4631,106
+160303,Tigre,Loreto,Loreto,-3.4897,-74.7817,131
+160304,Trompeteros,Loreto,Loreto,-3.805,-75.0606,131
+160305,Urarinas,Loreto,Loreto,-4.5875,-74.7672,100
+160401,Ramon Castilla,Mariscal Ramon Castilla,Loreto,-3.9061,-70.5169,86
+160402,Pebas,Mariscal Ramon Castilla,Loreto,-3.3203,-71.8619,117
+160403,Yavari,Mariscal Ramon Castilla,Loreto,-4.3536,-70.0417,75
+160404,San Pablo,Mariscal Ramon Castilla,Loreto,-4.0203,-71.1031,85
+160501,Requena,Requena,Loreto,-5.0639,-73.8567,116
+160502,Alto Tapiche,Requena,Loreto,-6.0256,-74.0942,123
+160503,Capelo,Requena,Loreto,-5.4053,-74.1578,112
+160504,Emilio San Martin,Requena,Loreto,-5.7936,-74.2839,108
+160505,Maquia,Requena,Loreto,-5.7497,-74.5378,108
+160506,Puinahua,Requena,Loreto,-5.2556,-74.3456,113
+160507,Saquena,Requena,Loreto,-4.725,-73.5331,106
+160508,Soplin,Requena,Loreto,-6.0078,-73.6925,118
+160509,Tapiche,Requena,Loreto,-5.6936,-74.1378,108
+160510,Jenaro Herrera,Requena,Loreto,-4.9036,-73.6706,116
+160511,Yaquerana,Requena,Loreto,-5.1489,-72.8753,90
+160601,Contamana,Ucayali,Loreto,-7.3506,-75.0097,138
+160602,Inahuaya,Ucayali,Loreto,-7.1169,-75.2625,140
+160603,Padre Marquez,Ucayali,Loreto,-7.9467,-74.8408,139
+160604,Pampa Hermosa,Ucayali,Loreto,-7.1964,-75.2944,111
+160605,Sarayacu,Ucayali,Loreto,-6.3931,-75.1169,122
+160606,Vargas Guerra,Ucayali,Loreto,-6.9111,-75.1589,129
+160701,Barranca,Datem del Marañon,Loreto,-4.8311,-76.555,134
+160702,Cahuapanas,Datem del Marañon,Loreto,-5.2492,-77.0414,162
+160703,Manseriche,Datem del Marañon,Loreto,-4.5636,-77.4172,155
+160704,Morona,Datem del Marañon,Loreto,-4.3264,-77.2161,144
+160705,Pastaza,Datem del Marañon,Loreto,-4.6511,-76.5875,137
+160706,Andoas,Datem del Marañon,Loreto,-3.4756,-76.4336,172
+160801,Putumayo,Putumayo,Loreto,-2.4469,-72.6681,131
+160802,Rosa Panduro,Putumayo,Loreto,-1.7886,-73.4131,132
+160803,Teniente Manuel Clavero,Putumayo,Loreto,-0.3733,-74.6758,185
+160804,Yaguas,Putumayo,Loreto,-2.4081,-71.1767,94
+170101,Tambopata,Tambopata,Madre de Dios,-12.5936,-69.1767,204
+170102,Inambari,Tambopata,Madre de Dios,-13.1014,-70.3717,351
+170103,Las Piedras,Tambopata,Madre de Dios,-12.2792,-69.1503,239
+170104,Laberinto,Tambopata,Madre de Dios,-12.7172,-69.5867,192
+170201,Manu,Manu,Madre de Dios,-12.8372,-71.3653,535
+170202,Fitzcarrald,Manu,Madre de Dios,-12.2653,-70.91,282
+170203,Madre de Dios,Manu,Madre de Dios,-12.6186,-70.3942,246
+170204,Huepetuhe,Manu,Madre de Dios,-12.9936,-70.5272,444
+170301,Iñapari,Tahuamanu,Madre de Dios,-10.945,-69.5767,238
+170302,Iberia,Tahuamanu,Madre de Dios,-11.4108,-69.4869,268
+170303,Tahuamanu,Tahuamanu,Madre de Dios,-11.4547,-69.3214,261
+180101,Moquegua,Mariscal Nieto,Moquegua,-17.1942,-70.9333,1428
+180102,Carumas,Mariscal Nieto,Moquegua,-16.8092,-70.6947,3054
+180103,Cuchumbaya,Mariscal Nieto,Moquegua,-16.7508,-70.6861,3156
+180104,Samegua,Mariscal Nieto,Moquegua,-17.1822,-70.9003,1615
+180105,San Cristobal,Mariscal Nieto,Moquegua,-16.7392,-70.6833,3472
+180106,Torata,Mariscal Nieto,Moquegua,-17.0767,-70.8442,2203
+180201,Omate,General Sanchez Cerro,Moquegua,-16.6736,-70.9706,2169
+180202,Chojata,General Sanchez Cerro,Moquegua,-16.3883,-70.7303,3634
+180203,Coalaque,General Sanchez Cerro,Moquegua,-16.6489,-71.0217,2300
+180204,Ichuña,General Sanchez Cerro,Moquegua,-16.1406,-70.5356,3794
+180205,La Capilla,General Sanchez Cerro,Moquegua,-16.7567,-71.1792,1817
+180206,Lloque,General Sanchez Cerro,Moquegua,-16.3239,-70.7386,3325
+180207,Matalaque,General Sanchez Cerro,Moquegua,-16.4811,-70.8267,2577
+180208,Puquina,General Sanchez Cerro,Moquegua,-16.6253,-71.1839,3092
+180209,Quinistaquillas,General Sanchez Cerro,Moquegua,-16.7489,-70.8803,1789
+180210,Ubinas,General Sanchez Cerro,Moquegua,-16.3867,-70.8556,3395
+180211,Yunga,General Sanchez Cerro,Moquegua,-16.195,-70.6778,3619
+180301,Ilo,Ilo,Moquegua,-17.625,-71.3433,33
+180302,El Algarrobal,Ilo,Moquegua,-17.6228,-71.2683,136
+180303,Pacocha,Ilo,Moquegua,-17.6108,-71.3403,77
+190101,Chaupimarca,Pasco,Pasco,-10.6825,-76.2569,4373
+190102,Huachón,Pasco,Pasco,-10.6364,-75.9511,3400
+190103,Huariaca,Pasco,Pasco,-10.4392,-76.1917,2986
+190104,Huayllay,Pasco,Pasco,-11.0019,-76.3647,4341
+190105,Ninacaca,Pasco,Pasco,-10.8556,-76.1131,4172
+190106,Pallanchacra,Pasco,Pasco,-10.4153,-76.2356,3126
+190107,Paucartambo,Pasco,Pasco,-10.7744,-75.8133,2954
+190108,San Francisco de Asis de Yarusyacan,Pasco,Pasco,-10.49,-76.1961,3785
+190109,Simon Bolivar,Pasco,Pasco,-10.6892,-76.3164,4234
+190110,Ticlacayán,Pasco,Pasco,-10.535,-76.1642,3543
+190111,Tinyahuarco,Pasco,Pasco,-10.7697,-76.2769,4281
+190112,Vicco,Pasco,Pasco,-10.8383,-76.2383,4128
+190113,Yanacancha,Pasco,Pasco,-10.6633,-76.2531,4394
+190201,Yanahuanca,Daniel Alcides Carrion,Pasco,-10.4914,-76.5164,3203
+190202,Chacayán,Daniel Alcides Carrion,Pasco,-10.4344,-76.4372,3385
+190203,Goyllarisquizga,Daniel Alcides Carrion,Pasco,-10.4731,-76.4083,4202
+190204,Paucar,Daniel Alcides Carrion,Pasco,-10.3711,-76.4433,3381
+190205,San Pedro de Pillao,Daniel Alcides Carrion,Pasco,-10.4389,-76.4953,3648
+190206,Santa Ana de Tusi,Daniel Alcides Carrion,Pasco,-10.4725,-76.3536,3786
+190207,Tapuc,Daniel Alcides Carrion,Pasco,-10.4547,-76.4625,3713
+190208,Vilcabamba,Daniel Alcides Carrion,Pasco,-10.4786,-76.4469,3459
+190301,Oxapampa,Oxapampa,Pasco,-10.575,-75.4047,1832
+190302,Chontabamba,Oxapampa,Pasco,-10.6022,-75.4389,1849
+190303,Huancabamba,Oxapampa,Pasco,-10.4261,-75.5239,1769
+190304,Palcazu,Oxapampa,Pasco,-10.1842,-75.1481,302
+190305,Pozuzo,Oxapampa,Pasco,-10.0711,-75.5503,750
+190306,Puerto Bermúdez,Oxapampa,Pasco,-10.2992,-74.9372,281
+190307,Villa Rica,Oxapampa,Pasco,-10.7392,-75.2758,1551
+190308,Constitución,Oxapampa,Pasco,-9.8564,-75.0169,247
+200101,Piura,Piura,Piura,-5.1525,-80.6578,57
+200104,Castilla,Piura,Piura,-5.2014,-80.6228,35
+200105,Catacaos,Piura,Piura,-5.2672,-80.6725,35
+200107,Cura Mori,Piura,Piura,-5.3236,-80.6656,35
+200108,El Tallan,Piura,Piura,-5.4092,-80.6811,21
+200109,La Arena,Piura,Piura,-5.3431,-80.7036,33
+200110,La Unión,Piura,Piura,-5.3883,-80.7372,27
+200111,Las Lomas,Piura,Piura,-4.65,-80.2392,257
+200114,Tambo Grande,Piura,Piura,-4.9281,-80.3372,76
+200115,Veintiseis de Octubre,Piura,Piura,-5.1792,-80.6781,53
+200201,Ayabaca,Ayabaca,Piura,-4.6406,-79.7153,2735
+200202,Frías,Ayabaca,Piura,-4.9317,-79.9475,1703
+200203,Jilili,Ayabaca,Piura,-4.5847,-79.7972,1311
+200204,Lagunas,Ayabaca,Piura,-4.7892,-79.845,2219
+200205,Montero,Ayabaca,Piura,-4.6322,-79.8289,1058
+200206,Pacaipampa,Ayabaca,Piura,-4.9956,-79.6678,1980
+200207,Paimas,Ayabaca,Piura,-4.6275,-79.9456,598
+200208,Sapillica,Ayabaca,Piura,-4.7792,-79.9822,1464
+200209,Sicchez,Ayabaca,Piura,-4.57,-79.7639,1452
+200210,Suyo,Ayabaca,Piura,-4.5128,-80.0025,417
+200301,Huancabamba,Huancabamba,Piura,-5.2386,-79.4503,1955
+200302,Canchaque,Huancabamba,Piura,-5.3758,-79.6056,1152
+200303,El Carmen de la Frontera,Huancabamba,Piura,-5.1483,-79.4283,2472
+200304,Huarmaca,Huancabamba,Piura,-5.5681,-79.5244,2188
+200305,Lalaquiz,Huancabamba,Piura,-5.2158,-79.68,972
+200306,San Miguel De El Faique,Huancabamba,Piura,-5.4019,-79.6061,1259
+200307,Sondor,Huancabamba,Piura,-5.3156,-79.4097,2003
+200308,Sondorillo,Huancabamba,Piura,-5.3394,-79.4286,1886
+200401,Chulucanas,Morropon,Piura,-5.0972,-80.1603,135
+200402,Buenos Aires,Morropon,Piura,-5.2669,-79.9669,154
+200403,Chalaco,Morropon,Piura,-5.0411,-79.7956,2261
+200404,La Matanza,Morropon,Piura,-5.2136,-80.0906,126
+200405,Morropón,Morropon,Piura,-5.1861,-79.9692,151
+200406,Salitral,Morropon,Piura,-5.3419,-79.8336,175
+200407,San Juan de Bigote,Morropon,Piura,-5.3194,-79.7861,201
+200408,Santa Catalina de Mossa,Morropon,Piura,-5.1028,-79.885,881
+200409,Santo Domingo,Morropon,Piura,-5.0294,-79.8758,1490
+200410,Yamango,Morropon,Piura,-5.1808,-79.7511,1192
+200501,Paita,Paita,Piura,-5.0931,-81.0994,71
+200502,Amotape,Paita,Piura,-4.8819,-81.0153,23
+200503,Arenal,Paita,Piura,-4.8836,-81.0264,37
+200504,Colan,Paita,Piura,-4.9006,-81.0564,25
+200505,La Huaca,Paita,Piura,-4.9103,-80.9614,33
+200506,Tamarindo,Paita,Piura,-4.8783,-80.9758,33
+200507,Vichayal,Paita,Piura,-4.8642,-81.0731,27
+200601,Sullana,Sullana,Piura,-4.8906,-80.6878,76
+200602,Bellavista,Sullana,Piura,-4.89,-80.6803,77
+200603,Ignacio Escudero,Sullana,Piura,-4.8461,-80.8731,39
+200604,Lancones,Sullana,Piura,-4.6328,-80.5456,156
+200605,Marcavelica,Sullana,Piura,-4.8817,-80.7036,53
+200606,Miguel Checa,Sullana,Piura,-4.9003,-80.8147,62
+200607,Querecotillo,Sullana,Piura,-4.8392,-80.6483,66
+200608,Salitral,Sullana,Piura,-4.8569,-80.6808,65
+200701,Pariñas,Talara,Piura,-4.5794,-81.2694,23
+200702,El Alto,Talara,Piura,-4.2686,-81.2214,276
+200703,La Brea,Talara,Piura,-4.6547,-81.3058,8
+200704,Lobitos,Talara,Piura,-4.4569,-81.285,31
+200705,Los Órganos,Talara,Piura,-4.1792,-81.1294,7
+200706,Máncora,Talara,Piura,-4.1069,-81.0539,8
+200801,Sechura,Sechura,Piura,-5.5572,-80.8222,12
+200802,Bellavista de la Union,Sechura,Piura,-5.4403,-80.755,23
+200803,Bernal,Sechura,Piura,-5.4589,-80.7419,22
+200804,Cristo Nos Valga,Sechura,Piura,-5.4931,-80.7411,25
+200805,Vice,Sechura,Piura,-5.4222,-80.7764,23
+200806,Rinconada Llicuar,Sechura,Piura,-5.4636,-80.7653,26
+210101,Puno,Puno,Puno,-15.8403,-70.0281,3848
+210102,Acora,Puno,Puno,-15.9736,-69.7978,3848
+210103,Amantani,Puno,Puno,-15.6572,-69.7183,3871
+210104,Atuncolla,Puno,Puno,-15.6883,-70.1439,3844
+210105,Capachica,Puno,Puno,-15.6417,-69.8308,3872
+210106,Chucuito,Puno,Puno,-15.8947,-69.8894,3893
+210107,Coata,Puno,Puno,-15.5714,-69.9506,3839
+210108,Huata,Puno,Puno,-15.615,-69.9714,3863
+210109,Mañazo,Puno,Puno,-15.8011,-70.3433,3949
+210110,Paucarcolla,Puno,Puno,-15.7456,-70.0561,3864
+210111,Pichacani,Puno,Puno,-16.15,-70.0633,3962
+210112,Platería,Puno,Puno,-15.9483,-69.8333,3835
+210113,San Antonio,Puno,Puno,-16.1406,-70.3439,4330
+210114,Tiquillaca,Puno,Puno,-15.7969,-70.1867,3912
+210115,Vilque,Puno,Puno,-15.7667,-70.2589,3878
+210201,Azángaro,Azangaro,Puno,-14.9081,-70.1956,3878
+210202,Achaya,Azangaro,Puno,-15.2847,-70.1611,3868
+210203,Arapa,Azangaro,Puno,-15.1389,-70.11,3846
+210204,Asillo,Azangaro,Puno,-14.7864,-70.3536,3927
+210205,Caminaca,Azangaro,Puno,-15.3247,-70.0728,3857
+210206,Chupa,Azangaro,Puno,-15.1058,-69.9872,3847
+210207,Jose Domingo Choquehuanca,Azangaro,Puno,-15.0339,-70.3381,3887
+210208,Muñani,Azangaro,Puno,-14.7708,-69.9556,3925
+210209,Potoni,Azangaro,Puno,-14.39,-70.105,4133
+210210,Samán,Azangaro,Puno,-15.2919,-70.0172,3836
+210211,San Antón,Azangaro,Puno,-14.5839,-70.3172,3971
+210212,San José,Azangaro,Puno,-14.6803,-70.16,4094
+210213,San Juan de Salinas,Azangaro,Puno,-14.9914,-70.1061,3841
+210214,Santiago de Pupuja,Azangaro,Puno,-15.0528,-70.2781,3933
+210215,Tirapata,Azangaro,Puno,-14.955,-70.4028,3903
+210301,Macusani,Carabaya,Puno,-14.0686,-70.4311,4311
+210302,Ajoyani,Carabaya,Puno,-14.2294,-70.2236,4272
+210303,Ayapata,Carabaya,Puno,-13.7767,-70.3228,3481
+210304,Coasa,Carabaya,Puno,-13.9892,-70.0158,3768
+210305,Corani,Carabaya,Puno,-13.8686,-70.6044,4039
+210306,Crucero,Carabaya,Puno,-14.3617,-70.0236,4146
+210307,Ituata,Carabaya,Puno,-13.8764,-70.2139,3787
+210308,Ollachea,Carabaya,Puno,-13.7939,-70.4725,2746
+210309,San Gaban,Carabaya,Puno,-13.4383,-70.4028,641
+210310,Usicayos,Carabaya,Puno,-14.1253,-69.9675,3781
+210401,Juli,Chucuito,Puno,-16.2128,-69.4594,3878
+210402,Desaguadero,Chucuito,Puno,-16.5644,-69.0394,3849
+210403,Huacullani,Chucuito,Puno,-16.6306,-69.3219,3945
+210404,Kelluyo,Chucuito,Puno,-16.7269,-69.2503,3858
+210405,Pisacoma,Chucuito,Puno,-16.9086,-69.3714,3932
+210406,Pomata,Chucuito,Puno,-16.2736,-69.2928,3878
+210407,Zepita,Chucuito,Puno,-16.4969,-69.1033,3836
+210501,Ilave,El Collao,Puno,-16.0869,-69.6381,3907
+210502,Capazo,El Collao,Puno,-17.1839,-69.7444,4402
+210503,Pilcuyo,El Collao,Puno,-16.1108,-69.5542,3841
+210504,Santa Rosa,El Collao,Puno,-16.7422,-69.7167,3981
+210505,Conduriri,El Collao,Puno,-16.6219,-69.7086,3969
+210601,Huancané,Huancane,Puno,-15.2008,-69.7678,3866
+210602,Cojata,Huancane,Puno,-15.0153,-69.3656,4354
+210603,Huatasani,Huancane,Puno,-15.0594,-69.8019,3849
+210604,Inchupalla,Huancane,Puno,-15.0097,-69.6828,3930
+210605,Pusi,Huancane,Puno,-15.4419,-69.9297,3851
+210606,Rosaspata,Huancane,Puno,-15.2347,-69.5275,3891
+210607,Taraco,Huancane,Puno,-15.2972,-69.9783,3848
+210608,Vilque Chico,Huancane,Puno,-15.2139,-69.6892,3851
+210701,Lampa,Lampa,Puno,-15.3647,-70.3678,3881
+210702,Cabanilla,Lampa,Puno,-15.6203,-70.3456,3890
+210703,Calapuja,Lampa,Puno,-15.3106,-70.2217,3851
+210704,Nicasio,Lampa,Puno,-15.2356,-70.2611,3868
+210705,Ocuviri,Lampa,Puno,-15.1139,-70.9092,4227
+210706,Palca,Lampa,Puno,-15.2369,-70.5981,4082
+210707,Paratia,Lampa,Puno,-15.4542,-70.5997,4352
+210708,Pucará,Lampa,Puno,-15.0417,-70.3678,3894
+210709,Santa Lucía,Lampa,Puno,-15.6994,-70.6064,4053
+210710,Vilavila,Lampa,Puno,-15.1883,-70.66,4316
+210801,Ayaviri,Melgar,Puno,-14.8817,-70.5894,3937
+210802,Antauta,Melgar,Puno,-14.2997,-70.2922,4152
+210803,Cupi,Melgar,Puno,-14.905,-70.8667,3984
+210804,Llalli,Melgar,Puno,-14.9481,-70.8806,3998
+210805,Macari,Melgar,Puno,-14.7717,-70.9033,3979
+210806,Nuñoa,Melgar,Puno,-14.4761,-70.6364,4038
+210807,Orurillo,Melgar,Puno,-14.7278,-70.5122,3915
+210808,Santa Rosa,Melgar,Puno,-14.6075,-70.7878,4010
+210809,Umachiri,Melgar,Puno,-14.8539,-70.7539,3943
+210901,Moho,Moho,Puno,-15.3603,-69.4997,3902
+210902,Conima,Moho,Puno,-15.4578,-69.4378,3862
+210903,Huayrapata,Moho,Puno,-15.3214,-69.3411,3912
+210904,Tilali,Moho,Puno,-15.515,-69.3481,3843
+211001,Putina,San Antonio de Putina,Puno,-14.9142,-69.8689,3878
+211002,Ananea,San Antonio de Putina,Puno,-14.6786,-69.535,4705
+211003,Pedro Vilca Apaza,San Antonio de Putina,Puno,-15.0636,-69.8817,3873
+211004,Quilcapuncu,San Antonio de Putina,Puno,-14.8936,-69.7303,3928
+211005,Sina,San Antonio de Putina,Puno,-14.4967,-69.2803,3181
+211101,Juliaca,San Roman,Puno,-15.4839,-70.1333,3877
+211102,Cabana,San Roman,Puno,-15.6492,-70.3219,3912
+211103,Cabanillas,San Roman,Puno,-15.6444,-70.3539,3894
+211104,Caracoto,San Roman,Puno,-15.5675,-70.1025,3844
+211105,San Miguel,San Roman,Puno,-15.4603,-70.1269,3875
+211201,Sandia,Sandia,Puno,-14.3222,-69.4664,2206
+211202,Cuyocuyo,Sandia,Puno,-14.4703,-69.5372,3425
+211203,Limbani,Sandia,Puno,-14.1497,-69.6906,3333
+211204,Patambuco,Sandia,Puno,-14.3617,-69.6194,3650
+211205,Phara,Sandia,Puno,-14.1519,-69.6653,3485
+211206,Quiaca,Sandia,Puno,-14.4222,-69.345,2970
+211207,San Juan del Oro,Sandia,Puno,-14.2208,-69.1536,1308
+211208,Yanahuaya,Sandia,Puno,-14.2586,-69.1694,1419
+211209,Alto Inambari,Sandia,Puno,-14.09,-69.2433,1352
+211210,San Pedro de Putina Punco,Sandia,Puno,-14.1125,-69.0478,948
+211301,Yunguyo,Yunguyo,Puno,-16.2267,-69.0956,3850
+211302,Anapia,Yunguyo,Puno,-16.3139,-68.8528,3864
+211303,Copani,Yunguyo,Puno,-16.4,-69.0403,3864
+211304,Cuturapi,Yunguyo,Puno,-16.2706,-69.1769,3861
+211305,Ollaraya,Yunguyo,Puno,-16.2197,-68.9911,3852
+211306,Tinicachi,Yunguyo,Puno,-16.1986,-68.9617,3853
+211307,Unicachi,Yunguyo,Puno,-16.2236,-68.9811,3827
+220101,Moyobamba,Moyobamba,San Martín,-6.0347,-76.9742,895
+220102,Calzada,Moyobamba,San Martín,-6.0303,-77.0667,856
+220103,Habana,Moyobamba,San Martín,-6.0797,-77.0914,850
+220104,Jepelacio,Moyobamba,San Martín,-6.1081,-76.9153,1067
+220105,Soritor,Moyobamba,San Martín,-6.1394,-77.1025,904
+220106,Yantalo,Moyobamba,San Martín,-5.9744,-77.0208,862
+220201,Bellavista,Bellavista,San Martín,-7.0522,-76.5897,330
+220202,Alto Biavo,Bellavista,San Martín,-7.2558,-76.4767,253
+220203,Bajo Biavo,Bellavista,San Martín,-7.1017,-76.4719,256
+220204,Huallaga,Bellavista,San Martín,-7.1311,-76.6486,267
+220205,San Pablo,Bellavista,San Martín,-6.8097,-76.5747,278
+220206,San Rafael,Bellavista,San Martín,-7.0231,-76.4658,242
+220301,San José de Sisa,El Dorado,San Martín,-6.6139,-76.6953,342
+220302,Agua Blanca,El Dorado,San Martín,-6.7253,-76.6953,318
+220303,San Martín,El Dorado,San Martín,-6.5144,-76.7406,437
+220304,Santa Rosa,El Dorado,San Martín,-6.7464,-76.6236,288
+220305,Shatoja,El Dorado,San Martín,-6.5283,-76.72,413
+220401,Saposoa,Huallaga,San Martín,-6.9367,-76.7722,317
+220402,Alto Saposoa,Huallaga,San Martín,-6.7647,-76.8136,408
+220403,El Eslabón,Huallaga,San Martín,-7.0217,-76.7233,293
+220404,Piscoyacu,Huallaga,San Martín,-6.9811,-76.7694,310
+220405,Sacanche,Huallaga,San Martín,-7.07,-76.7136,269
+220406,Tingo de Saposoa,Huallaga,San Martín,-7.0919,-76.6414,259
+220501,Lamas,Lamas,San Martín,-6.4239,-76.5233,764
+220502,Alonso de Alvarado,Lamas,San Martín,-6.3558,-76.7753,1090
+220503,Barranquita,Lamas,San Martín,-6.2522,-76.0333,173
+220504,Caynarachi,Lamas,San Martín,-6.3308,-76.2842,193
+220505,Cuñumbuqui,Lamas,San Martín,-6.5106,-76.4817,248
+220506,Pinto Recodo,Lamas,San Martín,-6.3792,-76.6044,276
+220507,Rumisapa,Lamas,San Martín,-6.4489,-76.4717,328
+220508,San Roque de Cumbaza,Lamas,San Martín,-6.3856,-76.4386,611
+220509,Shanao,Lamas,San Martín,-6.4117,-76.5942,260
+220510,Tabalosos,Lamas,San Martín,-6.3894,-76.6342,597
+220511,Zapatero,Lamas,San Martín,-6.5297,-76.4942,299
+220601,Juanjuí,Mariscal Caceres,San Martín,-7.1767,-76.7239,299
+220602,Campanilla,Mariscal Caceres,San Martín,-7.4831,-76.6497,318
+220603,Huicungo,Mariscal Caceres,San Martín,-7.3169,-76.7772,308
+220604,Pachiza,Mariscal Caceres,San Martín,-7.2981,-76.7733,295
+220605,Pajarillo,Mariscal Caceres,San Martín,-7.1767,-76.6886,286
+220701,Picota,Picota,San Martín,-6.92,-76.3303,228
+220702,Buenos Aires,Picota,San Martín,-6.7917,-76.3278,209
+220703,Caspisapa,Picota,San Martín,-6.9564,-76.4186,238
+220704,Pilluana,Picota,San Martín,-6.7767,-76.2917,218
+220705,Pucacaca,Picota,San Martín,-6.8489,-76.3411,228
+220706,San Cristobal,Picota,San Martín,-6.9919,-76.4178,238
+220707,San Hilarion,Picota,San Martín,-7.0039,-76.4394,230
+220708,Shamboyacu,Picota,San Martín,-7.0242,-76.1328,289
+220709,Tingo de Ponasa,Picota,San Martín,-6.9361,-76.2539,244
+220710,Tres Unidos,Picota,San Martín,-6.8058,-76.2322,237
+220801,Rioja,Rioja,San Martín,-6.0625,-77.1683,850
+220802,Awajun,Rioja,San Martín,-5.8161,-77.3828,888
+220803,Elias Soplin Vargas,Rioja,San Martín,-5.9872,-77.2781,853
+220804,Nueva Cajamarca,Rioja,San Martín,-5.9361,-77.3069,869
+220805,Pardo Miguel,Rioja,San Martín,-5.7394,-77.5044,963
+220806,Posic,Rioja,San Martín,-6.0133,-77.1619,838
+220807,San Fernando,Rioja,San Martín,-5.9019,-77.2694,828
+220808,Yorongos,Rioja,San Martín,-6.1386,-77.1442,883
+220809,Yuracyacu,Rioja,San Martín,-5.9311,-77.2264,812
+220901,Tarapoto,San Martin,San Martín,-6.4894,-76.3603,342
+220902,Alberto Leveau,San Martin,San Martín,-6.6631,-76.2867,215
+220903,Cacatachi,San Martin,San Martín,-6.4619,-76.4514,309
+220904,Chazuta,San Martin,San Martín,-6.5736,-76.1378,189
+220905,Chipurana,San Martin,San Martín,-6.3542,-75.7414,152
+220906,El Porvenir,San Martin,San Martín,-6.2117,-75.8008,152
+220907,Huimbayoc,San Martin,San Martín,-6.4178,-75.7681,181
+220908,Juan Guerra,San Martin,San Martín,-6.5842,-76.3308,207
+220909,La Banda de Shilcayo,San Martin,San Martín,-6.49,-76.3406,418
+220910,Morales,San Martin,San Martín,-6.4792,-76.3831,290
+220911,Papaplaya,San Martin,San Martín,-6.2453,-75.7906,149
+220912,San Antonio,San Martin,San Martín,-6.4094,-76.4067,499
+220913,Sauce,San Martin,San Martín,-6.6906,-76.2167,622
+220914,Shapaja,San Martin,San Martín,-6.5797,-76.2619,214
+221001,Tocache,Tocache,San Martín,-8.1883,-76.5094,519
+221002,Nuevo Progreso,Tocache,San Martín,-8.4506,-76.3264,512
+221003,Pólvora,Tocache,San Martín,-7.9078,-76.6678,543
+221004,Shunte,Tocache,San Martín,-8.3517,-76.7297,1015
+221005,Uchiza,Tocache,San Martín,-8.4583,-76.4617,566
+230101,Tacna,Tacna,Tacna,-18.0019,-70.2519,583
+230102,Alto de la Alianza,Tacna,Tacna,-17.9931,-70.2478,603
+230103,Calana,Tacna,Tacna,-17.9433,-70.1883,881
+230104,Ciudad Nueva,Tacna,Tacna,-17.9819,-70.2381,695
+230105,Inclan,Tacna,Tacna,-17.7939,-70.4947,519
+230106,Pachia,Tacna,Tacna,-17.8964,-70.1539,1087
+230107,Palca,Tacna,Tacna,-17.7783,-69.9597,2939
+230108,Pocollay,Tacna,Tacna,-17.9967,-70.2258,690
+230109,Sama,Tacna,Tacna,-17.8625,-70.56,397
+230110,Coronel Gregorio Albarracin Lanchipa,Tacna,Tacna,-18.0431,-70.2517,562
+230111,La Yarada los Palos,Tacna,Tacna,-18.2861,-70.4392,42
+230201,Candarave,Candarave,Tacna,-17.2681,-70.2503,3427
+230202,Cairani,Candarave,Tacna,-17.2853,-70.3636,3389
+230203,Camilaca,Candarave,Tacna,-17.2425,-70.3881,3853
+230204,Curibaya,Candarave,Tacna,-17.3814,-70.3347,2412
+230205,Huanuara,Candarave,Tacna,-17.3136,-70.3225,3226
+230206,Quilahuani,Candarave,Tacna,-17.3183,-70.2586,3205
+230301,Locumba,Jorge Basadre,Tacna,-17.6139,-70.7628,589
+230302,Ilabaya,Jorge Basadre,Tacna,-17.4181,-70.5131,1387
+230303,Ite,Jorge Basadre,Tacna,-17.8617,-70.9658,160
+230401,Tarata,Tarata,Tacna,-17.475,-70.0319,3077
+230402,Heroes Albarracin Chucatamani,Tarata,Tacna,-17.4806,-70.1231,2352
+230403,Estique,Tarata,Tacna,-17.5419,-70.0183,3149
+230404,Estique-Pampa,Tarata,Tacna,-17.5386,-70.0314,3064
+230405,Sitajara,Tarata,Tacna,-17.3753,-70.1339,3163
+230406,Susapaya,Tarata,Tacna,-17.3481,-70.1336,3462
+230407,Tarucachi,Tarata,Tacna,-17.5258,-70.0317,3054
+230408,Ticaco,Tarata,Tacna,-17.4472,-70.0467,3272
+240101,Tumbes,Tumbes,Tumbes,-3.5711,-80.4592,9
+240102,Corrales,Tumbes,Tumbes,-3.6014,-80.4806,27
+240103,La Cruz,Tumbes,Tumbes,-3.6372,-80.59,10
+240104,Pampas de Hospital,Tumbes,Tumbes,-3.6933,-80.4392,28
+240105,San Jacinto,Tumbes,Tumbes,-3.6408,-80.4453,23
+240106,San Juan de La Virgen,Tumbes,Tumbes,-3.6278,-80.4336,26
+240201,Zorritos,Contralmirante Villar,Tumbes,-3.6775,-80.6681,11
+240202,Casitas,Contralmirante Villar,Tumbes,-3.9422,-80.6511,137
+240203,Canoas de Punta Sal,Contralmirante Villar,Tumbes,-3.9506,-80.94,66
+240301,Zarumilla,Zarumilla,Tumbes,-3.5011,-80.2756,15
+240302,Aguas Verdes,Zarumilla,Tumbes,-3.4817,-80.245,13
+240303,Matapalo,Zarumilla,Tumbes,-3.6822,-80.1997,69
+240304,Papayal,Zarumilla,Tumbes,-3.5714,-80.235,36
+250101,Calleria,Coronel Portillo,Ucayali,-8.3681,-74.5433,162
+250102,Campoverde,Coronel Portillo,Ucayali,-8.4719,-74.8053,203
+250103,Iparia,Coronel Portillo,Ucayali,-9.3061,-74.4356,170
+250104,Masisea,Coronel Portillo,Ucayali,-8.6047,-74.3061,150
+250105,Yarinacocha,Coronel Portillo,Ucayali,-8.3556,-74.5758,131
+250106,Nueva Requena,Coronel Portillo,Ucayali,-8.3206,-74.8514,183
+250107,Manantay,Coronel Portillo,Ucayali,-8.4003,-74.5414,165
+250201,Raymondi,Atalaya,Ucayali,-10.7297,-73.7553,256
+250202,Sepahua,Atalaya,Ucayali,-11.1372,-73.0456,277
+250203,Tahuania,Atalaya,Ucayali,-10.0306,-73.9564,197
+250204,Yurua,Atalaya,Ucayali,-9.5314,-72.76,240
+250301,Padre Abad,Padre Abad,Ucayali,-9.0336,-75.5075,275
+250302,Irazola,Padre Abad,Ucayali,-8.8286,-75.2133,228
+250303,Curimaná,Padre Abad,Ucayali,-8.4333,-75.1478,181
+250304,Neshuya,Padre Abad,Ucayali,-8.64,-74.9644,193
+250305,Alexander von Humboldt,Padre Abad,Ucayali,-8.8275,-75.0508,237
+250401,Purus,Purus,Ucayali,-9.7722,-70.7097,228

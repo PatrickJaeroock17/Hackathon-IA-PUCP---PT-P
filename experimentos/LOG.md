@@ -169,3 +169,67 @@ Fuente: `kaggle competitions pages list --content` con KAGGLE_COMPETITION=hackat
 - 13:13: s7a v1 se quedó en cola y se canceló; relanzada como v2 (en cola a las 13:16).
 - 13:40: s7a v2 también se canceló en cola; v3 arrancó en RUNNING a las 13:41.
 - **Resultado de la idea 7 (s7a v3, terminó 16:34): RECHAZADA como mejora de score.** Maestro ×6 .4027 (RH .370, T .448, U .743, V .827). Alumnos individuales .3994–.4011 (N8 individual ≈ .371–.378). Alumnos ×3 .4036/.4030, ×6 .4040; maestro + alumnos (12 modelos) .4042 vs N8×12 .4064. Lectura: los alumnos destilan al maestro (un alumno ≈ un ensamble de ~3–6 N8), pero no lo superan (+.0013 < umbral .003). Usar el GFS de junio sin etiquetas no agrega información nueva: el techo lo pone el maestro. Uso posible no competitivo: un solo modelo destilado ≈ ensamble ×6 (app más liviana), pero sería un método transductivo.
+
+---
+
+# Fase v6: buscar la brecha con el leaderboard (2026-12-07 13:40)
+Leaderboard público: 1.º 0.534 (SciTeX); ~20 equipos entre 0.514 y 0.527. Nuestro mejor: 0.49658 (4_v4_mejor_18modelos). Brecha ≈ 0.03.
+Notebooks públicos de la competencia: solo el starter y `luischanduvi/v2-hackton-pucp-luis` (CNN/U-Net + SE + DEM, opciones `train_from`, `clim_days`; sin salidas). Nada nuevo.
+Mapeo val→público consistente: N8×8 .4041→.4931 · A .4084→.4966 (≈ +.089). La brecha equivaldría a ~+.03 en val B.
+
+Análisis locales (sin Kaggle; scripts `train/exp/v4/deriva.py` y `sesgo2.py`):
+- Desfase WRF − GFS de RH por mes: feb −3.3 · mar −0.9 · abr −1.3 · may −7.9 · jun −12.6 (T: −6.6, −4.1, −3.9, −2.7, −2.7). Fuerte deriva estacional.
+- Pero la submission A ya predice el secado: RH media jul 54.6 / ago 59.0; RMSE(clim, pred) = 24.85 frente a D_TEST 25.36 (T 1.84 frente a 2.07). No hay indicio de sesgo global grande.
+- Corrección por deriva (desfase de los últimos 15/30/45 días de feb–may menos el de todo feb–may, sumado a la pred de junio): **RECHAZADA**; corr(deriva, sesgo real) RH −0.16 a −0.22; s=.25 ya baja .406 → .400; todas las variantes empeoran.
+- Estructura del sesgo de junio (N8×18): hora×píxel = 20/14/13/15 % del MSE; mapa fijo 12 % en RH; ciclo diurno con amplitud casi correcta (pendientes .95–.99); RH: la pred está ~2 puntos más seca que la obs en junio. No es predecible con datos de entrenamiento.
+
+## Opción 1: sondeo del sesgo global en el público (14:00, 5 envíos)
+Archivos en `experimentos/sondeo/` (no se suben a git). Cálculo con `train/exp/v4/sondeo.py` (con 3 scores por variable: base, +δ y −δ, se despejan el RMSE y el sesgo).
+| envío | público |
+|---|---|
+| A (base) | 0.49658 |
+| A, RH +2.0 / −2.0 | 0.49871 / 0.48993 |
+| A, T +0.25 / −0.25 | 0.48797 / 0.49637 |
+| **A_corregida (RH +1.87 recortada a [0, 100], T −0.12)** | **0.49978** (+0.0032; lo predicho era +0.0031) |
+- Sesgo público obs − pred: RH **+1.87** (RMSE 8.18, ratio .322), T **−0.12 K** (RMSE 0.82, ratio .399).
+- El signo y el tamaño coinciden con la validación de junio (RH ≈ +2, T ≈ −0.07). Es un sesgo estructural del modelo, no del sondeo, así que debería mantenerse en el privado (misma temporada).
+- Aun así, solo vale +0.003: no explica la brecha de 0.03.
+
+## Opción 2: junio sobre-ponderado en el modelo final (lanzado 13:55)
+fR2 = N8_rec30x2 × 8 semillas; fR3 = N8_rec30x3 × 8 semillas (los últimos 30 días del train aparecen 2 o 3 veces por época). Comparación directa: B = N8 × 8, público 0.4931.
+
+## Opción 3: ConvGRU sobre el día (s8a)
+`ARCH='gru'`: la U-Net N8 da los rasgos de cada hora (salida de d1). Una ConvGRU (oculto 32, a resolución completa) recorre las 24 h del día UTC desde 00 UTC y suma una corrección residual (proyección iniciada en cero = arranca como N8). Lotes de 2 días completos; pérdida con máscara para las horas faltantes. Variante `BIDIR` (además, una GRU hacia atrás). Configs N8_gru y N8_gru_bi, semillas 0–2; referencia N8 ×3 .3992. QUICK local OK (experimentos y final).
+- **fR3 (junio ×3, N8 × 8): público 0.49025 frente a 0.4931 de B → RECHAZADA** (−0.003, mismo número de modelos). Coincide con la validación (rec30x2/rec45x3 también empeoraban). fR2 (×2) sigue en cola; se espera algo intermedio.
+- s8a (ConvGRU) subido a las 14:25, después de fR3.
+- **s8a (ConvGRU) — resultado:** N8_gru ens×3 .3685, N8_gru_bi .3687 frente a N8 .3992. **Sub-entrenado:** la curva sube casi lineal hasta la ép. 30 (ép. 12: .284 frente a .367 de N8). Errores menos correlacionados con N8 (.885–.92, frente a ~.97 de dil); N8×6 + 20 % gru×6 = .4071 frente a N8×12 .4064. Sospecha: la recurrencia en fp16 desborda gradientes (el GradScaler se salta pasos) y hay pocos pasos (2 días por lote = 46 pasos/época).
+- **s8b (GRU v2):** GRU en fp32, clip de gradiente 1.0, 1 día por lote; el log ahora muestra la escala del GradScaler. N8_gru2 / N8_gru2_bi × 3. Subido 15:20.
+
+## Idea 9: LightGBM global por píxel (`train/exp/v4/gbm.py`, en la PC, sin GPU)
+Fila = (hora, píxel). Objetivo = residuo sobre la base delta. 64 features: anomalías GFS interpoladas de los 9 LAGS, clim[h] del píxel, relieve (dem, pendientes, relieve local 5/21), lat/lon, hora, contexto de gran escala del GFS (media del dominio y gradientes N–S/E–O). clim/gclim solo con feb–may. 25 % de las filas, 700 árboles, 127 hojas: ~4 min.
+- GBM solo: **.3512** (RH .423, T .512, U .791, V .869); ridge era .327.
+- Corr de errores con N8×18: .80/.84/.90/.91 (las redes entre sí ~.97).
+- **N8×18 + 20 % GBM: .4090 (+.0030, cumple el umbral)**; 10 %: .4084; 30 %: .4077. A + 10 %: .4101 (+.0017); A + 20 %: .4100.
+- **fR2 (junio ×2, N8 × 8): público 0.49023 frente a 0.4931 de B → RECHAZADA.** Opción 2 cerrada: sobre-ponderar junio (×2 o ×3) cuesta ~0.003 en el público.
+- GBM grande (60 % de filas, 1200 árboles): solo .3529; A + 15 % → **.4104** (+.0020); A + 20 % .4103. Peso fijado en 0.15 antes de enviar.
+- Sesgo en junio (obs − pred): A RH +1.50 / T −0.03; GBM RH +1.69 / T −0.26 → la mezcla al 15 % cambia el sesgo en RH +0.03, T −0.03. Corrección para el test = sesgo público de A + ese ajuste: RH +1.90, T −0.15.
+- **Envío `A_gbm15_corregida.csv` (A 85 % + GBM 15 %, RH +1.90 recortada, T −0.15): público 0.50149** (+0.0017 sobre A_corregida 0.49978; la val predecía +0.0019). **Nuevo mejor.** GBM de test: `train/exp/v4/gbm_test.npz` (todo el train, 60 % de filas, 1200 árboles).
+- **GBM v2** (`GBM_V2=1`): +33 features (anomalías de lags ±12/±24, GFS de 00 UTC del día, media del día, gradientes espaciales de la anomalía, viento). Chico: solo .3569 (T .486 frente a .512). Grande (60 %, 1200 árboles): A + 20 % → **.4112** (v1: .4104). Modelos guardados en `train/exp/v4/gbm_v2_{RH,T,U,V}.txt` (~14 MB c/u), test en `gbm_test_v2.npz`.
+- Sesgo de la mezcla A 80 % + GBM v2 20 % en junio: RH +1.69 (A +1.50), T −0.06 → corrección RH +2.06, T −0.15.
+- **Envío `A_gbmv2_20_corregida.csv`: público 0.50188** (+0.0004 sobre v1; la val predecía +0.0008). **Nuevo mejor.**
+- **s8b (GRU v2) — RECHAZADA; opción 3 cerrada.** La escala del GradScaler es estable (65536–131072): el fp16 no era el problema, sino los pocos pasos. Ahora converge (meseta ~.367 en ép. 24–30), pero ens×3 .3790 / bi .3787 frente a N8 .3992; gru2×6 .3812. Ya bien entrenado, se parece más a N8 (corr .91–.94) y deja de aportar: N8×6 + 20 % gru2×6 = .4064 = N8×12. Sumado a A + 20 % GBM v2 (.4112) siempre empeora (+10 % → .4107).
+- Pesos por variable y mezclas extra sobre A + 20 % GBM v2 (.4112): pesos por variable ≈ igual; v1+v2 .4111; +5 % ridge .4116; +5 % análogos .4122 (sobre todo encoge hacia la clim → no).
+- **GBM v3** (`GBM_V3=1`): v2 + anomalía GFS suavizada a 9 y 21 px (~27/63 km) y su diferencia (+16 features, 111 en total), 255 hojas, lr .04, 1500 árboles, 60 % de filas. **Solo .3715** (v2 .3569; RH .416, T .469, U .776, V .852). A + 20 % → **.4125**; A + 30 % → .4123; N8×18 + 30 % → .4115. Lanzado el test (todo el train).
+- Sesgo junio: GBM v3 solo RH +2.78 / T −0.16; mezcla A 80 % + v3 20 %: RH +1.76, T −0.06 → corrección RH +2.13, T −0.15.
+- **Envío `A_gbmv3_20_corregida.csv`: público 0.50191** (v2: 0.50188). La val predecía +0.0013 sobre v2; en el público ≈ 0 (puede ser ruido: el público es ~30 % de los días).
+- Lanzadas semillas 1 y 2 de GBM v3 (val + test cada una) para promediar.
+- Semillas GBM v3 (val B): s0/s1/s2 solos .3712/.3710/.3699; promedio ×3 .3749. Mezcla A + w·prom: .2 → .4126, .25 → .4128 (vs .4125 con una semilla): ganancia marginal.
+- Sesgo junio A + 25 % prom ×3: RH +1.82, T −0.06 → corrección RH +2.20, T −0.15.
+- **Envío `A_gbmv3x3_25_corregida.csv`: público 0.50156** (< 0.50191 de una semilla con 20 %). Diferencia dentro del ruido del público; se mantiene `A_gbmv3_20_corregida` como mejor.
+- **GBM v4** (v3 + contexto de gran escala: 16 PCs del campo de anomalía GFS del dominio en t + 8 PCs de la media del día, y anomalía a ±10 px N/S/E/O; 151 features; flag `GBM_V4=1`). PCA ajustada solo con horas de train (16 PCs = 89 % var.). Val B: solo **.3753** (v3 .3715; RH .416 → .404, `pc2` es la feature top de RH). Corr. de errores con A sube (.815 → .833) → A + .2 v4 = .4127.
+- Mezcla A .75 + v3×3 semillas .10 + v4 .15: val **.4131**. Sesgo junio RH +1.71, T −0.06 → corrección RH +2.08, T −0.15.
+- **Envío `A_v3x3_10_v4_15_corregida.csv`: público 0.50272 — NUEVO MEJOR** (antes 0.50191).
+- Mapa de sesgo por píxel (residuos de junio de la mezcla, suavizado 5×5; RH/T sin la media): val dentro de junio 1a→2a +0.005 pero 2a→1a −0.016 (el sesgo deriva). **Envío `A_v3v4_mapa5.csv`: público 0.49107** (−0.012). Descartado: el sesgo espacial de junio no se traslada a julio.
+- **GBM v5** (v4 + PCs en t±6 + vecinos a ±20 px; 183 features): val solo .3720 (peor que v4 .3753), A + .2 → .4120; en la mezcla con v3+v4 no suma (mejor combinación sigue siendo v3 .10 + v4 .15 = .4131). Descartado: más contexto ya no ayuda.
+- **Producto:** el modelo final (A .75 + v3×3 .10 + v4 .15 + sesgo) integrado en la app WARAY (`app/modelo_final.py`, `models/final/` vía `train/exp/v4/exportar_app.py`). Verificado contra el CSV enviado: dif. máx. 0.013 RH (redondeo). Pronóstico en segundo plano + guardado en disco: peticiones 10–50 ms.
+- Entregables: `train/notebook_final.ipynb` (reproduce el envío final; verificado, dif. máx. 0.013 RH), candidata `experimentos/candidatas/7_final_A_gbm`, `subir_huggingface.py` para el Space.

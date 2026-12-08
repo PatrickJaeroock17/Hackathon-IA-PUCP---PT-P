@@ -191,6 +191,44 @@ class DBlock(nn.Module):        # bloque residual con dilatación (arquitectura 
         h = self.drop(F.gelu(self.n1(self.c1(x))))
         return F.gelu(self.n2(self.c2(h)) + x)
 
+class ConvGRU(nn.Module):       # recorre las horas de un día (el WRF se reinicia a 00 UTC e integra hacia adelante)
+    def __init__(self, w, hid):
+        super().__init__()
+        self.hid = hid
+        self.zr = nn.Conv2d(w + hid, 2 * hid, 3, padding=1)
+        self.c = nn.Conv2d(w + hid, hid, 3, padding=1)
+        self.proj = nn.Conv2d(hid, w, 1)
+        nn.init.zeros_(self.proj.weight); nn.init.zeros_(self.proj.bias)     # al inicio = U-Net sola
+    def forward(self, x, mask, reverse=False):
+        """x (B,T,C,H,W) · mask (B,T) 1 = hora real; en las horas faltantes el estado no cambia."""
+        B, T = x.shape[:2]
+        with torch.autocast(x.device.type, enabled=False):     # la recurrencia en fp16 desborda gradientes
+            return self._run(x.float(), mask.float(), reverse)
+    def _run(self, x, mask, reverse):
+        B, T = x.shape[:2]
+        h = x.new_zeros(B, self.hid, *x.shape[3:])
+        outs = [None] * T
+        for t in (reversed(range(T)) if reverse else range(T)):
+            xt = x[:, t]
+            z, r = torch.sigmoid(self.zr(torch.cat([xt, h], 1))).chunk(2, 1)
+            hn = torch.tanh(self.c(torch.cat([xt, r * h], 1)))
+            m = mask[:, t].view(B, 1, 1, 1).to(h.dtype)
+            h = m * ((1 - z) * h + z * hn) + (1 - m) * h
+            outs[t] = h
+        return self.proj(torch.stack(outs, 1).flatten(0, 1))
+
+def day_groups(t):
+    """Agrupa horas por día UTC: G (días, 24) con posiciones en t (faltantes = hora válida más cercana) y M (máscara)."""
+    d = {}
+    for i, k in enumerate(t):
+        d.setdefault(k[:8], [-1] * 24)[int(k[-2:])] = i
+    G = np.array(list(d.values())); M = G >= 0
+    for r in range(len(G)):
+        v = np.where(M[r])[0]
+        for j in np.where(~M[r])[0]:
+            G[r, j] = G[r, v[np.abs(v - j).argmin()]]
+    return G, M.astype(np.float32)
+
 class Downscaler(nn.Module):
     BUFFERS = ['mu_x', 'sd_x', 'clim', 'gclim', 'asd', 'mu_y', 'sd_y', 'static', 'grid', 'slope', 'rw', 'rmu', 'rsd']
 
@@ -215,6 +253,11 @@ class Downscaler(nn.Module):
             self.e1, self.e2, self.e3 = Block(cin, w), Block(w, 2 * w), Block(2 * w, 4 * w)
             self.mid = Block(4 * w, 4 * w, dr)
             self.d3, self.d2, self.d1 = Block(8 * w, 2 * w, dr), Block(4 * w, w, dr), Block(2 * w, w, dr)
+            if self.arch == 'gru':
+                self.bidir = cfg.get('BIDIR', False)
+                self.gru = ConvGRU(w, cfg.get('GRU_HID', 32))
+                if self.bidir:
+                    self.gru_b = ConvGRU(w, cfg.get('GRU_HID', 32))
         self.out = nn.Conv2d(w, 4, 1)
         nn.init.zeros_(self.out.weight); nn.init.zeros_(self.out.bias)
 
@@ -237,7 +280,18 @@ class Downscaler(nn.Module):
             b = b + torch.einsum('bijf,ijfv->bijv', torch.cat([f, ex], -1), self.rw)
         return b
 
-    def forward(self, x_raw, h):
+    def forward(self, x_raw, h, mask=None):
+        if self.arch == 'gru':          # x_raw (B,T,L,17,13,4) · h (B,T) · mask (B,T): un día por fila
+            B, T = x_raw.shape[:2]
+            base, d = self.feats(x_raw.flatten(0, 1), h.flatten(0, 1))
+            dd = d.view(B, T, *d.shape[1:])
+            c = self.gru(dd, mask)
+            if self.bidir:
+                c = c + self.gru_b(dd, mask, reverse=True)
+            return base, self.out(d + c)[:, :, :70, :35].permute(0, 2, 3, 1)
+        return self.feats(x_raw, h, head=True)
+
+    def feats(self, x_raw, h, head=False):
         B = x_raw.shape[0]
         base = self.base(x_raw, h)
         x = (x_raw - self.mu_x) / self.sd_x
@@ -263,18 +317,34 @@ class Downscaler(nn.Module):
         d = self.d3(torch.cat([up(m), e3], 1))
         d = self.d2(torch.cat([up(d), e2], 1))
         d = self.d1(torch.cat([up(d), e1], 1))
+        if not head:
+            return base, d
         return base, self.out(d)[:, :, :70, :35].permute(0, 2, 3, 1)
 
     @torch.no_grad()
-    def predict(self, x_raw, h):
-        base, out = self.forward(x_raw, h)
+    def predict(self, x_raw, h, mask=None):
+        base, out = self.forward(x_raw, h, mask)
         y = base.float() + out.float() * self.asd
         return torch.cat([y[..., :1].clamp(0, 100), y[..., 1:]], -1)
 
 Y_all = torch.tensor(Ytr, device=dev)
 H_all = torch.tensor(HTR, device=dev)
 
-def predict(model, W, h, bs=128):
+def predict(model, W, h, t=None, bs=128):
+    if model.arch == 'gru':         # por días completos; t = tiempos de las filas de W
+        model.eval()
+        G, M = day_groups(t)
+        res = np.zeros((len(W), 70, 35, 4), np.float32)
+        for s in range(0, len(G), 4):
+            g, m = G[s:s + 4], M[s:s + 4]
+            gi = torch.as_tensor(g, device=W.device) if torch.is_tensor(W) else g
+            xb = torch.as_tensor(W[gi], device=dev)
+            hb = torch.as_tensor(h[g], device=dev)
+            with torch.autocast(dev, enabled=AMP):
+                p = model.predict(xb, hb, torch.as_tensor(m, device=dev)).float().cpu().numpy()
+            p = p.reshape(len(g), 24, 70, 35, 4)
+            res[g[m > 0]] = p[m > 0]
+        return res
     model.eval(); out = []
     for s in range(0, len(W), bs):
         xb = torch.as_tensor(W[s:s + bs], device=dev)
@@ -306,8 +376,14 @@ def train_model(cfg, idx_tr, idx_va=None, seed=0, denom=None, log_every=5, pseud
         print(f'    recientes: {len(rec)} horas ×{k} → {len(idx_tr)}', flush=True)
     ema = copy.deepcopy(model).requires_grad_(False) if cfg['EMA'] else model
     E, bsz = cfg['EPOCHS'], cfg['BATCH']
+    GRU = cfg.get('ARCH') == 'gru'
+    if GRU:                     # unidades = días completos (GRU_DAYS días por lote)
+        GD, MD = day_groups(ttr[idx_tr]); GD = idx_tr[GD]; MD_t = torch.tensor(MD, device=dev)
+        units, bsz = np.arange(len(GD)), cfg.get('GRU_DAYS', 2)
+    else:
+        units = idx_tr
     opt = torch.optim.AdamW(model.parameters(), lr=cfg['LR'], weight_decay=cfg['WD'])
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=cfg['LR'], total_steps=E * int(np.ceil(len(idx_tr) / bsz)),
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=cfg['LR'], total_steps=E * int(np.ceil(len(units) / bsz)),
                                                 pct_start=cfg.get('PCT', 0.15))
     scaler = torch.amp.GradScaler('cuda', enabled=AMP)
     lw = model.asd / torch.tensor(D_TEST, device=dev) if cfg['LOSS_W'] == 'metric' else torch.ones(4, device=dev)
@@ -318,17 +394,28 @@ def train_model(cfg, idx_tr, idx_va=None, seed=0, denom=None, log_every=5, pseud
     res = dict(best=-9e9, best_ep=0, last=None, ratios=None, pred=None, curve=[])
     for ep in range(E):
         model.train(); t0 = time.time(); tot = 0.0
-        perm = np.random.permutation(idx_tr)
+        perm = np.random.permutation(units)
         for s in range(0, len(perm), bsz):
-            b = torch.as_tensor(perm[s:s + bsz], device=dev)
-            h = H_all[b]
-            with torch.autocast(dev, enabled=AMP):
-                base, out = model(Wt[b], h)
-            y = (Yt[b] - base.float()) / model.asd
-            mse = ((out.float() - y) ** 2).mean(dim=(0, 1, 2))
+            if GRU:
+                sel = perm[s:s + bsz]
+                b = torch.as_tensor(GD[sel], device=dev); mk = MD_t[sel]
+                with torch.autocast(dev, enabled=AMP):
+                    base, out = model(Wt[b], H_all[b], mk)
+                yt, wts = Yt[b].flatten(0, 1), mk.flatten()
+            else:
+                b = torch.as_tensor(perm[s:s + bsz], device=dev)
+                with torch.autocast(dev, enabled=AMP):
+                    base, out = model(Wt[b], H_all[b])
+                yt, wts = Yt[b], None
+            y = (yt - base.float()) / model.asd
+            e2 = ((out.float() - y) ** 2).mean(dim=(1, 2))
+            mse = e2.mean(0) if wts is None else (e2 * wts[:, None]).sum(0) / wts.sum()
             loss = (lw * (mse + 1e-8).sqrt()).mean() if cfg['LOSS'] == 'rmse' else (lw * mse).mean()
             opt.zero_grad(set_to_none=True)
-            scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sched.step()
+            scaler.scale(loss).backward()
+            if cfg.get('CLIP'):
+                scaler.unscale_(opt); torch.nn.utils.clip_grad_norm_(model.parameters(), cfg['CLIP'])
+            scaler.step(opt); scaler.update(); sched.step()
             if cfg['EMA']:
                 with torch.no_grad():
                     for pe, pm in zip(ema.parameters(), model.parameters()):
@@ -343,9 +430,9 @@ def train_model(cfg, idx_tr, idx_va=None, seed=0, denom=None, log_every=5, pseud
                     for k in swa:
                         swa[k].mul_(n_swa / (n_swa + 1)).add_(cur[k] / (n_swa + 1))
                 n_swa += 1
-        msg = f'    época {ep + 1:02d} · loss {tot / len(perm):.4f} · {time.time() - t0:.0f}s'
+        msg = f'    época {ep + 1:02d} · loss {tot / len(perm):.4f} · escala {scaler.get_scale():.0f} · {time.time() - t0:.0f}s'
         if idx_va is not None:
-            p = predict(ema, Wt[iva_t], HTR[idx_va])
+            p = predict(ema, Wt[iva_t], HTR[idx_va], ttr[idx_va])
             sc, ratios = local_score(p, Yva, denom)
             res['curve'].append(sc)
             res['last'], res['ratios'], res['pred'] = sc, ratios, p
@@ -358,7 +445,7 @@ def train_model(cfg, idx_tr, idx_va=None, seed=0, denom=None, log_every=5, pseud
     if swa is not None:
         final = copy.deepcopy(ema); final.load_state_dict(swa)
         if idx_va is not None:
-            p = predict(final, Wt[iva_t], HTR[idx_va])
+            p = predict(final, Wt[iva_t], HTR[idx_va], ttr[idx_va])
             sc, ratios = local_score(p, Yva, denom)
             res['last_ema'] = res['last']
             res['last'], res['ratios'], res['pred'] = sc, ratios, p
@@ -428,7 +515,7 @@ if MODE in ('final', 'ambos'):
         for s in seeds:
             m, _ = train_model(cfg, idx_all, None, seed=s, log_every=10)
             _, Wte = get_windows(cfg['LAGS'])
-            TEST_STORE[f'{name}__s{s}'] = predict(m, Wte, HTE)[ev].astype(np.float32)
+            TEST_STORE[f'{name}__s{s}'] = predict(m, Wte, HTE, tte)[ev].astype(np.float32)
             # parámetros en fp16 (pesan la mitad); buffers (clim, gclim, stats) en fp32 y UNA vez por config
             # (son iguales entre semillas: dependen solo de las horas de entrenamiento y de la cfg)
             sd = m.state_dict()

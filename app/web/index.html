@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#063653">
+  <meta name="description" content="WARAY · Pronóstico y prevención climática para la Cordillera Blanca">
+  <title>WARAY · Pronóstico y prevención climática</title>
+  <link rel="icon" type="image/png" href="/marca/WARAY_Favicon_64px.png">
+  <link rel="apple-touch-icon" href="/marca/WARAY_Isotipo_institucional.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" as="image" href="/img/fotos/ancash_01.jpg">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div id="app">
+    <section id="splash" class="splash" hidden></section>
+    <main id="principal" hidden>
+      <section id="v-inicio" class="vista"></section>
+      <section id="v-mapa" class="vista" hidden>
+        <div id="mapa"></div>
+        <div class="mapa-capas" id="mapa-capas"></div>
+        <div class="mapa-escala" id="mapa-escala"></div>
+        <div class="mapa-kusi" id="mapa-kusi" hidden></div>
+        <div class="mapa-tiempo" id="mapa-tiempo"></div>
+      </section>
+      <section id="v-lista" class="vista" hidden></section>
+      <section id="v-siembra" class="vista" hidden></section>
+      <section id="v-vender" class="vista" hidden></section>
+      <section id="v-ajustes" class="vista" hidden></section>
+    </main>
+    <nav id="nav" hidden></nav>
+    <button id="kusi-fab" hidden aria-label="Kusi"><img alt="Kusi"><span class="badge" hidden></span></button>
+    <div id="kusi-globo" hidden></div>
+    <div id="capa-hojas"></div>
+  </div>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/vendor/motion/motion.js"></script>
+  <script src="/iconos.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

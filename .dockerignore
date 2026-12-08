@@ -1,0 +1,14 @@
+.git
+.venv
+data
+train
+**/__pycache__
+**/*.pyc
+app/.env
+app/datos/*.db
+app/gfs_cache.npz
+app/salidas
+models/modelo.pt
+models/stats.npz
+app/datos/fotos
+app/datos/campo.db

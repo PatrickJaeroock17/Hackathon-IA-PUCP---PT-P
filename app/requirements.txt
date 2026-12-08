@@ -1,0 +1,14 @@
+# Requiere Python 3.11 o superior. Versiones con las que se entrenó el modelo y se probó la app (Python 3.13, CPU).
+numpy>=1.24        # usado: 2.5.3
+pandas>=2.1        # usado: 3.0.5
+matplotlib>=3.7    # usado: 3.11.2
+requests>=2.31     # usado: 2.34.2
+torch>=2.1         # usado: 2.15.0
+jupyter>=1.0
+fastapi>=0.110      # usado: 0.165.0 (servidor de la app)
+uvicorn>=0.29       # usado: 0.54.0
+pillow>=10          # usado para el mapa
+anthropic>=0.40         # usado: 2.14.0 (opcional: Kusi con IA)
+reportlab>=4.0        # PDF del boletín del municipio
+openpyxl>=3.1         # Excel del municipio
+lightgbm==4.7.0

@@ -43,10 +43,16 @@ ALL_EXPS = {
     # idea 5: sobre-muestreo de días recientes (temporada seca)
     'N8_rec30x2': {**N8, 'RECENT': (30, 2)},
     'N8_rec45x3': {**N8, 'RECENT': (45, 3)},
+    'N8_rec30x3': {**N8, 'RECENT': (30, 3)},
     # idea 6: otra arquitectura (convs dilatadas a resolución completa) para diversidad
     'N8_dil': {**N8, 'ARCH': 'dil'},
     # idea 7 (transductiva, pendiente de confirmar con la organización): pseudo-etiquetas sobre el input sin etiqueta
     'N8_pl6': {**N8, 'PSEUDO': 6},
+    # idea 8 (opción 3): ConvGRU sobre las horas del día (el WRF se reinicia a 00 UTC)
+    'N8_gru': {**N8, 'ARCH': 'gru'},
+    'N8_gru_bi': {**N8, 'ARCH': 'gru', 'BIDIR': True},
+    'N8_gru2': {**N8, 'ARCH': 'gru', 'GRU_DAYS': 1, 'CLIP': 1.0},
+    'N8_gru2_bi': {**N8, 'ARCH': 'gru', 'BIDIR': True, 'GRU_DAYS': 1, 'CLIP': 1.0},
 }
 SEEDS = [0, 1, 2]
 FINAL_MEMBERS = {}

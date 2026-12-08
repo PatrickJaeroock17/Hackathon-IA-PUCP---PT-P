@@ -1,0 +1,14 @@
+{
+  "name": "WARAY · Pronóstico y prevención climática",
+  "short_name": "WARAY",
+  "description": "Alertas de helada, quemas, fumigación y riego a 3 km para la Cordillera Blanca, con Kusi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#063653",
+  "theme_color": "#063653",
+  "lang": "es",
+  "icons": [
+    {"src": "/marca/WARAY_Favicon_128px.png", "sizes": "128x128", "type": "image/png"},
+    {"src": "/marca/WARAY_Avatar_circular.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any"}
+  ]
+}

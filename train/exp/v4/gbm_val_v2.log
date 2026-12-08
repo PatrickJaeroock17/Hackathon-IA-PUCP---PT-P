@@ -1,0 +1,18 @@
+train filas 1,371,465 × 95 features · eval 1,705,200
+C:\Users\jaero\OneDrive\Documentos\HACKATHON IA PUCP\Hackathon-IA-PUCP---PT-P\.venv\Lib\site-packages\lightgbm\basic.py:668: UserWarning: Usage of np.ndarray subset (sliced data) is not recommended due to it will double the peak memory cost in LightGBM.
+  _log_warning(
+  RH: 55s · top ['ga0_T', 'lat', 'dmean_RH', 'ga6_RH', 'clim_T', 'lon', 'gEO_T', 'ga12_RH']
+  T: 59s · top ['ga0_T', 'lat', 'clim_T', 'dem', 'dmean_U', 'lon', 'gx_T', 'ga0_RH']
+  U: 51s · top ['lat', 'lon', 'dem', 'clim_U', 'ga0_U', 'dmean_U', 'ga2_U', 'clim_T']
+  V: 53s · top ['lat', 'lon', 'clim_V', 'ga0_V', 'dmean_U', 'h', 'gx_T', 'dem']
+GBM solo: 0.3569 [0.427 0.486 0.791 0.869]
+N8x18: 0.4060 · corr de errores con GBM [0.791 0.848 0.901 0.904]
+   + 0.1 GBM: 0.4086 [0.369 0.445 0.734 0.817]
+   + 0.2 GBM: 0.4095 [0.369 0.444 0.733 0.815]
+   + 0.3 GBM: 0.4087 [0.371 0.444 0.734 0.816]
+   + 0.4 GBM: 0.4061 [0.375 0.446 0.737 0.818]
+A: 0.4084 · corr de errores con GBM [0.806 0.853 0.911 0.907]
+   + 0.1 GBM: 0.4103 [0.367 0.445 0.732 0.815]
+   + 0.2 GBM: 0.4106 [0.368 0.444 0.732 0.814]
+   + 0.3 GBM: 0.4093 [0.37  0.444 0.734 0.815]
+   + 0.4 GBM: 0.4063 [0.374 0.446 0.737 0.818]

@@ -3,6 +3,7 @@ data/*
 !data/README.md
 *.npz
 !models/stats.npz
+!models/final/gbm_aux.npz
 *.csv
 
 # Caché del GFS y salidas del producto
@@ -15,7 +16,39 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+.venv*/
 
 # Claves y entorno
 .env
 kaggle.json
+
+experimentos/sondeo/*.csv
+
+# --- Reglas traídas del repo WARAY (app) ---
+# validación del producto (la usa validar.bat; 24 MB)
+!app/salidas/
+app/salidas/*
+!app/salidas/validacion_16-30jun.npz
+!app/salidas/validacion.json
+
+# pronóstico guardado para usar la app sin internet
+!app/demo/gfs_demo.npz
+
+# datos de referencia de la app (sí se suben) y base de datos del mercado (no se sube)
+!app/datos/*.csv
+app/datos/*.db
+app/datos/fotos/
+app/.env
+app/datos/campo.db
+*.db
+# archivo de claves sin punto (por si alguien lo crea así)
+/env
+
+# Intermedios pesados de los experimentos v6 (se regeneran con los scripts; el modelo final va en models/final)
+train/exp/v4/gbm_*.txt
+train/exp/v4/gbm_val*.npy
+train/exp/v4/sesgo_mapa_junio.npy
+train/exp/v4/*/salida/*.pt
+# pronóstico que guarda la app al prender (se regenera solo)
+app/datos/pronostico_vivo.npz
+app/datos/historico/

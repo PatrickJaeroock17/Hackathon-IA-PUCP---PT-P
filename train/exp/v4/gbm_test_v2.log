@@ -1,0 +1,8 @@
+train filas 4,313,723 × 95 features · eval 1,940,400
+C:\Users\jaero\OneDrive\Documentos\HACKATHON IA PUCP\Hackathon-IA-PUCP---PT-P\.venv\Lib\site-packages\lightgbm\basic.py:668: UserWarning: Usage of np.ndarray subset (sliced data) is not recommended due to it will double the peak memory cost in LightGBM.
+  _log_warning(
+  RH: 218s · top ['ga0_T', 'dmean_RH', 'ga6_RH', 'lat', 'clim_T', 'lon', 'dem', 'clim_RH']
+  T: 226s · top ['ga0_T', 'lat', 'clim_T', 'dem', 'lon', 'gx_T', 'clim_RH', 'dmean_U']
+  U: 199s · top ['lat', 'lon', 'dem', 'clim_U', 'ga0_U', 'dmean_U', 'clim_T', 'ga2_U']
+  V: 195s · top ['lat', 'lon', 'clim_V', 'dmean_U', 'ga0_V', 'gx_T', 'dzdy', 'dom_U']
+guardado gbm_test.npz (264, 70, 35, 4)
