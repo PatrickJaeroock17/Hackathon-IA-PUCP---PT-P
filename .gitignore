@@ -52,3 +52,4 @@ train/exp/v4/*/salida/*.pt
 # pronóstico que guarda la app al prender (se regenera solo)
 app/datos/pronostico_vivo.npz
 app/datos/historico/
+train/prueba_rapida/

@@ -4,15 +4,18 @@
 
 **Equipo Prompt, Token & Pray · Hackathon IA PUCP 2026**
 
+**Integrantes:** Patrick Tello Mendoza · Kiara Caushi Vasquez · Dylan Cuadros Matias · Lesly Daga Espinoza
+**Video pitch:** [pendiente]
+
 **WARAY** da un pronóstico a **3 km** para que agricultores y municipios de la Cordillera Blanca decidan **cuándo NO quemar** y **cuándo proteger sus cultivos de la helada**.
 
 Nuestro modelo de IA convierte el pronóstico global GFS (~27 km, no ve las quebradas) en mapas de 3 km de temperatura, humedad y viento por hora. Con esos mapas la app calcula el riesgo de que una quema se salga de control (índice de Fosberg) y la mínima de cada noche. Para cada distrito da una recomendación concreta y un mensaje listo para WhatsApp.
 
 | | |
 |---|---|
-| Modelo | Ensamble de 4 redes convolucionales (CNN del starter + 3 U-Net a 3 km), 4.8 M parámetros |
-| Score Kaggle (público) | **0.489** (starter: ≈ 0.40) |
-| Validación local (16–30 jun) | ≈ 0.38 (starter: 0.335) · temperatura con error medio de 0.66 °C |
+| Modelo | 18 U-Net a 3 km (75 %) + LightGBM por píxel v3 y v4 (25 %) + corrección de sesgo · ~38 M parámetros en las redes |
+| Score Kaggle (público) | **0.50272** (starter: ≈ 0.40) |
+| Validación local (junio, corte temporal) | 0.4131 (las 18 U-Net solas: 0.4084) |
 | Producto | App web (FastAPI + PWA, 9 idiomas) · GFS en vivo de Open-Meteo → modelo → alertas por distrito |
 
 **Iconos:** toda la interfaz, el PDF, el Excel y los avisos de WhatsApp usan iconos de línea (Lucide, el catálogo de 21st.dev) en `app/web/iconos.js`; no hay emojis. Para agregar uno, súmalo al diccionario `ICO` y llámalo con `I('nombre')`.
@@ -41,7 +44,8 @@ python app/servidor.py
 **Para que Kusi responda con Claude:** copia `app/.env.example` como `app/.env` y pega la clave después de `ANTHROPIC_API_KEY=`.
 Sin ese archivo la app funciona igual y Kusi responde con el pronóstico (sin IA).
 
-Abre `http://localhost:8000`. No necesita la data de Kaggle: los pesos del modelo y el relieve vienen en `models/ensemble.pt`.
+Abre `http://localhost:8000`. No necesita la data de Kaggle: los pesos del modelo final y el relieve vienen en `models/final/`.
+La primera vez tarda ~1 min en calcular el pronóstico; luego lo guarda y lo actualiza solo cada hora en segundo plano (la app nunca espera al modelo).
 
 - **Con internet:** descarga el GFS más reciente de Open-Meteo y pronostica las próximas 48 horas.
 - **Sin internet:** usa un pronóstico guardado (`app/demo/gfs_demo.npz`), así la app siempre se puede mostrar.
@@ -120,10 +124,15 @@ Son cifras contra el WRF (el modelo oficial de referencia), todavía no contra e
 ## Reproducir el modelo y la submission
 
 1. Baja la data de la competencia en `data/` (pestaña *Data* de Kaggle o `kaggle competitions download -c hackathon-ia-pucp-2026 && unzip hackathon-ia-pucp-2026.zip -d data/`).
-2. Corre `train/submission_notebook.ipynb` de principio a fin (con GPU en Kaggle o Colab es bastante más rápido; en CPU tardó ~55 min). También está como script: `train/submission_pipeline.py`.
-3. Genera `train/submission.csv` (el que se sube a Kaggle) y `models/ensemble.pt` (los pesos que usa la app).
+2. Corre **`train/notebook_final.ipynb`** de principio a fin. Arriba tiene tres opciones:
+   - `REENTRENAR_UNET = True` y `REENTRENAR_GBM = True`: **entrena todo desde cero** solo con la data oficial: las 18 U-Net (necesitan GPU: ~5 h en una T4 de Kaggle o Colab) y los 4 LightGBM (CPU, ~1.5 h).
+   - Las dos en `False` (por defecto): usa los pesos ya entrenados del repo y genera el mismo CSV en ~4 min en CPU.
+   - `PRUEBA_RAPIDA = True`: entrena en modo de prueba (2 épocas, pocas redes) para revisar el flujo sin GPU.
+3. Genera `train/submission_final.csv` (el envío final, público 0.50272) y empaqueta `models/final/` (los pesos que usa la app).
+   Al final compara con el CSV enviado: la diferencia máxima es 0.013 % de humedad (redondeo).
 
-Solo usa la data oficial. Semillas fijas; validación con corte temporal (16–30 de junio), nunca aleatoria.
+Solo usa la data oficial. Semillas fijas; validación con corte temporal (train feb–may, validación junio), nunca aleatoria.
+El primer ensamble (4 redes, público 0.489) sigue en `train/submission_notebook.ipynb` → `models/ensemble.pt`.
 
 ## Modelos enviados a Kaggle
 
@@ -189,13 +198,15 @@ al prender y cada hora, y se guarda en disco: las visitas nunca esperan al model
 
 ## Cómo funciona el modelo
 
-Cuatro redes que se promedian. Dos predicen la **corrección sobre el GFS interpolado** y dos la **anomalía respecto de la climatología horaria**. Las U-Net trabajan directamente en la grilla de 3 km y reciben:
+1. **18 U-Net a 3 km** (6 configuraciones × 3 semillas). Cada una predice la **corrección sobre una base física**: la climatología de esa hora en ese píxel más la anomalía del GFS interpolada. Reciben:
+   - el GFS de t−6, t−3, t−2, t−1, t, t+1, t+2, t+3 y t+6 (el GFS es un pronóstico, así que también se conocen las horas siguientes);
+   - el relieve, la hora del día y la climatología de esa hora.
+2. **LightGBM por píxel**, otra familia de modelo que se equivoca distinto:
+   - v3: anomalías del GFS en varias horas, media del día, gradientes y versiones suavizadas;
+   - v4: además, el patrón de gran escala de todo el dominio (componentes principales del GFS) y los valores a ~30 km en cada dirección.
+3. **Mezcla y sesgo:** 75 % U-Net + 10 % v3 + 15 % v4. Luego humedad + 2.08 y temperatura − 0.15 K.
 
-- el GFS de t−6, t−3, t−2, t−1 y t, interpolado a 3 km;
-- el relieve (altura, pendiente, orientación, relieve local);
-- la hora del día y la climatología de esa hora.
-
-Además, una rama gruesa ve todo el GFS 17×13, incluidas la costa y la Amazonía. El detalle está en el notebook y en `REPORTE_PRODUCTO.md`.
+El detalle está en `train/notebook_final.ipynb`, en `REPORTE_PRODUCTO.md` y, experimento por experimento, en `experimentos/LOG.md`.
 
 ## Identidad de marca
 

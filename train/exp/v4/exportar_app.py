@@ -28,7 +28,11 @@ src = (CAND / 'codigo.py').read_text(encoding='utf-8')
 
 for tag in ['v3', 'v3_s1', 'v3_s2', 'v4']:
     for v in ['RH', 'T', 'U', 'V']:
-        with open(V4 / f'gbm_{tag}_{v}.txt', 'rb') as f, gzip.open(OUT / 'gbm' / f'gbm_{tag}_{v}.txt.gz', 'wb', 6) as g:
+        txt = V4 / f'gbm_{tag}_{v}.txt'
+        if not txt.exists():            # clon limpio sin reentrenar el GBM: se quedan los .gz que ya están en models/final
+            assert (OUT / 'gbm' / f'gbm_{tag}_{v}.txt.gz').exists(), f'falta {txt.name}: corre gbm.py test'
+            continue
+        with open(txt, 'rb') as f, gzip.open(OUT / 'gbm' / f'gbm_{tag}_{v}.txt.gz', 'wb', 6) as g:
             shutil.copyfileobj(f, g)
 
 tr, st = np.load(RAIZ / 'data' / 'train.npz'), np.load(RAIZ / 'data' / 'static.npz')
