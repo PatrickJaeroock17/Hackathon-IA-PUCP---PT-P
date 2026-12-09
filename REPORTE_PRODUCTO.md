@@ -2,7 +2,7 @@
 
 **Integrantes:** Patrick Tello Mendoza, Kiara Caushi Vasquez, Dylan Cuadros Matias, Lesly Daga Espinoza
 **Producto:** WARAY · Pronóstico y prevención climática, app web móvil. Se ejecuta con `python app/servidor.py` y se abre en `http://localhost:8000` (ver README).
-**Video pitch:** [pendiente]
+**Video pitch:** https://youtu.be/mkZqdvSmVPU
 
 ---
 

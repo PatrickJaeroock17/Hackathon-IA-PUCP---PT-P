@@ -5,7 +5,7 @@
 **Equipo Prompt, Token & Pray · Hackathon IA PUCP 2026**
 
 **Integrantes:** Patrick Tello Mendoza · Kiara Caushi Vasquez · Dylan Cuadros Matias · Lesly Daga Espinoza
-**Video pitch:** [pendiente]
+**Video pitch:** https://youtu.be/mkZqdvSmVPU
 
 **WARAY** da un pronóstico a **3 km** para que agricultores y municipios de la Cordillera Blanca decidan **cuándo NO quemar** y **cuándo proteger sus cultivos de la helada**.
 
